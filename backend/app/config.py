@@ -28,6 +28,7 @@ class Settings(BaseSettings):
     sparse_model: str = "Qdrant/bm25"
     rerank_model: str = "BAAI/bge-reranker-base"
     retrieve_k: int = 50
+    rrf_k: int = 60
     final_k: int = 5
 
     # API
