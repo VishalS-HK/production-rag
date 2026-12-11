@@ -8,15 +8,14 @@ import argparse
 import time
 import uuid
 from collections.abc import Iterable, Sequence
-from functools import lru_cache
 from typing import Protocol
 
-from fastembed import SparseTextEmbedding, TextEmbedding
 from qdrant_client import QdrantClient, models
 
 from app.config import get_settings
 from app.data.beir import load_dataset
 from app.data.chunking import Chunk, chunk_documents
+from app.retrieval.embeddings import dense_model, sparse_model
 
 DENSE = "dense"
 SPARSE = "sparse"
@@ -24,16 +23,6 @@ SPARSE = "sparse"
 
 class Embedder(Protocol):
     def embed(self, documents: Iterable[str], batch_size: int = ...) -> Iterable: ...
-
-
-@lru_cache
-def dense_embedder(model: str) -> TextEmbedding:
-    return TextEmbedding(model)
-
-
-@lru_cache
-def sparse_embedder(model: str) -> SparseTextEmbedding:
-    return SparseTextEmbedding(model)
 
 
 def point_id(chunk_id: str) -> str:
@@ -108,14 +97,14 @@ def main() -> None:
     docs = list(ds.corpus.values())[: args.limit]
     chunks = chunk_documents(docs)
 
-    dense = dense_embedder(s.dense_model)
+    dense = dense_model(s.dense_model)
     dim = len(next(iter(dense.embed(["probe"]))))
     client = QdrantClient(url=s.qdrant_url, timeout=60)
     ensure_collection(client, s.qdrant_collection, dim, recreate=args.recreate)
 
     t0 = time.perf_counter()
     print(f"Indexing {len(chunks)} chunks from {len(docs)} docs into '{s.qdrant_collection}'")
-    index_chunks(client, s.qdrant_collection, chunks, dense, sparse_embedder(s.sparse_model))
+    index_chunks(client, s.qdrant_collection, chunks, dense, sparse_model(s.sparse_model))
     count = client.count(s.qdrant_collection).count
     print(f"Done in {time.perf_counter() - t0:.1f}s, collection has {count} points")
 
