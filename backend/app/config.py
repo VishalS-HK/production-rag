@@ -22,6 +22,7 @@ class Settings(BaseSettings):
     # Data
     data_dir: Path = BACKEND_DIR / "data"
     dataset: str = "scifact"
+    results_dir: Path = BACKEND_DIR.parent / "eval" / "results"
 
     # Retrieval defaults
     dense_model: str = "BAAI/bge-small-en-v1.5"
