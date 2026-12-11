@@ -1,0 +1,39 @@
+"""Application settings, loaded from environment variables / .env."""
+
+from functools import lru_cache
+from pathlib import Path
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
+
+BACKEND_DIR = Path(__file__).resolve().parent.parent
+
+
+class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=BACKEND_DIR.parent / ".env",
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+
+    # Qdrant
+    qdrant_url: str = "http://localhost:6333"
+    qdrant_collection: str = "scifact"
+
+    # Data
+    data_dir: Path = BACKEND_DIR / "data"
+    dataset: str = "scifact"
+
+    # Retrieval defaults
+    dense_model: str = "BAAI/bge-small-en-v1.5"
+    sparse_model: str = "Qdrant/bm25"
+    rerank_model: str = "BAAI/bge-reranker-base"
+    retrieve_k: int = 50
+    final_k: int = 5
+
+    # API
+    cors_origins: list[str] = ["http://localhost:5173"]
+
+
+@lru_cache
+def get_settings() -> Settings:
+    return Settings()
