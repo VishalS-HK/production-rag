@@ -17,13 +17,23 @@ from app.config import get_settings
 from app.data.beir import BeirDataset, load_dataset
 from app.eval.metrics import METRICS, doc_ranking, evaluate_rankings
 from app.retrieval.hybrid import Mode, build_retriever
+from app.retrieval.rerank import build_rerank_retriever
+
+MINILM = "Xenova/ms-marco-MiniLM-L-6-v2"
+BGE = "BAAI/bge-reranker-base"
 
 # name -> factory for a Runnable that maps a query string to ranked chunks.
 CONFIGS: dict[str, Callable[[], Runnable]] = {
     "dense": lambda: build_retriever(Mode.DENSE),
     "bm25": lambda: build_retriever(Mode.BM25),
     "hybrid": lambda: build_retriever(Mode.HYBRID),
+    "hybrid+minilm@20": lambda: build_rerank_retriever(depth=20, model=MINILM),
+    "hybrid+minilm@50": lambda: build_rerank_retriever(depth=50, model=MINILM),
+    "hybrid+bge@20": lambda: build_rerank_retriever(depth=20, model=BGE),
+    "hybrid+bge@50": lambda: build_rerank_retriever(depth=50, model=BGE),
 }
+# Reranking takes seconds per query on CPU, so those configs only run when named.
+DEFAULT_CONFIGS = ["dense", "bm25", "hybrid"]
 
 
 def run_config(name: str, pipeline: Runnable, ds: BeirDataset, limit: int | None = None) -> dict:
@@ -78,7 +88,7 @@ def print_table(results: list[dict]) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate retrieval configs.")
-    parser.add_argument("--configs", nargs="+", choices=list(CONFIGS), default=list(CONFIGS))
+    parser.add_argument("--configs", nargs="+", choices=list(CONFIGS), default=DEFAULT_CONFIGS)
     parser.add_argument("--limit", type=int, default=None, help="evaluate first N queries only")
     args = parser.parse_args()
 

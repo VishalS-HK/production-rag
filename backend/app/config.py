@@ -28,6 +28,7 @@ class Settings(BaseSettings):
     dense_model: str = "BAAI/bge-small-en-v1.5"
     sparse_model: str = "Qdrant/bm25"
     rerank_model: str = "BAAI/bge-reranker-base"
+    rerank_depth: int = 50
     retrieve_k: int = 50
     rrf_k: int = 60
     final_k: int = 5
