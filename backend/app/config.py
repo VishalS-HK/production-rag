@@ -3,6 +3,7 @@
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BACKEND_DIR = Path(__file__).resolve().parent.parent
@@ -34,6 +35,10 @@ class Settings(BaseSettings):
     retrieve_k: int = 50
     rrf_k: int = 60
     final_k: int = 5
+
+    # LLM
+    anthropic_api_key: SecretStr | None = None
+    transform_model: str = "claude-haiku-5-5"
 
     # API
     cors_origins: list[str] = ["http://localhost:5173"]

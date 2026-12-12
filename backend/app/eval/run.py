@@ -16,8 +16,10 @@ from langchain_core.runnables import Runnable
 from app.config import get_settings
 from app.data.beir import BeirDataset, load_dataset
 from app.eval.metrics import METRICS, doc_ranking, evaluate_rankings
+from app.llm import transform_llm
 from app.retrieval.hybrid import Mode, build_retriever
 from app.retrieval.rerank import build_rerank_retriever
+from app.retrieval.transforms import Transform, build_transform_retriever
 
 MINILM = "Xenova/ms-marco-MiniLM-L-6-v2"
 BGE = "BAAI/bge-reranker-base"
@@ -31,8 +33,11 @@ CONFIGS: dict[str, Callable[[], Runnable]] = {
     "hybrid+minilm@50": lambda: build_rerank_retriever(depth=50, model=MINILM),
     "hybrid+bge@20": lambda: build_rerank_retriever(depth=20, model=BGE),
     "hybrid+bge@50": lambda: build_rerank_retriever(depth=50, model=BGE),
+    "rewrite+hybrid": lambda: build_transform_retriever(Transform.REWRITE),
+    "multi+hybrid": lambda: build_transform_retriever(Transform.MULTI_QUERY),
+    "hyde+hybrid": lambda: build_transform_retriever(Transform.HYDE),
 }
-# Reranking takes seconds per query on CPU, so those configs only run when named.
+# Reranking is slow on CPU and transforms call a paid API, so those only run when named.
 DEFAULT_CONFIGS = ["dense", "bm25", "hybrid"]
 
 
@@ -97,9 +102,15 @@ def main() -> None:
     results = []
     for name in args.configs:
         print(f"Evaluating {name} ...", flush=True)
+        transform_llm().calls.clear()
         result = run_config(name, CONFIGS[name](), ds, args.limit)
+        if calls := transform_llm().calls:
+            # Latency only includes the LLM for live calls, so record how many were cached.
+            result["llm_calls"] = dict(calls)
         print(f"  saved {save(result, s.results_dir / s.dataset)}")
         results.append(result)
+        if "llm_calls" in result:
+            print(f"  llm calls: {result['llm_calls']}")
     print_table(results)
 
 

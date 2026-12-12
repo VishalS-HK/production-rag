@@ -68,8 +68,12 @@ class QdrantRetriever(BaseRetriever):
             return self._search(self.dense_store, query, self.k, "dense")
         if self.mode is Mode.BM25:
             return self._search(self.sparse_store, query, self.k, "bm25")
+        return self.hybrid_search(query)
+
+    def hybrid_search(self, query: str, dense_query: str | None = None) -> list[Document]:
+        """Fuse dense and BM25 results; `dense_query` overrides the text that gets embedded."""
         lists = {
-            "dense": self._search(self.dense_store, query, self.candidates, "dense"),
+            "dense": self._search(self.dense_store, dense_query or query, self.candidates, "dense"),
             "bm25": self._search(self.sparse_store, query, self.candidates, "bm25"),
         }
         return rrf_fuse(lists, k=self.rrf_k)[: self.k]
