@@ -1,0 +1,5763 @@
+{
+  "config": "multi+hybrid",
+  "n_queries": 300,
+  "created_at": "2026-12-12T16:08:18+00:00",
+  "metrics": {
+    "ndcg@10": 0.7549,
+    "mrr@10": 0.7173,
+    "recall@5": 0.8217,
+    "recall@10": 0.8938,
+    "recall@50": 0.9567
+  },
+  "latency_ms": {
+    "p50": 1347.8,
+    "p95": 1859.4,
+    "mean": 1392.2
+  },
+  "per_query": {
+    "1": {
+      "query": "0-dimensional biomaterials show inductive properties.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "31715818"
+      ],
+      "top10": [
+        "17388232",
+        "31715818",
+        "21456232",
+        "1469751",
+        "40212412",
+        "10607877",
+        "6863070",
+        "38037690",
+        "4346436",
+        "6308416"
+      ]
+    },
+    "3": {
+      "query": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "14717500"
+      ],
+      "top10": [
+        "2739854",
+        "14717500",
+        "4632921",
+        "23389795",
+        "19058822",
+        "4414547",
+        "4378885",
+        "10944947",
+        "13519661",
+        "9196472"
+      ]
+    },
+    "5": {
+      "query": "1/2000 in UK have abnormal PrP positivity.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13734012"
+      ],
+      "top10": [
+        "13734012",
+        "18617259",
+        "17333231",
+        "42240424",
+        "1292369",
+        "695938",
+        "27063470",
+        "1583041",
+        "21550246",
+        "23124332"
+      ]
+    },
+    "13": {
+      "query": "5% of perinatal mortality is due to low birth weight.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "1606628"
+      ],
+      "top10": [
+        "1263446",
+        "7662395",
+        "30786800",
+        "26611834",
+        "35714909",
+        "8842332",
+        "11360768",
+        "17450673",
+        "16204011",
+        "49429882"
+      ]
+    },
+    "36": {
+      "query": "A deficiency of vitamin B12 increases blood levels of homocysteine.",
+      "ndcg@10": 0.1772,
+      "relevant": [
+        "11705328",
+        "5152028"
+      ],
+      "top10": [
+        "18557974",
+        "42441846",
+        "37424881",
+        "18256197",
+        "33409100",
+        "21636085",
+        "3215494",
+        "9813098",
+        "24049225",
+        "11705328"
+      ]
+    },
+    "42": {
+      "query": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "18174210"
+      ],
+      "top10": [
+        "18174210",
+        "40913091",
+        "4449524",
+        "6315132",
+        "45218443",
+        "27162821",
+        "27889071",
+        "18256197",
+        "1145473",
+        "42373943"
+      ]
+    },
+    "48": {
+      "query": "A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13734012"
+      ],
+      "top10": [
+        "13734012",
+        "18617259",
+        "11349166",
+        "27063470",
+        "23203102",
+        "5850219",
+        "29955650",
+        "3078080",
+        "15129362",
+        "7485455"
+      ]
+    },
+    "49": {
+      "query": "ADAR1 binds to Dicer to cleave pre-miRNA.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "5953485"
+      ],
+      "top10": [
+        "5953485",
+        "23913146",
+        "5702790",
+        "15590539",
+        "22362025",
+        "5409325",
+        "12652963",
+        "23727313",
+        "8006440",
+        "9159495"
+      ]
+    },
+    "50": {
+      "query": "AIRE is expressed in some skin tumors.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12580014"
+      ],
+      "top10": [
+        "12580014",
+        "18488986",
+        "25738896",
+        "13989491",
+        "15405204",
+        "39559521",
+        "19736671",
+        "29785642",
+        "8354687",
+        "4561402"
+      ]
+    },
+    "51": {
+      "query": "ALDH1 expression is associated with better breast cancer outcomes.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "45638119"
+      ],
+      "top10": [
+        "45638119",
+        "24349992",
+        "4429932",
+        "14972169",
+        "16734530",
+        "21181273",
+        "1554348",
+        "14663842",
+        "20886584",
+        "7821634"
+      ]
+    },
+    "53": {
+      "query": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "45638119"
+      ],
+      "top10": [
+        "45638119",
+        "24349992",
+        "20886584",
+        "21181273",
+        "38623601",
+        "1171121",
+        "14663842",
+        "15113221",
+        "7821634",
+        "3067015"
+      ]
+    },
+    "54": {
+      "query": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "49556906"
+      ],
+      "top10": [
+        "3973445",
+        "49556906",
+        "1590744",
+        "24721866",
+        "9752604",
+        "3419709",
+        "5172048",
+        "22621251",
+        "22036571",
+        "9899292"
+      ]
+    },
+    "56": {
+      "query": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4709641"
+      ],
+      "top10": [
+        "4709641",
+        "4459491",
+        "11659421",
+        "15347087",
+        "36637129",
+        "14434123",
+        "10795063",
+        "4407385",
+        "13814480",
+        "13969173"
+      ]
+    },
+    "57": {
+      "query": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4709641"
+      ],
+      "top10": [
+        "4709641",
+        "4459491",
+        "11659421",
+        "15347087",
+        "36637129",
+        "14434123",
+        "22185730",
+        "10795063",
+        "13814480",
+        "4407385"
+      ]
+    },
+    "70": {
+      "query": "Activation of PPM1D suppresses p53 function.",
+      "ndcg@10": 0.9197,
+      "relevant": [
+        "4414547",
+        "5956380"
+      ],
+      "top10": [
+        "5956380",
+        "5254463",
+        "4414547",
+        "35684881",
+        "11903247",
+        "7225911",
+        "21307488",
+        "4389394",
+        "21521236",
+        "31624828"
+      ]
+    },
+    "72": {
+      "query": "Activator-inhibitor pairs are provided dorsally by Admpchordin.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "6076903"
+      ],
+      "top10": [
+        "6076903",
+        "1031534",
+        "14492964",
+        "39291138",
+        "39763465",
+        "38380061",
+        "14296612",
+        "10666475",
+        "8997410",
+        "35008773"
+      ]
+    },
+    "75": {
+      "query": "Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4387784"
+      ],
+      "top10": [
+        "4387784",
+        "13965483",
+        "25657127",
+        "2837758",
+        "37768883",
+        "29214508",
+        "20330519",
+        "36233757",
+        "26488879",
+        "29367554"
+      ]
+    },
+    "94": {
+      "query": "Albendazole is used to treat lymphatic filariasis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1215116"
+      ],
+      "top10": [
+        "1215116",
+        "6491532",
+        "20610557",
+        "21479231",
+        "13966946",
+        "16787954",
+        "10617916",
+        "18025240",
+        "9110810",
+        "46926352"
+      ]
+    },
+    "99": {
+      "query": "Alizarin forms hydrogen bonds with residues involved in PGAM1 substrate binding.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "18810195"
+      ],
+      "top10": [
+        "21754541",
+        "2617858",
+        "18810195",
+        "22444939",
+        "9875570",
+        "1383826",
+        "6788835",
+        "14275671",
+        "30208015",
+        "6974477"
+      ]
+    },
+    "100": {
+      "query": "All hematopoietic stem cells segregate their chromosomes randomly.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4381486"
+      ],
+      "top10": [
+        "4381486",
+        "17601006",
+        "14550841",
+        "4391817",
+        "3321943",
+        "34103335",
+        "25550665",
+        "11674288",
+        "4398832",
+        "13048272"
+      ]
+    },
+    "113": {
+      "query": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "6157837"
+      ],
+      "top10": [
+        "6157837",
+        "25816994",
+        "14584755",
+        "1759213",
+        "44030361",
+        "23377475",
+        "14121786",
+        "3825750",
+        "32463364",
+        "27428509"
+      ]
+    },
+    "115": {
+      "query": "Anthrax spores can be disposed of easily after they are dispersed.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "33872649"
+      ],
+      "top10": [
+        "33872649",
+        "2140513",
+        "18855191",
+        "1234098",
+        "38296571",
+        "15879544",
+        "109795294",
+        "34760396",
+        "1631583",
+        "35321950"
+      ]
+    },
+    "118": {
+      "query": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "6372244"
+      ],
+      "top10": [
+        "6372244",
+        "4465735",
+        "32454714",
+        "13714201",
+        "34603465",
+        "52805891",
+        "41165286",
+        "12658073",
+        "4492358",
+        "33684572"
+      ]
+    },
+    "124": {
+      "query": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4883040"
+      ],
+      "top10": [
+        "4883040",
+        "13899137",
+        "7111021",
+        "39984099",
+        "1986482",
+        "14319754",
+        "31363207",
+        "21479231",
+        "32012666",
+        "13071728"
+      ]
+    },
+    "127": {
+      "query": "Arginine 90 in p150n is important for interaction with EB1.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "21598000"
+      ],
+      "top10": [
+        "35231675",
+        "21598000",
+        "7549811",
+        "40721190",
+        "32587939",
+        "38623601",
+        "21943141",
+        "32250572",
+        "293661",
+        "22029384"
+      ]
+    },
+    "128": {
+      "query": "Arterioles have a larger lumen diameter than venules.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "8290953"
+      ],
+      "top10": [
+        "6070278",
+        "12549585",
+        "5254741",
+        "25175997",
+        "24998764",
+        "79447",
+        "23513718",
+        "12513972",
+        "27550580",
+        "1122279"
+      ]
+    },
+    "129": {
+      "query": "Articles published in open access format are less likely to be cited than traditional journals.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "27768226"
+      ],
+      "top10": [
+        "27768226",
+        "4688277",
+        "16979690",
+        "6477536",
+        "22711954",
+        "17402386",
+        "39652608",
+        "10795063",
+        "36202354",
+        "24077493"
+      ]
+    },
+    "130": {
+      "query": "Articles published in open access format are more likely to be cited than traditional journals.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "27768226"
+      ],
+      "top10": [
+        "27768226",
+        "4688277",
+        "16979690",
+        "6477536",
+        "39652608",
+        "22711954",
+        "790598",
+        "23841828",
+        "17402386",
+        "25938251"
+      ]
+    },
+    "132": {
+      "query": "Aspirin inhibits the production of PGE2.",
+      "ndcg@10": 0.3155,
+      "relevant": [
+        "7975937"
+      ],
+      "top10": [
+        "27615329",
+        "21181273",
+        "2443495",
+        "58006489",
+        "3866315",
+        "45401535",
+        "6407356",
+        "7975937",
+        "6923961",
+        "6945691"
+      ]
+    },
+    "133": {
+      "query": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
+      "ndcg@10": 0.8496,
+      "relevant": [
+        "12640810",
+        "16280642",
+        "17934082",
+        "38485364",
+        "6969753"
+      ],
+      "top10": [
+        "16280642",
+        "86694016",
+        "12640810",
+        "14328288",
+        "35660758",
+        "6969753",
+        "17934082",
+        "38485364",
+        "11200685",
+        "5821617"
+      ]
+    },
+    "137": {
+      "query": "Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "26016929"
+      ],
+      "top10": [
+        "26016929",
+        "457630",
+        "31208367",
+        "26668245",
+        "10893238",
+        "24285403",
+        "21274919",
+        "5698494",
+        "26067999",
+        "1287809"
+      ]
+    },
+    "141": {
+      "query": "Auditory entrainment is strengthened when people see congruent visual and auditory information.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "14437255",
+        "6955746"
+      ],
+      "top10": [
+        "14437255",
+        "6955746",
+        "10624000",
+        "38794814",
+        "36860856",
+        "313394",
+        "23331269",
+        "6431384",
+        "41182002",
+        "3099497"
+      ]
+    },
+    "142": {
+      "query": "Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10582939"
+      ],
+      "top10": [
+        "10582939",
+        "40164383",
+        "24101431",
+        "4416964",
+        "43587663",
+        "23915841",
+        "14647747",
+        "24795767",
+        "5597586",
+        "301866"
+      ]
+    },
+    "143": {
+      "query": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10582939"
+      ],
+      "top10": [
+        "10582939",
+        "40164383",
+        "24101431",
+        "4416964",
+        "24795767",
+        "43587663",
+        "51728753",
+        "30398773",
+        "7224723",
+        "23915841"
+      ]
+    },
+    "146": {
+      "query": "Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10582939"
+      ],
+      "top10": [
+        "10582939",
+        "40164383",
+        "4416964",
+        "24101431",
+        "13398997",
+        "8790729",
+        "14647747",
+        "27615329",
+        "10128893",
+        "51728753"
+      ]
+    },
+    "148": {
+      "query": "Autophagy declines in aged organisms.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1084345"
+      ],
+      "top10": [
+        "1084345",
+        "10012166",
+        "56528795",
+        "3230557",
+        "3202143",
+        "2466614",
+        "9159495",
+        "15728433",
+        "24632480",
+        "24347647"
+      ]
+    },
+    "163": {
+      "query": "Bariatric surgery has a positive impact on mental health.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "18872233"
+      ],
+      "top10": [
+        "18872233",
+        "43220289",
+        "19071857",
+        "40949706",
+        "5824985",
+        "7627167",
+        "20130904",
+        "29022271",
+        "2158500",
+        "40078758"
+      ]
+    },
+    "171": {
+      "query": "Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12670680"
+      ],
+      "top10": [
+        "12670680",
+        "28149602",
+        "28015516",
+        "14938990",
+        "5448119",
+        "14853989",
+        "1049501",
+        "1834762",
+        "13106686",
+        "7115651"
+      ]
+    },
+    "179": {
+      "query": "Birth-weight is positively associated with breast cancer.",
+      "ndcg@10": 0.9709,
+      "relevant": [
+        "16322674",
+        "17450673",
+        "23557241",
+        "27123743"
+      ],
+      "top10": [
+        "17450673",
+        "27123743",
+        "23557241",
+        "5487448",
+        "37480103",
+        "16322674",
+        "38784540",
+        "16098747",
+        "13831842",
+        "32534305"
+      ]
+    },
+    "180": {
+      "query": "Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16966326"
+      ],
+      "top10": [
+        "16966326",
+        "9217800",
+        "4889228",
+        "13380011",
+        "7042304",
+        "16605494",
+        "26336593",
+        "14893425",
+        "13717103",
+        "14496749"
+      ]
+    },
+    "183": {
+      "query": "Bone marrow cells contribute to adult macrophage compartments.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12827098"
+      ],
+      "top10": [
+        "12827098",
+        "7521113",
+        "46193388",
+        "22406695",
+        "3495456",
+        "22973574",
+        "42465769",
+        "36444198",
+        "25148216",
+        "9412420"
+      ]
+    },
+    "185": {
+      "query": "Breast cancer development is determined exclusively by genetic factors.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "18340282"
+      ],
+      "top10": [
+        "23557241",
+        "22975806",
+        "18340282",
+        "20280410",
+        "27123743",
+        "13007205",
+        "17450673",
+        "19736671",
+        "4414547",
+        "13519661"
+      ]
+    },
+    "198": {
+      "query": "CCL19 is absent within dLNs.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "2177022"
+      ],
+      "top10": [
+        "2177022",
+        "25942757",
+        "13778710",
+        "17934603",
+        "20148808",
+        "27567994",
+        "29347970",
+        "11020556",
+        "13231899",
+        "17327939"
+      ]
+    },
+    "208": {
+      "query": "CHEK2 is not associated with breast cancer.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13519661"
+      ],
+      "top10": [
+        "13519661",
+        "20280410",
+        "9394119",
+        "22975806",
+        "17088791",
+        "4414547",
+        "18340282",
+        "27123743",
+        "24144677",
+        "20886584"
+      ]
+    },
+    "212": {
+      "query": "CR is associated with higher methylation age.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "22038539"
+      ],
+      "top10": [
+        "22038539",
+        "4434951",
+        "9291668",
+        "7808055",
+        "11935250",
+        "23017040",
+        "14475235",
+        "4679264",
+        "663464",
+        "6042706"
+      ]
+    },
+    "213": {
+      "query": "CRP is not predictive of postoperative mortality following Coronary Artery Bypass Graft (CABG) surgery.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "13625993"
+      ],
+      "top10": [
+        "27054878",
+        "20887554",
+        "13625993",
+        "9846940",
+        "25028913",
+        "21048969",
+        "40156901",
+        "72933407",
+        "2391552",
+        "750781"
+      ]
+    },
+    "216": {
+      "query": "CX3CR1 on the Th2 cells impairs T cell survival",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "21366394"
+      ],
+      "top10": [
+        "21366394",
+        "6123924",
+        "5508750",
+        "17934603",
+        "8563659",
+        "22198971",
+        "10359591",
+        "24387017",
+        "17463549",
+        "2042250"
+      ]
+    },
+    "217": {
+      "query": "CX3CR1 on the Th2 cells promotes T cell survival",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "21366394"
+      ],
+      "top10": [
+        "21366394",
+        "6123924",
+        "5508750",
+        "8563659",
+        "7521113",
+        "21363424",
+        "10359591",
+        "38502066",
+        "12058271",
+        "2042250"
+      ]
+    },
+    "218": {
+      "query": "CX3CR1 on the Th2 cells promotes airway inflammation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "21366394"
+      ],
+      "top10": [
+        "21366394",
+        "40365566",
+        "883747",
+        "696006",
+        "20311968",
+        "1800734",
+        "2844490",
+        "26068103",
+        "2042250",
+        "20148808"
+      ]
+    },
+    "219": {
+      "query": "CX3CR1 on the Th2 cells suppresses airway inflammation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "21366394"
+      ],
+      "top10": [
+        "21366394",
+        "20311968",
+        "40365566",
+        "1800734",
+        "696006",
+        "883747",
+        "26068103",
+        "7281161",
+        "2042250",
+        "20148808"
+      ]
+    },
+    "230": {
+      "query": "Carriers of the alcohol aldehyde dehydrogenase deficiency mutation drink less that non-carries.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "3067015"
+      ],
+      "top10": [
+        "3067015",
+        "71625969",
+        "52072815",
+        "38028419",
+        "45638119",
+        "3222187",
+        "11090688",
+        "24019260",
+        "20280410",
+        "5939172"
+      ]
+    },
+    "232": {
+      "query": "Cataract and trachoma are the primary cause of blindness in Southern Sudan.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "10536636"
+      ],
+      "top10": [
+        "7655029",
+        "10536636",
+        "29090823",
+        "457630",
+        "1215116",
+        "8298120",
+        "25938221",
+        "25069745",
+        "19824183",
+        "21914176"
+      ]
+    },
+    "233": {
+      "query": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4388470"
+      ],
+      "top10": [
+        "4388470",
+        "12232678",
+        "41380943",
+        "16963081",
+        "36708463",
+        "28928964",
+        "40971746",
+        "28390999",
+        "3823862",
+        "13702924"
+      ]
+    },
+    "236": {
+      "query": "Cell autonomous sex determination in somatic cells occurs in Passeriformes.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4388470"
+      ],
+      "top10": [
+        "4388470",
+        "12232678",
+        "36708463",
+        "28928964",
+        "28390999",
+        "41380943",
+        "16963081",
+        "23581096",
+        "40971746",
+        "13702924"
+      ]
+    },
+    "237": {
+      "query": "Cells lacking clpC have a defect in sporulation efficiency in Bacillus subtilis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4942718"
+      ],
+      "top10": [
+        "4942718",
+        "34386619",
+        "12881593",
+        "24706198",
+        "21943141",
+        "17416520",
+        "35085326",
+        "12824568",
+        "5473074",
+        "2851611"
+      ]
+    },
+    "238": {
+      "query": "Cells undergoing methionine restriction may activate miRNAs.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "2251426"
+      ],
+      "top10": [
+        "6820680",
+        "28704738",
+        "13964633",
+        "36654066",
+        "37438296",
+        "2000038",
+        "21909315",
+        "23727313",
+        "18421962",
+        "4418112"
+      ]
+    },
+    "239": {
+      "query": "Cellular aging closely links to an older appearance.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "14079881"
+      ],
+      "top10": [
+        "3230557",
+        "14079881",
+        "19343151",
+        "22264117",
+        "2466614",
+        "7808055",
+        "9291668",
+        "6599693",
+        "7042304",
+        "7468449"
+      ]
+    },
+    "248": {
+      "query": "Chenodeosycholic acid treatment increases whole-body energy expenditure.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1568684"
+      ],
+      "top10": [
+        "1568684",
+        "38025907",
+        "11238784",
+        "2030623",
+        "24917562",
+        "23369842",
+        "23601616",
+        "21993510",
+        "36889513",
+        "21547032"
+      ]
+    },
+    "249": {
+      "query": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1568684"
+      ],
+      "top10": [
+        "1568684",
+        "38025907",
+        "11238784",
+        "36889513",
+        "12280462",
+        "23369842",
+        "6372244",
+        "2030623",
+        "5152028",
+        "21636085"
+      ]
+    },
+    "261": {
+      "query": "Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",
+      "ndcg@10": 0.5438,
+      "relevant": [
+        "10697096",
+        "1122279"
+      ],
+      "top10": [
+        "25822299",
+        "32322418",
+        "1122279",
+        "46743299",
+        "10697096",
+        "17097974",
+        "79447",
+        "29148743",
+        "752423",
+        "35271381"
+      ]
+    },
+    "268": {
+      "query": "Cold exposure increases BAT recruitment.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "970012"
+      ],
+      "top10": [
+        "29381091",
+        "4319174",
+        "14865329",
+        "970012",
+        "20532591",
+        "32955023",
+        "36838958",
+        "25687558",
+        "34582256",
+        "1568684"
+      ]
+    },
+    "269": {
+      "query": "Cold exposure reduces BAT recruitment.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "970012"
+      ],
+      "top10": [
+        "29381091",
+        "4319174",
+        "14865329",
+        "970012",
+        "25687558",
+        "20532591",
+        "36838958",
+        "32955023",
+        "34582256",
+        "40232172"
+      ]
+    },
+    "274": {
+      "query": "Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "11614737"
+      ],
+      "top10": [
+        "11614737",
+        "5114940",
+        "34369306",
+        "8570690",
+        "5551138",
+        "24019260",
+        "7552215",
+        "44384384",
+        "6112053",
+        "7639744"
+      ]
+    },
+    "275": {
+      "query": "Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.",
+      "ndcg@10": 0.6173,
+      "relevant": [
+        "14241418",
+        "14819804",
+        "4961038"
+      ],
+      "top10": [
+        "4961038",
+        "4920376",
+        "24190159",
+        "36310858",
+        "7317051",
+        "85665741",
+        "28651643",
+        "14819804",
+        "3360428",
+        "4702639"
+      ]
+    },
+    "279": {
+      "query": "Commelina yellow mottle virus' (ComYMV) genome consists of 7489 baise pairs.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "14376683"
+      ],
+      "top10": [
+        "14376683",
+        "37677954",
+        "14185503",
+        "16172576",
+        "10335603",
+        "25536577",
+        "152245",
+        "83667891",
+        "9704467",
+        "35711485"
+      ]
+    },
+    "294": {
+      "query": "Crossover hot spots are not found within gene promoters in Saccharomyces cerevisiae.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10874408"
+      ],
+      "top10": [
+        "10874408",
+        "1256116",
+        "365896",
+        "8148304",
+        "11527822",
+        "41811327",
+        "3367829",
+        "17240457",
+        "4305576",
+        "8250852"
+      ]
+    },
+    "295": {
+      "query": "Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "20310709"
+      ],
+      "top10": [
+        "29423324",
+        "24044977",
+        "20310709",
+        "1022115",
+        "23460562",
+        "11415809",
+        "883747",
+        "13231899",
+        "11020556",
+        "26702468"
+      ]
+    },
+    "298": {
+      "query": "Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "39381118"
+      ],
+      "top10": [
+        "39381118",
+        "23887844",
+        "25439264",
+        "8654183",
+        "23403754",
+        "40232172",
+        "34439544",
+        "14848619",
+        "10852047",
+        "15836115"
+      ]
+    },
+    "300": {
+      "query": "Cytosolic proteins bind to iron-responsive elements on mRNAs coding for DMT1. Cytosolic proteins bind to iron-responsive elements on mRNAs coding for proteins involved in iron uptake.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "3553087"
+      ],
+      "top10": [
+        "3553087",
+        "16120395",
+        "15551129",
+        "3105781",
+        "23727313",
+        "23634484",
+        "21622715",
+        "8698857",
+        "40721190",
+        "935538"
+      ]
+    },
+    "303": {
+      "query": "DMRT1 is a sex-determining gene that is epigenetically regulated by the MHM region.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "4388470"
+      ],
+      "top10": [
+        "4085204",
+        "2151983",
+        "8548635",
+        "4434951",
+        "4392608",
+        "4421547",
+        "7988832",
+        "13639330",
+        "12232678",
+        "28928964"
+      ]
+    },
+    "312": {
+      "query": "De novo assembly of sequence data has more specific contigs than unassembled sequence data.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "6173523"
+      ],
+      "top10": [
+        "14464451",
+        "32770503",
+        "13123189",
+        "6173523",
+        "14185503",
+        "17447653",
+        "45200347",
+        "27061085",
+        "7324039",
+        "10944947"
+      ]
+    },
+    "314": {
+      "query": "Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "4347374"
+      ],
+      "top10": [
+        "2638387",
+        "544971",
+        "4347374",
+        "25787749",
+        "12922760",
+        "16472469",
+        "20996244",
+        "16217855",
+        "6386930",
+        "25813706"
+      ]
+    },
+    "324": {
+      "query": "Deleting Raptor reduces G-CSF levels.",
+      "ndcg@10": 0.3869,
+      "relevant": [
+        "2014909"
+      ],
+      "top10": [
+        "13509809",
+        "24612804",
+        "15248287",
+        "5774746",
+        "2014909",
+        "22174015",
+        "4658268",
+        "6334188",
+        "42465769",
+        "19510470"
+      ]
+    },
+    "327": {
+      "query": "Deletion of \u03b1v\u03b28 does not result in a spontaneous inflammatory phenotype.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "17997584"
+      ],
+      "top10": [
+        "17997584",
+        "23912923",
+        "14407673",
+        "6270720",
+        "3984231",
+        "12130690",
+        "15405204",
+        "19482914",
+        "25576204",
+        "16355392"
+      ]
+    },
+    "338": {
+      "query": "Dexamethasone decreases risk of postoperative bleeding.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "23349986"
+      ],
+      "top10": [
+        "23349986",
+        "24211561",
+        "36288526",
+        "9846940",
+        "20887554",
+        "40156901",
+        "8814634",
+        "44562221",
+        "13514898",
+        "2391552"
+      ]
+    },
+    "343": {
+      "query": "Diabetic patients with acute coronary syndrome experience increased short-term and long-term risk for bleeding events.",
+      "ndcg@10": 0.9197,
+      "relevant": [
+        "5884524",
+        "7873737"
+      ],
+      "top10": [
+        "5884524",
+        "23783727",
+        "7873737",
+        "6158879",
+        "38630735",
+        "7640792",
+        "13448422",
+        "44384384",
+        "2842550",
+        "13282296"
+      ]
+    },
+    "350": {
+      "query": "Discrimination between the initiator and elongation tRNAs depends on the translation initiation factor IF3.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16927286"
+      ],
+      "top10": [
+        "16927286",
+        "23342686",
+        "13552682",
+        "12149169",
+        "1748921",
+        "13072112",
+        "34498325",
+        "29788648",
+        "30261663",
+        "10443642"
+      ]
+    },
+    "354": {
+      "query": "Downregulation and mislocalization of Scribble prevents cell transformation and mammary tumorigenesis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "8774475"
+      ],
+      "top10": [
+        "8774475",
+        "1241113",
+        "16086778",
+        "20183360",
+        "17648235",
+        "1866911",
+        "2014909",
+        "24349992",
+        "25576204",
+        "1379127"
+      ]
+    },
+    "362": {
+      "query": "During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "38587347"
+      ],
+      "top10": [
+        "38587347",
+        "15488881",
+        "9705208",
+        "10354110",
+        "35256900",
+        "5003144",
+        "7370282",
+        "15058155",
+        "38899659",
+        "8629328"
+      ]
+    },
+    "380": {
+      "query": "Enhanced early production of inflammatory chemokines improves viral control in the lung.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "19005293"
+      ],
+      "top10": [
+        "19005293",
+        "26068103",
+        "67045088",
+        "219475",
+        "3835423",
+        "15425958",
+        "10648422",
+        "26030079",
+        "2248870",
+        "35395662"
+      ]
+    },
+    "384": {
+      "query": "Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "13770184"
+      ],
+      "top10": [
+        "51972698",
+        "581832",
+        "13770184",
+        "25451374",
+        "10071552",
+        "14682243",
+        "8582337",
+        "14319754",
+        "3716075",
+        "21274919"
+      ]
+    },
+    "385": {
+      "query": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.",
+      "ndcg@10": 0.6934,
+      "relevant": [
+        "9767444",
+        "9955779"
+      ],
+      "top10": [
+        "1032372",
+        "9767444",
+        "9955779",
+        "20501163",
+        "20610557",
+        "1243475",
+        "27270151",
+        "2405259",
+        "7975937",
+        "2030623"
+      ]
+    },
+    "386": {
+      "query": "Errors in peripheral IV drug administration are most common during bolus administration and multiple-step medicine preparations.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16495649"
+      ],
+      "top10": [
+        "16495649",
+        "42404093",
+        "21260231",
+        "12258338",
+        "38799797",
+        "34544514",
+        "39300105",
+        "79231308",
+        "21958900",
+        "4910408"
+      ]
+    },
+    "388": {
+      "query": "Ethanol stress decreases the expression of IBP in bacteria.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1148122"
+      ],
+      "top10": [
+        "1148122",
+        "21602220",
+        "12881593",
+        "26596106",
+        "25510546",
+        "471735",
+        "34386619",
+        "1554348",
+        "4641348",
+        "34603465"
+      ]
+    },
+    "399": {
+      "query": "Exposure to fine particulate air pollution is relate to anxiety prevalence.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "791050"
+      ],
+      "top10": [
+        "791050",
+        "471921",
+        "21003930",
+        "42387637",
+        "13770184",
+        "32357890",
+        "7285256",
+        "1781626",
+        "456304",
+        "36211049"
+      ]
+    },
+    "410": {
+      "query": "Febrile seizures increase the threshold for development of epilepsy.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "14924526"
+      ],
+      "top10": [
+        "14924526",
+        "15889329",
+        "37592824",
+        "29723642",
+        "23670644",
+        "30534237",
+        "35520219",
+        "1410197",
+        "25416944",
+        "116792"
+      ]
+    },
+    "411": {
+      "query": "Febrile seizures reduce the threshold for development of epilepsy.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "14924526"
+      ],
+      "top10": [
+        "14924526",
+        "15889329",
+        "29723642",
+        "23670644",
+        "1410197",
+        "37592824",
+        "35520219",
+        "30534237",
+        "116792",
+        "599582"
+      ]
+    },
+    "415": {
+      "query": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.",
+      "ndcg@10": 0.3869,
+      "relevant": [
+        "6309659"
+      ],
+      "top10": [
+        "51386222",
+        "12443371",
+        "20937018",
+        "4709641",
+        "6309659",
+        "18852643",
+        "24530130",
+        "14682243",
+        "4505748",
+        "6947286"
+      ]
+    },
+    "421": {
+      "query": "Flexible molecules experience greater steric hindrance in the tumor microenviroment than rigid molecules.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "11172205"
+      ],
+      "top10": [
+        "1065627",
+        "17388232",
+        "2060137",
+        "15327601",
+        "4346436",
+        "10607877",
+        "4346731",
+        "22712546",
+        "23698769",
+        "19736671"
+      ]
+    },
+    "431": {
+      "query": "FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "28937856"
+      ],
+      "top10": [
+        "19922508",
+        "23887844",
+        "28937856",
+        "14496749",
+        "14848619",
+        "29429111",
+        "4399311",
+        "14092737",
+        "15836115",
+        "10698739"
+      ]
+    },
+    "436": {
+      "query": "Free histones are degraded by a Rad53-dependent mechanism once DNA has been replicated.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "14637235"
+      ],
+      "top10": [
+        "14637235",
+        "16644043",
+        "28271439",
+        "42267740",
+        "14332945",
+        "1635872",
+        "12909503",
+        "26083387",
+        "406733",
+        "13907427"
+      ]
+    },
+    "437": {
+      "query": "Functional consequences of genomic alterations due to Myelodysplastic syndrome (MDS) are poorly understood due to the lack of an animal model.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "18399038"
+      ],
+      "top10": [
+        "2359152",
+        "5765455",
+        "5782614",
+        "3391547",
+        "39851630",
+        "3863543",
+        "5836",
+        "6000423",
+        "24466904",
+        "33677323"
+      ]
+    },
+    "439": {
+      "query": "Fz/PCP-dependent Pk localizes to the anterior membrane of neuroectoderm cells during zebrafish neuralation",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4423559"
+      ],
+      "top10": [
+        "4423559",
+        "18575183",
+        "7093809",
+        "17017465",
+        "5944514",
+        "317204",
+        "19485649",
+        "4932668",
+        "6285534",
+        "17685207"
+      ]
+    },
+    "440": {
+      "query": "Fz/PCP-dependent Pk localizes to the anterior membrane of notochord cells during zebrafish neuralation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4423559"
+      ],
+      "top10": [
+        "4423559",
+        "18575183",
+        "7093809",
+        "4932668",
+        "5944514",
+        "17017465",
+        "39763465",
+        "4350400",
+        "9629682",
+        "16128711"
+      ]
+    },
+    "443": {
+      "query": "GATA-3 is important for hematopoietic stem cell (HSC) function.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10165258"
+      ],
+      "top10": [
+        "10165258",
+        "30714190",
+        "13048272",
+        "9911547",
+        "11951999",
+        "10015292",
+        "3321943",
+        "54561384",
+        "17271462",
+        "40234452"
+      ]
+    },
+    "452": {
+      "query": "Gene expression does not vary appreciably across genetically identical cells.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "12804937",
+        "464511"
+      ],
+      "top10": [
+        "16237005",
+        "37437064",
+        "4378885",
+        "40254495",
+        "4928282",
+        "9154703",
+        "4300851",
+        "2000038",
+        "9196472",
+        "54561709"
+      ]
+    },
+    "475": {
+      "query": "Glycolysis is one of the primary glycometabolic pathways in cells.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "18678095"
+      ],
+      "top10": [
+        "23887844",
+        "13613916",
+        "7875158",
+        "35543846",
+        "6061927",
+        "27647593",
+        "19205437",
+        "20672596",
+        "8724666",
+        "3468459"
+      ]
+    },
+    "478": {
+      "query": "Golli-deficient T-cells prefer to differentiate into an anergic phenotype in the adaptive immune response when there are increased levels of Ca2+ in the cytosol.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "14767844"
+      ],
+      "top10": [
+        "14767844",
+        "1605392",
+        "5508750",
+        "13283919",
+        "34905328",
+        "34854444",
+        "3788528",
+        "10562341",
+        "35467590",
+        "20344442"
+      ]
+    },
+    "491": {
+      "query": "HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "56893404"
+      ],
+      "top10": [
+        "56893404",
+        "25571386",
+        "1840993",
+        "13450938",
+        "43311750",
+        "16527698",
+        "31347396",
+        "8524891",
+        "30983338",
+        "15663829"
+      ]
+    },
+    "501": {
+      "query": "Headaches are not correlated with cognitive impairment.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "17930286"
+      ],
+      "top10": [
+        "17930286",
+        "24865781",
+        "21274919",
+        "32463364",
+        "24148722",
+        "44830890",
+        "42095718",
+        "12667988",
+        "8672737",
+        "6191684"
+      ]
+    },
+    "502": {
+      "query": "Healthcare delivery efficiency in crowded delivery centers is impaired by improving structural, logistical, and interpersonal elements.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "13071728"
+      ],
+      "top10": [
+        "13906581",
+        "21323587",
+        "21377587",
+        "7419612",
+        "70516463",
+        "39059143",
+        "6421734",
+        "14021596",
+        "3222122",
+        "79231308"
+      ]
+    },
+    "507": {
+      "query": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "30774694"
+      ],
+      "top10": [
+        "7433668",
+        "30774694",
+        "16066726",
+        "24707550",
+        "22908536",
+        "11837657",
+        "26751583",
+        "22852120",
+        "23801039",
+        "38043606"
+      ]
+    },
+    "508": {
+      "query": "Hematopoietic Stem Cell purification reaches purity rate of up to 50%.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "13980338"
+      ],
+      "top10": [
+        "40234452",
+        "54561384",
+        "12742164",
+        "27910499",
+        "25985964",
+        "623486",
+        "4381486",
+        "25516011",
+        "14550841",
+        "4417177"
+      ]
+    },
+    "513": {
+      "query": "High cardiopulmonary fitness causes increased mortality rate.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "13230773"
+      ],
+      "top10": [
+        "12770738",
+        "13230773",
+        "2424794",
+        "24918110",
+        "6647414",
+        "195689316",
+        "11630388",
+        "21048969",
+        "4463588",
+        "25293616"
+      ]
+    },
+    "514": {
+      "query": "High dietary calcium intakes are unnecessary for prevention of secondary hyperparathyroidism in subjects with 25(OH)D levels above 75 nmol/liter.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16256507"
+      ],
+      "top10": [
+        "16256507",
+        "3034412",
+        "4462079",
+        "36960449",
+        "26409363",
+        "9555784",
+        "21553394",
+        "13312471",
+        "12074066",
+        "25259746"
+      ]
+    },
+    "516": {
+      "query": "High levels of CRP reduces the risk of exacerbations in chronic obstructive pulmonary disease (COPD).",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "29564505"
+      ],
+      "top10": [
+        "29564505",
+        "18988265",
+        "21287352",
+        "20109325",
+        "2032877",
+        "26107000",
+        "21003930",
+        "3580005",
+        "3553087",
+        "25319221"
+      ]
+    },
+    "517": {
+      "query": "High levels of copeptin decrease risk of diabetes.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "15663829"
+      ],
+      "top10": [
+        "19658917",
+        "6176498",
+        "23577867",
+        "1711571",
+        "17656445",
+        "31890716",
+        "17324544",
+        "27166444",
+        "11481946",
+        "31564409"
+      ]
+    },
+    "521": {
+      "query": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "34873974"
+      ],
+      "top10": [
+        "34873974",
+        "29526125",
+        "3056682",
+        "25028913",
+        "5558754",
+        "17897801",
+        "38630735",
+        "32159283",
+        "23633726",
+        "29253460"
+      ]
+    },
+    "525": {
+      "query": "Histone demethylase recruitment and a transient decrease in histone methylation is necessary for ligand-dependent induction of transcription by nuclear receptors.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13639330"
+      ],
+      "top10": [
+        "13639330",
+        "40760684",
+        "29788648",
+        "4547102",
+        "6455142",
+        "5409905",
+        "2151983",
+        "15803282",
+        "18841257",
+        "7426741"
+      ]
+    },
+    "527": {
+      "query": "Homozygous deletion of murine Sbds gene from osterix-expressing mesenchymal stem and progenitor cells (MPCs) prevents oxidative stress.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "3863543"
+      ],
+      "top10": [
+        "1617327",
+        "3863543",
+        "3464191",
+        "9412420",
+        "5765455",
+        "3758260",
+        "12130067",
+        "13509809",
+        "39851630",
+        "25022826"
+      ]
+    },
+    "528": {
+      "query": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "5476778"
+      ],
+      "top10": [
+        "5476778",
+        "24512064",
+        "23326722",
+        "8325952",
+        "22937651",
+        "5867846",
+        "23915841",
+        "27772649",
+        "19327364",
+        "9142761"
+      ]
+    },
+    "532": {
+      "query": "Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12991445"
+      ],
+      "top10": [
+        "12991445",
+        "750781",
+        "13625993",
+        "27054878",
+        "72933407",
+        "21372171",
+        "9846940",
+        "9813098",
+        "40156901",
+        "79447"
+      ]
+    },
+    "533": {
+      "query": "Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12991445"
+      ],
+      "top10": [
+        "12991445",
+        "13625993",
+        "750781",
+        "21372171",
+        "27054878",
+        "72933407",
+        "9846940",
+        "9813098",
+        "79447",
+        "25028913"
+      ]
+    },
+    "535": {
+      "query": "Hypertension is frequently observed in type 1 diabetes patients.",
+      "ndcg@10": 0.301,
+      "relevant": [
+        "39368721"
+      ],
+      "top10": [
+        "43417006",
+        "4506414",
+        "21616324",
+        "27428509",
+        "3801693",
+        "13448422",
+        "44660616",
+        "43483151",
+        "39368721",
+        "11953232"
+      ]
+    },
+    "536": {
+      "query": "Hypocretin neurones induce panicprone state in rats.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16056514"
+      ],
+      "top10": [
+        "16056514",
+        "23869951",
+        "41911192",
+        "4462155",
+        "2158500",
+        "2436602",
+        "649951",
+        "25007443",
+        "14419116",
+        "11886686"
+      ]
+    },
+    "539": {
+      "query": "Hypoglycemia increases the risk of dementia.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13282296"
+      ],
+      "top10": [
+        "13282296",
+        "14682243",
+        "37583120",
+        "11953232",
+        "21274919",
+        "6309659",
+        "21472388",
+        "1904291",
+        "3205945",
+        "20697217"
+      ]
+    },
+    "540": {
+      "query": "Hypothalamic glutamate neurotransmission is crucial to energy balance.",
+      "ndcg@10": 0.4413,
+      "relevant": [
+        "11886686",
+        "25007443"
+      ],
+      "top10": [
+        "17150648",
+        "23869951",
+        "45154987",
+        "11886686",
+        "2225918",
+        "46451940",
+        "4611267",
+        "4469125",
+        "16398827",
+        "25007443"
+      ]
+    },
+    "544": {
+      "query": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "24221369"
+      ],
+      "top10": [
+        "2566674",
+        "11784947",
+        "1970884",
+        "24221369",
+        "3493623",
+        "22495397",
+        "7820043",
+        "5867846",
+        "10627801",
+        "6404801"
+      ]
+    },
+    "549": {
+      "query": "IRG1 has antiviral effects against neurotropic viruses.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "9433958"
+      ],
+      "top10": [
+        "9433958",
+        "44366096",
+        "3493623",
+        "10627801",
+        "7820043",
+        "6501747",
+        "16572581",
+        "20960682",
+        "12885341",
+        "6144969"
+      ]
+    },
+    "551": {
+      "query": "ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "33499189"
+      ],
+      "top10": [
+        "8903143",
+        "33499189",
+        "5914739",
+        "34905328",
+        "2714623",
+        "18758057",
+        "2825380",
+        "9283422",
+        "5836",
+        "41982985"
+      ]
+    },
+    "552": {
+      "query": "IgA plasma cells that are specific for transglutaminase 2 accumulate in the duodenal mucosa on commencement of a gluten-free diet.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1471041"
+      ],
+      "top10": [
+        "1471041",
+        "27772649",
+        "14340571",
+        "13578199",
+        "11415809",
+        "10675756",
+        "21060008",
+        "20829129",
+        "40096222",
+        "26735018"
+      ]
+    },
+    "554": {
+      "query": "Immune complex triggered cell death leads to extracellular release of neutrophil protein HMGB1.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "1049501"
+      ],
+      "top10": [
+        "52925737",
+        "4911006",
+        "11837657",
+        "364522",
+        "21372171",
+        "14853989",
+        "9225850",
+        "9878167",
+        "28015516",
+        "2236768"
+      ]
+    },
+    "560": {
+      "query": "Immune responses result in the development of inflammatory Th17 cells and anti-inflammatory iTregs.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "40096222"
+      ],
+      "top10": [
+        "18546584",
+        "11233339",
+        "19005293",
+        "13398997",
+        "22517564",
+        "1855679",
+        "6767271",
+        "29347970",
+        "13798951",
+        "1022115"
+      ]
+    },
+    "569": {
+      "query": "In adult tissue, most T cells are memory T cells.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "23460562"
+      ],
+      "top10": [
+        "23460562",
+        "5508750",
+        "12966719",
+        "3155731",
+        "37311371",
+        "24879055",
+        "10765888",
+        "3952288",
+        "3835423",
+        "4380287"
+      ]
+    },
+    "575": {
+      "query": "In domesticated populations of Saccharomyces cerevisiae, whole chromosome aneuploidy is very uncommon.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10300888"
+      ],
+      "top10": [
+        "10300888",
+        "8250852",
+        "6106004",
+        "4421746",
+        "9704467",
+        "516867",
+        "26083387",
+        "6599693",
+        "8747771",
+        "16686383"
+      ]
+    },
+    "577": {
+      "query": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "5289038"
+      ],
+      "top10": [
+        "8133050",
+        "5289038",
+        "21392703",
+        "26474812",
+        "40900567",
+        "18074797",
+        "12409683",
+        "13889962",
+        "18174210",
+        "2460304"
+      ]
+    },
+    "578": {
+      "query": "In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "8764879"
+      ],
+      "top10": [
+        "8764879",
+        "12315072",
+        "3559136",
+        "2014909",
+        "1617327",
+        "3863543",
+        "19510470",
+        "25148216",
+        "10795340",
+        "18489989"
+      ]
+    },
+    "587": {
+      "query": "In transgenic mice harboring green florescent protein under the control of the Sox2 promoter, less than ten percent of the cells with green florescent colocalize with cell proliferation markers.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "16999023"
+      ],
+      "top10": [
+        "7142113",
+        "16999023",
+        "40558887",
+        "3756384",
+        "39426225",
+        "42855554",
+        "123859",
+        "5085118",
+        "2559303",
+        "23208167"
+      ]
+    },
+    "589": {
+      "query": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10984005"
+      ],
+      "top10": [
+        "10984005",
+        "22057077",
+        "2475059",
+        "6793674",
+        "1831916",
+        "12206390",
+        "23785605",
+        "2338488",
+        "24625323",
+        "40996863"
+      ]
+    },
+    "593": {
+      "query": "Incidence of heart failure decreased by 10% in women since 1979.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "19675911"
+      ],
+      "top10": [
+        "19675911",
+        "31889025",
+        "33533307",
+        "13481731",
+        "40817021",
+        "4506414",
+        "24408040",
+        "20945963",
+        "4445629",
+        "12206390"
+      ]
+    },
+    "597": {
+      "query": "Incidence rates of cervical cancer have decreased.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12779444",
+        "25742130",
+        "36355784"
+      ],
+      "top10": [
+        "25742130",
+        "36355784",
+        "12779444",
+        "5433667",
+        "23136735",
+        "76415938",
+        "27446873",
+        "27873158",
+        "9764256",
+        "13857083"
+      ]
+    },
+    "598": {
+      "query": "Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.",
+      "ndcg@10": 0.3562,
+      "relevant": [
+        "25742130"
+      ],
+      "top10": [
+        "76415938",
+        "27446873",
+        "27873158",
+        "36355784",
+        "9764256",
+        "25742130",
+        "46695481",
+        "6561200",
+        "5433667",
+        "28617573"
+      ]
+    },
+    "613": {
+      "query": "Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "9638032"
+      ],
+      "top10": [
+        "9638032",
+        "16056410",
+        "33911859",
+        "7042304",
+        "1964163",
+        "11200685",
+        "42035464",
+        "36111909",
+        "14198646",
+        "21465696"
+      ]
+    },
+    "619": {
+      "query": "Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.",
+      "ndcg@10": 0.9197,
+      "relevant": [
+        "20888849",
+        "2565138"
+      ],
+      "top10": [
+        "20888849",
+        "5254741",
+        "2565138",
+        "1171121",
+        "42601237",
+        "52175065",
+        "7986878",
+        "25452937",
+        "25175997",
+        "6673421"
+      ]
+    },
+    "623": {
+      "query": "Individuals with low serum vitamin D concentrations have increased risk of multiple sclerosis.",
+      "ndcg@10": 0.3155,
+      "relevant": [
+        "17000834"
+      ],
+      "top10": [
+        "22843838",
+        "25599283",
+        "43226130",
+        "4462079",
+        "9555784",
+        "36960449",
+        "38551172",
+        "17000834",
+        "520579",
+        "3150030"
+      ]
+    },
+    "628": {
+      "query": "Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "24512064"
+      ],
+      "top10": [
+        "24512064",
+        "5735492",
+        "5867846",
+        "29134911",
+        "21274496",
+        "44737533",
+        "798152",
+        "5835149",
+        "19327364",
+        "5114282"
+      ]
+    },
+    "636": {
+      "query": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "24294572"
+      ],
+      "top10": [
+        "24294572",
+        "42708716",
+        "15113221",
+        "34071621",
+        "14328288",
+        "11289247",
+        "3155374",
+        "16280642",
+        "14819804",
+        "34016944"
+      ]
+    },
+    "637": {
+      "query": "Input from  mental and physical health care professionals is effective at decreasing homelessness.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "25649714"
+      ],
+      "top10": [
+        "6129301",
+        "25649714",
+        "24318630",
+        "31612088",
+        "20334484",
+        "40666943",
+        "31019903",
+        "33135135",
+        "73473433",
+        "58564850"
+      ]
+    },
+    "641": {
+      "query": "Insomnia can be effectively treated with cognitive behavioral therapy.",
+      "ndcg@10": 0.7904,
+      "relevant": [
+        "31554917",
+        "5912283"
+      ],
+      "top10": [
+        "5912283",
+        "24346598",
+        "22467585",
+        "7627167",
+        "24865781",
+        "21373821",
+        "17973630",
+        "26150367",
+        "6191684",
+        "31554917"
+      ]
+    },
+    "644": {
+      "query": "Insulin increases risk of severe kidney failure.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13619127"
+      ],
+      "top10": [
+        "13619127",
+        "23377475",
+        "8839502",
+        "3825750",
+        "44030361",
+        "6157837",
+        "1711571",
+        "40790033",
+        "11481946",
+        "33409100"
+      ]
+    },
+    "649": {
+      "query": "Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12789595"
+      ],
+      "top10": [
+        "12789595",
+        "24159217",
+        "4833016",
+        "50670403",
+        "25493293",
+        "13906581",
+        "12364109",
+        "39652608",
+        "1338283",
+        "12470783"
+      ]
+    },
+    "659": {
+      "query": "Ivermectin is used to treat lymphatic filariasis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1215116"
+      ],
+      "top10": [
+        "1215116",
+        "13966946",
+        "10617916",
+        "21239672",
+        "18025240",
+        "46926352",
+        "17327939",
+        "3896759",
+        "13070316",
+        "708425"
+      ]
+    },
+    "660": {
+      "query": "Ivermectin is used to treat onchocerciasis.",
+      "ndcg@10": 0.3562,
+      "relevant": [
+        "1215116"
+      ],
+      "top10": [
+        "12409683",
+        "10617916",
+        "15975146",
+        "21239672",
+        "6503185",
+        "1215116",
+        "2522977",
+        "44030361",
+        "1805641",
+        "3930020"
+      ]
+    },
+    "674": {
+      "query": "LDL cholesterol has no involvement in the development of cardiovascular disease.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "2095573"
+      ],
+      "top10": [
+        "30981192",
+        "72933407",
+        "7757997",
+        "2095573",
+        "7662206",
+        "9814332",
+        "16252863",
+        "13373629",
+        "15360986",
+        "4647303"
+      ]
+    },
+    "684": {
+      "query": "Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "4942718"
+      ],
+      "top10": [
+        "34386619",
+        "4942718",
+        "12881593",
+        "24706198",
+        "17416520",
+        "12824568",
+        "21943141",
+        "2851611",
+        "799586",
+        "464511"
+      ]
+    },
+    "690": {
+      "query": "Less than 10% of the gabonese children with Schimmelpenning-Feuerstein-Mims syndrome (SFM) had a plasma lactate of more than 5mmol/L.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "18750453"
+      ],
+      "top10": [
+        "834336",
+        "18750453",
+        "19487477",
+        "7227763",
+        "21472388",
+        "1145473",
+        "26112696",
+        "23908217",
+        "24269361",
+        "41131087"
+      ]
+    },
+    "691": {
+      "query": "Leukemia associated Rho guanine nucleotide-exchange factor represses RhoA in response to SRC activation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10991183"
+      ],
+      "top10": [
+        "10991183",
+        "14461101",
+        "4373445",
+        "5270265",
+        "45764440",
+        "29073751",
+        "23700330",
+        "24881307",
+        "28195565",
+        "36345185"
+      ]
+    },
+    "692": {
+      "query": "Leuko-increased blood increases infectious complications in red blood cell transfusion.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "24088502"
+      ],
+      "top10": [
+        "24088502",
+        "23203102",
+        "3698758",
+        "11349166",
+        "42373943",
+        "14021596",
+        "43587663",
+        "18174210",
+        "13959707",
+        "26474812"
+      ]
+    },
+    "693": {
+      "query": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "24088502"
+      ],
+      "top10": [
+        "24088502",
+        "3698758",
+        "23203102",
+        "623486",
+        "11349166",
+        "26474812",
+        "36288526",
+        "43587663",
+        "80522346",
+        "13514898"
+      ]
+    },
+    "700": {
+      "query": "Localization of PIN1 in the Arabidopsis embryo does not require VPS9a",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "4350400"
+      ],
+      "top10": [
+        "16557565",
+        "4350400",
+        "1669173",
+        "38675228",
+        "38751591",
+        "4544916",
+        "6333347",
+        "10504681",
+        "46305977",
+        "12030318"
+      ]
+    },
+    "702": {
+      "query": "Localization of PIN1 in the roots of Arabidopsis does not require VPS9a",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "4350400"
+      ],
+      "top10": [
+        "16557565",
+        "4350400",
+        "38675228",
+        "20402596",
+        "19950357",
+        "1669173",
+        "10504681",
+        "4544916",
+        "14926162",
+        "38751591"
+      ]
+    },
+    "715": {
+      "query": "Low expression of miR7a does represses target genes and exerts a biological function in ovaries.",
+      "ndcg@10": 0.3155,
+      "relevant": [
+        "18421962"
+      ],
+      "top10": [
+        "12652963",
+        "19358586",
+        "9159495",
+        "37438296",
+        "2000038",
+        "13290521",
+        "10024681",
+        "18421962",
+        "5409325",
+        "12440953"
+      ]
+    },
+    "716": {
+      "query": "Low expression of miR7a exerts a biological function in testis.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "18421962"
+      ],
+      "top10": [
+        "13290521",
+        "9159495",
+        "37438296",
+        "5409325",
+        "7281161",
+        "14581009",
+        "6054657",
+        "10024681",
+        "18914652",
+        "4418112"
+      ]
+    },
+    "718": {
+      "query": "Low nucleosome occupancy correlates with low methylation levels across species.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "17587795"
+      ],
+      "top10": [
+        "17587795",
+        "4305576",
+        "175735",
+        "2754534",
+        "7488455",
+        "4392608",
+        "7988832",
+        "9993008",
+        "18694784",
+        "14923462"
+      ]
+    },
+    "721": {
+      "query": "Lupus-prone mice infected with curliproducing bacteria have higher autoantibody titers compared to controls.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1834762"
+      ],
+      "top10": [
+        "1834762",
+        "14853989",
+        "1471041",
+        "12670680",
+        "28015516",
+        "13106686",
+        "21878751",
+        "32454714",
+        "28149602",
+        "14938990"
+      ]
+    },
+    "723": {
+      "query": "Ly49Q directs the organization of neutrophil migration to inflammation sites by regulating membrane raft functions.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "5531479"
+      ],
+      "top10": [
+        "5531479",
+        "6936141",
+        "20608982",
+        "52925737",
+        "1871230",
+        "381602",
+        "2236768",
+        "43224840",
+        "22696649",
+        "878526"
+      ]
+    },
+    "727": {
+      "query": "Ly6C hi monocytes have a lower inflammatory capacity compared to their Ly6C lo counterparts.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "7521113"
+      ],
+      "top10": [
+        "36444198",
+        "22406695",
+        "14492339",
+        "7521113",
+        "7948486",
+        "14386505",
+        "34016987",
+        "25148216",
+        "22621251",
+        "8317408"
+      ]
+    },
+    "728": {
+      "query": "Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.",
+      "ndcg@10": 0.8772,
+      "relevant": [
+        "36444198",
+        "7521113"
+      ],
+      "top10": [
+        "36444198",
+        "14492339",
+        "25148216",
+        "7521113",
+        "22406695",
+        "17934603",
+        "34016987",
+        "7948486",
+        "14386505",
+        "7489663"
+      ]
+    },
+    "729": {
+      "query": "Lymphadenopathy is observed in knockin mouse lacking the SHP-2 MAPK pathway.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "26851674"
+      ],
+      "top10": [
+        "21392223",
+        "26851674",
+        "8133180",
+        "7370282",
+        "18038250",
+        "3173489",
+        "30714190",
+        "9160947",
+        "10279084",
+        "2462673"
+      ]
+    },
+    "742": {
+      "query": "Macrolides have no protective effect against myocardial infarction.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "32159283"
+      ],
+      "top10": [
+        "32159283",
+        "21239672",
+        "44827480",
+        "12130200",
+        "3984231",
+        "43629704",
+        "6158879",
+        "14803797",
+        "22505190",
+        "44384384"
+      ]
+    },
+    "743": {
+      "query": "Macrolides protect against myocardial infarction.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "32159283"
+      ],
+      "top10": [
+        "32159283",
+        "43629704",
+        "44384384",
+        "6158879",
+        "14803797",
+        "33684572",
+        "21239672",
+        "10576136",
+        "17897801",
+        "12130200"
+      ]
+    },
+    "744": {
+      "query": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "8460275"
+      ],
+      "top10": [
+        "4138659",
+        "8460275",
+        "7451607",
+        "6454371",
+        "22914228",
+        "33920995",
+        "4959368",
+        "20649327",
+        "6722522",
+        "14893425"
+      ]
+    },
+    "756": {
+      "query": "Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "2831620"
+      ],
+      "top10": [
+        "27134527",
+        "17919731",
+        "2831620",
+        "8646760",
+        "25901598",
+        "12172346",
+        "12588500",
+        "21465696",
+        "16056410",
+        "32638085"
+      ]
+    },
+    "759": {
+      "query": "Mathematical models predict that using Artemisinin-based combination therapy over nongametocytocidal drugs have a dramatic impact in reducing malaria transmission.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1805641"
+      ],
+      "top10": [
+        "1805641",
+        "12409683",
+        "18074797",
+        "3929361",
+        "10617916",
+        "6503185",
+        "13948920",
+        "8133050",
+        "25499612",
+        "5289038"
+      ]
+    },
+    "768": {
+      "query": "Mercaptopurine is anabolized into the inactive methylmercaptopurine by thiopurine methyltrasnferase (TPMT).",
+      "ndcg@10": 0.3333,
+      "relevant": [
+        "6421792"
+      ],
+      "top10": [
+        "1373287",
+        "19497526",
+        "80522346",
+        "13036442",
+        "12622860",
+        "24731248",
+        "6421792",
+        "2890952",
+        "41548287",
+        "34498325"
+      ]
+    },
+    "770": {
+      "query": "Metastatic colorectal cancer treated with a single agent fluoropyrimidines resulted in reduced efficacy and lower quality of life when compared with oxaliplatin-based chemotherapy in elderly patients.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "15476777"
+      ],
+      "top10": [
+        "15476777",
+        "2492146",
+        "195680777",
+        "7165938",
+        "2328272",
+        "32421068",
+        "10958594",
+        "25589047",
+        "15648443",
+        "13256155"
+      ]
+    },
+    "775": {
+      "query": "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "32275758"
+      ],
+      "top10": [
+        "43014661",
+        "11569583",
+        "27635177",
+        "31293581",
+        "12552297",
+        "3173489",
+        "39758684",
+        "16630060",
+        "19356271",
+        "2701077"
+      ]
+    },
+    "781": {
+      "query": "Mice that lack Interferon-\u03b3 or its receptor exhibit high resistance to experimental autoimmune myocarditis.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "24338780"
+      ],
+      "top10": [
+        "8246922",
+        "40632104",
+        "24338780",
+        "39084565",
+        "21878751",
+        "6270720",
+        "23912923",
+        "7155555",
+        "1386103",
+        "10559501"
+      ]
+    },
+    "783": {
+      "query": "Mice without IFN-\u03b3 or its receptor are resistant to EAM induced with \u03b1-MyHC/CFA.",
+      "ndcg@10": 0.3869,
+      "relevant": [
+        "40632104"
+      ],
+      "top10": [
+        "8246922",
+        "39084565",
+        "24338780",
+        "6270720",
+        "40632104",
+        "21878751",
+        "1855679",
+        "52095986",
+        "7155555",
+        "35149431"
+      ]
+    },
+    "784": {
+      "query": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "2356950"
+      ],
+      "top10": [
+        "23727313",
+        "42662816",
+        "2356950",
+        "28704738",
+        "6285534",
+        "16627684",
+        "25597580",
+        "23535770",
+        "33677323",
+        "3140772"
+      ]
+    },
+    "785": {
+      "query": "Microarray results from culture-amplified mixtures of serotypes correlate poorly with microarray results from uncultured mixtures.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "12471115"
+      ],
+      "top10": [
+        "54440",
+        "12471115",
+        "31543713",
+        "15274349",
+        "13205096",
+        "1542437",
+        "24979644",
+        "9196472",
+        "4378885",
+        "15570962"
+      ]
+    },
+    "793": {
+      "query": "Mitochondria are uninvolved in apoptosis.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "8551160"
+      ],
+      "top10": [
+        "28249680",
+        "23403754",
+        "8425533",
+        "25251625",
+        "33667484",
+        "10698739",
+        "23887844",
+        "15836115",
+        "8654183",
+        "40232172"
+      ]
+    },
+    "800": {
+      "query": "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.",
+      "ndcg@10": 0.3869,
+      "relevant": [
+        "22543403"
+      ],
+      "top10": [
+        "4679264",
+        "7988832",
+        "9291668",
+        "4434951",
+        "22543403",
+        "11935250",
+        "22264117",
+        "22551259",
+        "3174305",
+        "22038539"
+      ]
+    },
+    "805": {
+      "query": "Monoclonal antibody targeting of N-cadherin inhibits metastasis.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "22180793"
+      ],
+      "top10": [
+        "22180793",
+        "3727986",
+        "13235609",
+        "14149065",
+        "17188921",
+        "1241113",
+        "2593298",
+        "2060137",
+        "67045088",
+        "19485649"
+      ]
+    },
+    "808": {
+      "query": "Most termination events in Okazaki fragments are sequence specific.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "36606083"
+      ],
+      "top10": [
+        "36606083",
+        "23664875",
+        "24307695",
+        "31514338",
+        "20821402",
+        "25787749",
+        "17731780",
+        "41022628",
+        "25462689",
+        "39729277"
+      ]
+    },
+    "811": {
+      "query": "Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "19799455"
+      ],
+      "top10": [
+        "19799455",
+        "23868856",
+        "17150648",
+        "34753204",
+        "41133176",
+        "14116046",
+        "5107861",
+        "45154987",
+        "20501163",
+        "36357627"
+      ]
+    },
+    "814": {
+      "query": "Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "33387953"
+      ],
+      "top10": [
+        "33387953",
+        "22036571",
+        "21164071",
+        "6363093",
+        "21551568",
+        "34016944",
+        "9737083",
+        "11615242",
+        "13411519",
+        "4396105"
+      ]
+    },
+    "820": {
+      "query": "N-terminal cleavage increases success identifying transcription start sites.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "8646760"
+      ],
+      "top10": [
+        "27061085",
+        "25799020",
+        "8646760",
+        "21853444",
+        "365896",
+        "14610165",
+        "24550453",
+        "16237005",
+        "36606083",
+        "15327601"
+      ]
+    },
+    "821": {
+      "query": "N-terminal cleavage reduces success identifying transcription start sites.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "8646760"
+      ],
+      "top10": [
+        "8646760",
+        "27061085",
+        "25799020",
+        "36606083",
+        "15327601",
+        "8712839",
+        "42314147",
+        "365896",
+        "21853444",
+        "14610165"
+      ]
+    },
+    "823": {
+      "query": "N348I mutations cause resistance to zidovudine (AZT).",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "15319019"
+      ],
+      "top10": [
+        "15319019",
+        "2319305",
+        "6426919",
+        "25014337",
+        "641786",
+        "6421792",
+        "11784947",
+        "36962270",
+        "39389082",
+        "20996244"
+      ]
+    },
+    "830": {
+      "query": "NF2 (Merlin) causes phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila by activating LATS1/2 kinases.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "1897324"
+      ],
+      "top10": [
+        "12737132",
+        "1897324",
+        "11535539",
+        "52873726",
+        "4324278",
+        "36310858",
+        "33063763",
+        "4447785",
+        "1387654",
+        "26596106"
+      ]
+    },
+    "831": {
+      "query": "NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "1897324"
+      ],
+      "top10": [
+        "12737132",
+        "11535539",
+        "1387654",
+        "1897324",
+        "52873726",
+        "36310858",
+        "4324278",
+        "17055665",
+        "30675656",
+        "4447785"
+      ]
+    },
+    "832": {
+      "query": "NFAT4 activation requires IP3R-mediated Ca2+ mobilization.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "30303335"
+      ],
+      "top10": [
+        "30303335",
+        "6936141",
+        "23076291",
+        "19205437",
+        "9301606",
+        "19561411",
+        "35395662",
+        "21199527",
+        "1605392",
+        "13760557"
+      ]
+    },
+    "834": {
+      "query": "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "5483793"
+      ],
+      "top10": [
+        "23100962",
+        "12631182",
+        "23122306",
+        "29148743",
+        "8536018",
+        "22995164",
+        "32322418",
+        "32985041",
+        "5785219",
+        "13823200"
+      ]
+    },
+    "837": {
+      "query": "NR5A2 is important in development of endometrial tissues.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "15928989"
+      ],
+      "top10": [
+        "15928989",
+        "9239963",
+        "1780819",
+        "3590806",
+        "27822315",
+        "11774598",
+        "5860364",
+        "4547102",
+        "16346504",
+        "30369606"
+      ]
+    },
+    "839": {
+      "query": "Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1469751"
+      ],
+      "top10": [
+        "1469751",
+        "6219790",
+        "3858268",
+        "4435369",
+        "31715818",
+        "18207615",
+        "13764090",
+        "18758057",
+        "8182950",
+        "17327939"
+      ]
+    },
+    "845": {
+      "query": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "17741440"
+      ],
+      "top10": [
+        "17741440",
+        "29399239",
+        "2236768",
+        "1049501",
+        "14853989",
+        "27789588",
+        "11328820",
+        "9878167",
+        "43054703",
+        "30041340"
+      ]
+    },
+    "847": {
+      "query": "New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16787954"
+      ],
+      "top10": [
+        "16787954",
+        "4424888",
+        "16066726",
+        "341324",
+        "32023005",
+        "5284188",
+        "18321590",
+        "22908536",
+        "21479231",
+        "11254040"
+      ]
+    },
+    "852": {
+      "query": "Non-invasive ventilation use should be decreased if there is inadequate response to conventional treatment.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "13843341"
+      ],
+      "top10": [
+        "8190282",
+        "38735355",
+        "13843341",
+        "34208005",
+        "14361849",
+        "20746604",
+        "40867854",
+        "474325",
+        "26611094",
+        "19464037"
+      ]
+    },
+    "859": {
+      "query": "Normal expression of RUNX1 has tumor-promoting effects.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "1982286"
+      ],
+      "top10": [
+        "22049489",
+        "1982286",
+        "12315072",
+        "9076196",
+        "8385277",
+        "33638477",
+        "25576204",
+        "16364639",
+        "24349992",
+        "13048272"
+      ]
+    },
+    "870": {
+      "query": "Obesity decreases life quality.",
+      "ndcg@10": 0.301,
+      "relevant": [
+        "195689316"
+      ],
+      "top10": [
+        "40666943",
+        "43220289",
+        "18872233",
+        "8529693",
+        "17693849",
+        "12584053",
+        "3981244",
+        "29025270",
+        "195689316",
+        "79447"
+      ]
+    },
+    "873": {
+      "query": "Obesity is determined solely by environmental factors.",
+      "ndcg@10": 0.8435,
+      "relevant": [
+        "1180972",
+        "19307912",
+        "27393799",
+        "29025270",
+        "3315558"
+      ],
+      "top10": [
+        "29025270",
+        "27393799",
+        "3315558",
+        "29947146",
+        "13083189",
+        "1180972",
+        "12658073",
+        "13441037",
+        "52805891",
+        "4345757"
+      ]
+    },
+    "879": {
+      "query": "Occupancy of ribosomes by IncRNAs do not make functional peptides.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "8426046"
+      ],
+      "top10": [
+        "8426046",
+        "26112624",
+        "13552682",
+        "8327914",
+        "8126244",
+        "20725212",
+        "14050257",
+        "45143088",
+        "6828370",
+        "22896970"
+      ]
+    },
+    "880": {
+      "query": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "8426046"
+      ],
+      "top10": [
+        "8426046",
+        "20725212",
+        "40721190",
+        "13552682",
+        "18467982",
+        "45143088",
+        "13964633",
+        "14050257",
+        "16806763",
+        "8327914"
+      ]
+    },
+    "882": {
+      "query": "Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "14803797"
+      ],
+      "top10": [
+        "14803797",
+        "33684572",
+        "6793674",
+        "5687200",
+        "29460384",
+        "35962023",
+        "71341302",
+        "13714201",
+        "6327940",
+        "44624045"
+      ]
+    },
+    "887": {
+      "query": "Only a minority of cells survive development after differentiation into stress-resistant spores.",
+      "ndcg@10": 0.3562,
+      "relevant": [
+        "18855191"
+      ],
+      "top10": [
+        "4942718",
+        "2140513",
+        "22908536",
+        "680949",
+        "8994465",
+        "18855191",
+        "4346731",
+        "33872649",
+        "12824568",
+        "10482574"
+      ]
+    },
+    "903": {
+      "query": "PD-1 triggering on monocytes reduces IL-10 production by monocytes.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "10648422"
+      ],
+      "top10": [
+        "10648422",
+        "9334631",
+        "5372773",
+        "37762357",
+        "26068103",
+        "15425958",
+        "1454773",
+        "5752492",
+        "7343711",
+        "34469966"
+      ]
+    },
+    "904": {
+      "query": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "7370282"
+      ],
+      "top10": [
+        "7370282",
+        "4417558",
+        "8997410",
+        "5700349",
+        "13992047",
+        "17194716",
+        "3825472",
+        "2060137",
+        "6969753",
+        "15176526"
+      ]
+    },
+    "907": {
+      "query": "PGE 2 promotes intestinal tumor growth by altering the expression of tumor suppressing and DNA repair genes.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "6923961"
+      ],
+      "top10": [
+        "6923961",
+        "7975937",
+        "5254463",
+        "21181273",
+        "57783564",
+        "11915280",
+        "17755060",
+        "25238950",
+        "25513319",
+        "14332945"
+      ]
+    },
+    "911": {
+      "query": "PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "11254556"
+      ],
+      "top10": [
+        "11254556",
+        "12130690",
+        "14188138",
+        "10666475",
+        "4394525",
+        "19843244",
+        "4447055",
+        "6625693",
+        "22800314",
+        "5172048"
+      ]
+    },
+    "913": {
+      "query": "PPAR-RXRs are inhibited by PPAR ligands.",
+      "ndcg@10": 0.301,
+      "relevant": [
+        "3203590"
+      ],
+      "top10": [
+        "23938319",
+        "25328476",
+        "712078",
+        "56486733",
+        "40760684",
+        "24150328",
+        "8458567",
+        "25677651",
+        "3203590",
+        "12805683"
+      ]
+    },
+    "914": {
+      "query": "PPAR-RXRs can be activated by PPAR ligands.",
+      "ndcg@10": 0.3333,
+      "relevant": [
+        "3203590"
+      ],
+      "top10": [
+        "23938319",
+        "8458567",
+        "25328476",
+        "24150328",
+        "56486733",
+        "12805683",
+        "3203590",
+        "25677651",
+        "712078",
+        "9956893"
+      ]
+    },
+    "921": {
+      "query": "Participating in six months of physical activity improves cognitive functioning.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "1642727"
+      ],
+      "top10": [
+        "1642727",
+        "2028532",
+        "17691617",
+        "50670403",
+        "2424794",
+        "7965928",
+        "4463588",
+        "2820454",
+        "4200695",
+        "69045262"
+      ]
+    },
+    "922": {
+      "query": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "17077004"
+      ],
+      "top10": [
+        "17077004",
+        "22227889",
+        "46353045",
+        "31562330",
+        "13071728",
+        "5835149",
+        "11230569",
+        "24596228",
+        "22194407",
+        "13899137"
+      ]
+    },
+    "936": {
+      "query": "Peroxynitrite is required for nitration of TCR/CD8.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "5483793"
+      ],
+      "top10": [
+        "5483793",
+        "20457190",
+        "35987381",
+        "29015485",
+        "18758057",
+        "8305686",
+        "6936141",
+        "23100962",
+        "18348376",
+        "13106686"
+      ]
+    },
+    "956": {
+      "query": "Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12956194"
+      ],
+      "top10": [
+        "12956194",
+        "3127341",
+        "21754541",
+        "3610282",
+        "20829129",
+        "31107919",
+        "32587939",
+        "6061927",
+        "22500262",
+        "5839365"
+      ]
+    },
+    "957": {
+      "query": "Podocytes are motile and migrate in the presence of injury.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "123859"
+      ],
+      "top10": [
+        "123859",
+        "22241778",
+        "13492264",
+        "21369472",
+        "16355392",
+        "6308416",
+        "14965508",
+        "8839502",
+        "28207326",
+        "13963620"
+      ]
+    },
+    "960": {
+      "query": "Polymeal nutrition reduces cardiovascular mortality.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "8780599"
+      ],
+      "top10": [
+        "5939172",
+        "24273592",
+        "44624045",
+        "1456068",
+        "12102963",
+        "25974070",
+        "12794099",
+        "12709184",
+        "14803797",
+        "35495268"
+      ]
+    },
+    "967": {
+      "query": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "2119889",
+        "8997410"
+      ],
+      "top10": [
+        "8997410",
+        "2119889",
+        "22767022",
+        "12640810",
+        "9063688",
+        "86694016",
+        "16280642",
+        "35660758",
+        "7223604",
+        "6969753"
+      ]
+    },
+    "971": {
+      "query": "Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.",
+      "ndcg@10": 0.9059,
+      "relevant": [
+        "27873158",
+        "28617573",
+        "46695481",
+        "9764256"
+      ],
+      "top10": [
+        "9764256",
+        "27873158",
+        "19140422",
+        "6561200",
+        "27446873",
+        "46695481",
+        "28617573",
+        "13857083",
+        "7650066",
+        "76415938"
+      ]
+    },
+    "975": {
+      "query": "Primary pro-inflammatory cytokines induce secondary pro- and anti-inflammatory mediators.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "5304891"
+      ],
+      "top10": [
+        "45449835",
+        "16863359",
+        "2844490",
+        "13905670",
+        "9614443",
+        "6144969",
+        "3475317",
+        "11328820",
+        "10359591",
+        "12705056"
+      ]
+    },
+    "982": {
+      "query": "Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "2988714"
+      ],
+      "top10": [
+        "2988714",
+        "23160444",
+        "33912020",
+        "86231298",
+        "6609935",
+        "1031534",
+        "7093809",
+        "44947611",
+        "2119889",
+        "36111909"
+      ]
+    },
+    "985": {
+      "query": "Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "6828370"
+      ],
+      "top10": [
+        "6828370",
+        "16364639",
+        "2000038",
+        "13964633",
+        "16346504",
+        "10024681",
+        "12652963",
+        "9159495",
+        "34071621",
+        "18421962"
+      ]
+    },
+    "993": {
+      "query": "Pyridostatin destabilizes the G - quadruplex in the telomeric region.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16472469"
+      ],
+      "top10": [
+        "16472469",
+        "26118532",
+        "25842866",
+        "25787749",
+        "26607366",
+        "2758012",
+        "12922760",
+        "1226452",
+        "4429668",
+        "18639989"
+      ]
+    },
+    "1012": {
+      "query": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "9745001"
+      ],
+      "top10": [
+        "9745001",
+        "6751418",
+        "43122426",
+        "26026009",
+        "37912677",
+        "25452937",
+        "18414462",
+        "3619931",
+        "26045237",
+        "34025053"
+      ]
+    },
+    "1014": {
+      "query": "Rapamycin decreases the concentration of triacylglycerols in fruit flies.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "6277638"
+      ],
+      "top10": [
+        "38025907",
+        "6277638",
+        "13794374",
+        "12805683",
+        "2423940",
+        "1910120",
+        "17055665",
+        "12994780",
+        "3270834",
+        "6227220"
+      ]
+    },
+    "1019": {
+      "query": "Rapid phosphotransfer rates govern fidelity in two component systems",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "11603066"
+      ],
+      "top10": [
+        "1225513",
+        "11603066",
+        "31844040",
+        "19851614",
+        "196664003",
+        "24742375",
+        "9724974",
+        "7421677",
+        "418246",
+        "20620012"
+      ]
+    },
+    "1020": {
+      "query": "Rapid up-regulation and higher basal expression of interferon-induced genes increase survival of granule cell neurons that are infected by West Nile virus.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "9433958"
+      ],
+      "top10": [
+        "9433958",
+        "10559501",
+        "12885341",
+        "34287602",
+        "72159",
+        "6144969",
+        "38376189",
+        "26731863",
+        "5922085",
+        "2947124"
+      ]
+    },
+    "1021": {
+      "query": "Rapid up-regulation and higher basal expression of interferon-induced genes reduce survival of granule cell neurons that are infected by West Nile virus.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "9433958"
+      ],
+      "top10": [
+        "9433958",
+        "10559501",
+        "12885341",
+        "34287602",
+        "26731863",
+        "72159",
+        "38376189",
+        "2947124",
+        "6144969",
+        "5922085"
+      ]
+    },
+    "1024": {
+      "query": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "5373138"
+      ],
+      "top10": [
+        "5373138",
+        "14530534",
+        "8494570",
+        "140874",
+        "24995939",
+        "4325398",
+        "6401675",
+        "4421547",
+        "6078882",
+        "14311986"
+      ]
+    },
+    "1029": {
+      "query": "Reduced responsiveness to interleukin-2 in regulatory T cells is associated with greater resistance to autoimmune diseases such as Type 1 Diabetes.",
+      "ndcg@10": 0.7654,
+      "relevant": [
+        "11899391",
+        "13923140",
+        "13940200"
+      ],
+      "top10": [
+        "11899391",
+        "13923140",
+        "2388819",
+        "40632104",
+        "33535222",
+        "4380287",
+        "7115651",
+        "24069089",
+        "6123924",
+        "1855679"
+      ]
+    },
+    "1041": {
+      "query": "Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.",
+      "ndcg@10": 0.4825,
+      "relevant": [
+        "16626264",
+        "25254425"
+      ],
+      "top10": [
+        "15778034",
+        "18038955",
+        "9451052",
+        "16626264",
+        "2817000",
+        "25254425",
+        "9881829",
+        "18694784",
+        "24311787",
+        "5966635"
+      ]
+    },
+    "1049": {
+      "query": "Ribosomopathies have a low degree of cell and tissue specific pathology.",
+      "ndcg@10": 0.3562,
+      "relevant": [
+        "12486491"
+      ],
+      "top10": [
+        "8925851",
+        "24737389",
+        "7487927",
+        "26112624",
+        "8327914",
+        "12486491",
+        "6670101",
+        "19822046",
+        "8126244",
+        "18987782"
+      ]
+    },
+    "1062": {
+      "query": "S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "20381484"
+      ],
+      "top10": [
+        "20381484",
+        "25748308",
+        "32985041",
+        "2139357",
+        "14972169",
+        "2831620",
+        "22995164",
+        "14171859",
+        "15215393",
+        "32638085"
+      ]
+    },
+    "1086": {
+      "query": "Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "39281140"
+      ],
+      "top10": [
+        "39281140",
+        "3981244",
+        "5691302",
+        "5260382",
+        "6112053",
+        "6083952",
+        "4506702",
+        "25440070",
+        "12039953",
+        "13883546"
+      ]
+    },
+    "1088": {
+      "query": "Silencing of Bcl2 is important for the maintenance and progression of tumors.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "37549932"
+      ],
+      "top10": [
+        "37549932",
+        "33638477",
+        "14863011",
+        "11900630",
+        "3840043",
+        "3730196",
+        "4323425",
+        "33370",
+        "57783564",
+        "26231129"
+      ]
+    },
+    "1089": {
+      "query": "Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "17628888"
+      ],
+      "top10": [
+        "17628888",
+        "7915836",
+        "23577014",
+        "143251",
+        "4418582",
+        "21948782",
+        "26612216",
+        "24311787",
+        "7645565",
+        "27274441"
+      ]
+    },
+    "1099": {
+      "query": "Statins decrease blood cholesterol.",
+      "ndcg@10": 0.3562,
+      "relevant": [
+        "7662206"
+      ],
+      "top10": [
+        "21557614",
+        "30981192",
+        "22420524",
+        "4687948",
+        "43629704",
+        "7662206",
+        "15559582",
+        "7454794",
+        "5698494",
+        "2391552"
+      ]
+    },
+    "1100": {
+      "query": "Statins increase blood cholesterol.",
+      "ndcg@10": 0.2891,
+      "relevant": [
+        "7662206"
+      ],
+      "top10": [
+        "21557614",
+        "43629704",
+        "30981192",
+        "9617381",
+        "15360986",
+        "16701509",
+        "22420524",
+        "1287809",
+        "4687948",
+        "7662206"
+      ]
+    },
+    "1104": {
+      "query": "Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "3898784"
+      ],
+      "top10": [
+        "3898784",
+        "4910408",
+        "44384384",
+        "6158879",
+        "16180601",
+        "34338075",
+        "5884524",
+        "32328114",
+        "19308127",
+        "29981186"
+      ]
+    },
+    "1107": {
+      "query": "Subcutaneous fat depots undergo extensive browning processes after cold exposure.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "20532591"
+      ],
+      "top10": [
+        "29381091",
+        "20532591",
+        "14865329",
+        "32955023",
+        "4319174",
+        "970012",
+        "36838958",
+        "17973161",
+        "4854076",
+        "52865789"
+      ]
+    },
+    "1110": {
+      "query": "Suboptimal nutrition is not predictive of chronic disease",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "13770184"
+      ],
+      "top10": [
+        "27408104",
+        "24273592",
+        "44624045",
+        "21623140",
+        "12102963",
+        "1974176",
+        "21993510",
+        "8529693",
+        "36558211",
+        "1456068"
+      ]
+    },
+    "1121": {
+      "query": "Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4456756"
+      ],
+      "top10": [
+        "4456756",
+        "12932176",
+        "19571273",
+        "10009203",
+        "17123316",
+        "15590539",
+        "10790846",
+        "16398827",
+        "15491404",
+        "4345605"
+      ]
+    },
+    "1130": {
+      "query": "T regulatory cells (tTregs) lacking \u03b1v\u03b28 are more adept at suppressing pathogenic T-cell responses during active inflammation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "17997584"
+      ],
+      "top10": [
+        "17997584",
+        "38502066",
+        "38830961",
+        "6913227",
+        "18348376",
+        "4380287",
+        "11899391",
+        "13231899",
+        "9500590",
+        "14644164"
+      ]
+    },
+    "1132": {
+      "query": "TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.",
+      "ndcg@10": 0.1934,
+      "relevant": [
+        "33499189",
+        "9283422"
+      ],
+      "top10": [
+        "15972906",
+        "41982985",
+        "2714623",
+        "4422734",
+        "18758057",
+        "6936141",
+        "18834078",
+        "33499189",
+        "306006",
+        "2825380"
+      ]
+    },
+    "1137": {
+      "query": "TNFAIP3 is a tumor suppressor in glioblastoma.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "33370"
+      ],
+      "top10": [
+        "33370",
+        "18600579",
+        "38355793",
+        "5123516",
+        "7898952",
+        "12685434",
+        "40710501",
+        "7028976",
+        "21692235",
+        "9486930"
+      ]
+    },
+    "1140": {
+      "query": "Taking 400mg of \u03b1-tocopheryl acetate helps to prevent prostate cancer.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12009265"
+      ],
+      "top10": [
+        "12009265",
+        "4500832",
+        "3355397",
+        "12074066",
+        "520579",
+        "15615957",
+        "308862",
+        "38551172",
+        "15648443",
+        "24581365"
+      ]
+    },
+    "1144": {
+      "query": "Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "10071552"
+      ],
+      "top10": [
+        "9822397",
+        "10071552",
+        "1974176",
+        "11201004",
+        "6207111",
+        "17656445",
+        "12224536",
+        "3770750",
+        "4886637",
+        "13770184"
+      ]
+    },
+    "1146": {
+      "query": "Teaching hospitals do not provide better care than non-teaching hospitals.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13906581"
+      ],
+      "top10": [
+        "13906581",
+        "21323587",
+        "26611094",
+        "20746604",
+        "39059143",
+        "7419612",
+        "39300105",
+        "2276126",
+        "5185871",
+        "20606520"
+      ]
+    },
+    "1150": {
+      "query": "Tetraspanin-3 is a causative factor in the development of acute myelogenous leukemia",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "11369420"
+      ],
+      "top10": [
+        "11369420",
+        "5765455",
+        "9460704",
+        "9478135",
+        "1982286",
+        "13205096",
+        "6374918",
+        "25832301",
+        "28614776",
+        "3321943"
+      ]
+    },
+    "1163": {
+      "query": "The DdrB protein from Deinococcus radiodurans is an alternative SSB.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "15305881"
+      ],
+      "top10": [
+        "15305881",
+        "799586",
+        "1914588",
+        "8065561",
+        "29098525",
+        "30034334",
+        "25838286",
+        "22003328",
+        "17939443",
+        "7151961"
+      ]
+    },
+    "1175": {
+      "query": "The PPR MDA5 has two N-terminal CARD domains.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "31272411"
+      ],
+      "top10": [
+        "15419873",
+        "10627801",
+        "56486733",
+        "16058322",
+        "31387717",
+        "17402386",
+        "26011884",
+        "31107919",
+        "9169645",
+        "14474178"
+      ]
+    },
+    "1179": {
+      "query": "The PRR MDA5 has a central DExD/H RNA helices domain.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "31272411"
+      ],
+      "top10": [
+        "10627801",
+        "15419873",
+        "44366096",
+        "6144337",
+        "2566674",
+        "24042363",
+        "3981729",
+        "22362025",
+        "14474178",
+        "16058322"
+      ]
+    },
+    "1180": {
+      "query": "The PRR MDA5 is a sensor of RNA virus infection.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "31272411"
+      ],
+      "top10": [
+        "44366096",
+        "10627801",
+        "24221369",
+        "15419873",
+        "2566674",
+        "4402497",
+        "6404801",
+        "41337677",
+        "11784947",
+        "7820043"
+      ]
+    },
+    "1185": {
+      "query": "The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16737210"
+      ],
+      "top10": [
+        "16737210",
+        "21859699",
+        "41774099",
+        "21203899",
+        "7034001",
+        "10582939",
+        "13625993",
+        "21616324",
+        "45461275",
+        "1986482"
+      ]
+    },
+    "1187": {
+      "query": "The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "52873726"
+      ],
+      "top10": [
+        "52873726",
+        "12737132",
+        "39929509",
+        "11535539",
+        "9393969",
+        "43602749",
+        "13639330",
+        "36310858",
+        "3154880",
+        "18276599"
+      ]
+    },
+    "1191": {
+      "query": "The amount of publicly available DNA data doubles every 10 years.",
+      "ndcg@10": 0.3869,
+      "relevant": [
+        "30655442"
+      ],
+      "top10": [
+        "19058822",
+        "13618987",
+        "10944947",
+        "20375264",
+        "30655442",
+        "17447653",
+        "11728637",
+        "32770503",
+        "45200347",
+        "9704467"
+      ]
+    },
+    "1194": {
+      "query": "The arm density of TatAd complexes is due to structural rearrangements within Class1 TatAd complexes such as the 'charge zipper mechanism'.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "11419230"
+      ],
+      "top10": [
+        "11419230",
+        "22561064",
+        "5473074",
+        "24706198",
+        "21943141",
+        "1320137",
+        "19651306",
+        "14180217",
+        "23244529",
+        "2617858"
+      ]
+    },
+    "1196": {
+      "query": "The availability of safe places to study is effective at decreasing homelessness.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "25649714"
+      ],
+      "top10": [
+        "25649714",
+        "33135135",
+        "36211049",
+        "20334484",
+        "6129301",
+        "154243324",
+        "45581752",
+        "31019903",
+        "26456326",
+        "28806780"
+      ]
+    },
+    "1197": {
+      "query": "The availability of safe places to study is not effective at decreasing homelessness.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "25649714"
+      ],
+      "top10": [
+        "33135135",
+        "154243324",
+        "20334484",
+        "25649714",
+        "31019903",
+        "6129301",
+        "28806780",
+        "154763124",
+        "20240998",
+        "153755807"
+      ]
+    },
+    "1199": {
+      "query": "The benefits of colchicine were achieved with effective widespread use of secondary prevention strategies such as high-dose statins.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "16760369"
+      ],
+      "top10": [
+        "21557614",
+        "2391552",
+        "30981192",
+        "7454794",
+        "1287809",
+        "2522977",
+        "6158879",
+        "4687948",
+        "44827480",
+        "24150328"
+      ]
+    },
+    "1200": {
+      "query": "The binding orientation of the ML-SA1 activator at hTRPML2 is different from the binding orientation of the ML-SA1 activator at hTRPML1.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "3441524"
+      ],
+      "top10": [
+        "3441524",
+        "21114100",
+        "19708993",
+        "28724565",
+        "15548965",
+        "13592721",
+        "519974",
+        "11256632",
+        "21754541",
+        "27077180"
+      ]
+    },
+    "1202": {
+      "query": "The center of the granuloma in an immune cell induces a pro-inflammatory immune response.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "3475317"
+      ],
+      "top10": [
+        "3475317",
+        "24707550",
+        "4391121",
+        "34615397",
+        "16066726",
+        "21258863",
+        "16863359",
+        "5484763",
+        "195683603",
+        "29509926"
+      ]
+    },
+    "1204": {
+      "query": "The combination of H3K4me3 and H3K79me2 is found in quiescent hair follicle stem cells.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "31141365"
+      ],
+      "top10": [
+        "31141365",
+        "8548635",
+        "2888272",
+        "52868579",
+        "12100854",
+        "12887068",
+        "3849194",
+        "14555750",
+        "9993008",
+        "1791637"
+      ]
+    },
+    "1207": {
+      "query": "The composition of myosin-II isoform switches from the polarizable B isoform to the more homogenous A isoform during hematopoietic differentiation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "18909530"
+      ],
+      "top10": [
+        "18909530",
+        "11840194",
+        "38380061",
+        "735130",
+        "13936152",
+        "25858295",
+        "15337254",
+        "344240",
+        "12800122",
+        "23141360"
+      ]
+    },
+    "1213": {
+      "query": "The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "14407673"
+      ],
+      "top10": [
+        "17934603",
+        "36444198",
+        "14492339",
+        "5752492",
+        "17708753",
+        "7948486",
+        "21498497",
+        "10648422",
+        "7489663",
+        "34016987"
+      ]
+    },
+    "1216": {
+      "query": "The extracellular domain of TMEM27 is cleaved in human beta cells.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "24142891"
+      ],
+      "top10": [
+        "24142891",
+        "19756935",
+        "25510546",
+        "8790729",
+        "13958154",
+        "21754541",
+        "32587939",
+        "3621011",
+        "33390472",
+        "17695748"
+      ]
+    },
+    "1221": {
+      "query": "The genomic aberrations found in matasteses are very similar to those found in the primary tumor.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "19736671"
+      ],
+      "top10": [
+        "4489217",
+        "19736671",
+        "2402323",
+        "3210545",
+        "32721137",
+        "4325398",
+        "11861374",
+        "42836872",
+        "1836154",
+        "4457160"
+      ]
+    },
+    "1225": {
+      "query": "The locus rs647161 is associated with colorectal carcinoma.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "9650982"
+      ],
+      "top10": [
+        "9650982",
+        "43334921",
+        "14729253",
+        "6078882",
+        "35329820",
+        "3222187",
+        "520579",
+        "13373629",
+        "15648443",
+        "42731834"
+      ]
+    },
+    "1226": {
+      "query": "The loss of the TET protein functions may have dire biological consequences, such as myeloid cancers.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "13777138"
+      ],
+      "top10": [
+        "11951999",
+        "2405259",
+        "36950726",
+        "5765455",
+        "33677323",
+        "3863543",
+        "1145473",
+        "24731248",
+        "2086909",
+        "24713020"
+      ]
+    },
+    "1232": {
+      "query": "The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13905670"
+      ],
+      "top10": [
+        "13905670",
+        "1265945",
+        "4427060",
+        "24783597",
+        "5922085",
+        "6947286",
+        "11884292",
+        "9650982",
+        "5448119",
+        "25571386"
+      ]
+    },
+    "1241": {
+      "query": "The myocardial lineage develops from cardiac progenitors of mesodermal origin.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4427392"
+      ],
+      "top10": [
+        "4427392",
+        "32797183",
+        "12411274",
+        "4932668",
+        "14296612",
+        "25858295",
+        "3619372",
+        "6148876",
+        "2828460",
+        "17685207"
+      ]
+    },
+    "1245": {
+      "query": "The one-child policy has been successful in lowering population growth.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "7662395"
+      ],
+      "top10": [
+        "7662395",
+        "40500723",
+        "8529693",
+        "30786800",
+        "74137632",
+        "49429882",
+        "34198460",
+        "16322674",
+        "11748341",
+        "581832"
+      ]
+    },
+    "1259": {
+      "query": "The relationship between a breast cancer patient's capacity to metabolize tamoxifen and treatment outcome is dependent on the patient's genetic make-up.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "24341590"
+      ],
+      "top10": [
+        "13069283",
+        "24341590",
+        "12438901",
+        "20454006",
+        "31311495",
+        "20886584",
+        "5855168",
+        "18340282",
+        "13519661",
+        "15721252"
+      ]
+    },
+    "1262": {
+      "query": "The repair of Cas9-induced double strand breaks in human DNA is error-prone.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "44172171"
+      ],
+      "top10": [
+        "44172171",
+        "21561474",
+        "13791206",
+        "21793890",
+        "12552297",
+        "461550",
+        "25838286",
+        "47018050",
+        "41403996",
+        "1286352"
+      ]
+    },
+    "1266": {
+      "query": "The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "37480103"
+      ],
+      "top10": [
+        "37480103",
+        "13831842",
+        "16322674",
+        "22007333",
+        "25973484",
+        "27123743",
+        "5487448",
+        "15512462",
+        "16098747",
+        "16701509"
+      ]
+    },
+    "1270": {
+      "query": "The risk of male prisoners harming themselves is ten times that of female prisoners.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13900610"
+      ],
+      "top10": [
+        "13900610",
+        "1102268",
+        "26673492",
+        "14843502",
+        "52072815",
+        "9976969",
+        "34227917",
+        "8906858",
+        "1781626",
+        "10408324"
+      ]
+    },
+    "1271": {
+      "query": "The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "13768432"
+      ],
+      "top10": [
+        "13768432",
+        "38040186",
+        "27550580",
+        "32671519",
+        "1686881",
+        "46266579",
+        "5597586",
+        "23124332",
+        "6070278",
+        "15925931"
+      ]
+    },
+    "1272": {
+      "query": "The single flash-evoked ERG b-wave is generated by activity of ON-bipolar cells.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "17081238"
+      ],
+      "top10": [
+        "24760136",
+        "17081238",
+        "36860856",
+        "19521501",
+        "15685921",
+        "7840442",
+        "17049436",
+        "23746332",
+        "26907074",
+        "9629682"
+      ]
+    },
+    "1273": {
+      "query": "The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "11041152"
+      ],
+      "top10": [
+        "11041152",
+        "24555417",
+        "21250322",
+        "1684489",
+        "6472746",
+        "1889358",
+        "493346",
+        "38127792",
+        "14119470",
+        "7549811"
+      ]
+    },
+    "1274": {
+      "query": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+      "ndcg@10": 0.8529,
+      "relevant": [
+        "12428814",
+        "27731651",
+        "4406819"
+      ],
+      "top10": [
+        "27731651",
+        "7145763",
+        "7481159",
+        "12428814",
+        "4406819",
+        "22632303",
+        "23440856",
+        "24706198",
+        "22561064",
+        "17208742"
+      ]
+    },
+    "1278": {
+      "query": "The treatment of cancer patients with co-IR blockade does not cause any adverse autoimmune events.",
+      "ndcg@10": 0.5,
+      "relevant": [
+        "11335781"
+      ],
+      "top10": [
+        "1900152",
+        "1454773",
+        "11335781",
+        "4468861",
+        "49432306",
+        "52180874",
+        "3471191",
+        "24726600",
+        "25589047",
+        "23912923"
+      ]
+    },
+    "1279": {
+      "query": "The treatment of cancer patients with co-IR blockade precipitates adverse autoimmune events.",
+      "ndcg@10": 0.4307,
+      "relevant": [
+        "11335781"
+      ],
+      "top10": [
+        "1900152",
+        "4468861",
+        "1454773",
+        "11335781",
+        "49432306",
+        "3981033",
+        "23912923",
+        "3471191",
+        "10162553",
+        "20610557"
+      ]
+    },
+    "1280": {
+      "query": "The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",
+      "ndcg@10": 0.2891,
+      "relevant": [
+        "4387784"
+      ],
+      "top10": [
+        "29214508",
+        "37768883",
+        "36233757",
+        "38805486",
+        "25657127",
+        "44947611",
+        "2890952",
+        "18188022",
+        "18467982",
+        "4387784"
+      ]
+    },
+    "1281": {
+      "query": "The ureABIEFGH gene cluster is induced by nickel (II) ion.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "4387784"
+      ],
+      "top10": [
+        "29214508",
+        "37768883",
+        "38805486",
+        "36233757",
+        "25657127",
+        "2890952",
+        "435529",
+        "44947611",
+        "3553087",
+        "25062868"
+      ]
+    },
+    "1282": {
+      "query": "Therapeutic use of the drug Dapsone to treat pyoderma gangrenous is based on anecdotal evidence.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "23649163"
+      ],
+      "top10": [
+        "23649163",
+        "27944135",
+        "39892135",
+        "6158879",
+        "21009874",
+        "3930020",
+        "27024392",
+        "27711043",
+        "3690068",
+        "10430148"
+      ]
+    },
+    "1290": {
+      "query": "There is an inverse relationship between hip fractures and statin use.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "4687948"
+      ],
+      "top10": [
+        "4687948",
+        "16812091",
+        "11246427",
+        "26000593",
+        "3613041",
+        "1711571",
+        "22420524",
+        "46182525",
+        "24005548",
+        "19878070"
+      ]
+    },
+    "1292": {
+      "query": "There is no association between HNF4A mutations and diabetes risks.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "56893404"
+      ],
+      "top10": [
+        "25571386",
+        "56893404",
+        "15663829",
+        "13450938",
+        "11899391",
+        "13373629",
+        "13940200",
+        "9196472",
+        "16058322",
+        "4886637"
+      ]
+    },
+    "1298": {
+      "query": "Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "11718220"
+      ],
+      "top10": [
+        "11718220",
+        "34338075",
+        "79231308",
+        "29981186",
+        "9813098",
+        "1387104",
+        "14973286",
+        "23983289",
+        "12991445",
+        "39059143"
+      ]
+    },
+    "1303": {
+      "query": "Tirasemtiv has no effect on fast-twitch muscle.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12631697"
+      ],
+      "top10": [
+        "12631697",
+        "8771704",
+        "31200375",
+        "3285059",
+        "4164929",
+        "17546486",
+        "20418809",
+        "23737024",
+        "52175065",
+        "4627816"
+      ]
+    },
+    "1316": {
+      "query": "Transferred UCB T cells acquire a memory-like phenotype in recipients.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "27910499"
+      ],
+      "top10": [
+        "24879055",
+        "21320417",
+        "37311371",
+        "5508750",
+        "991137",
+        "23460562",
+        "22198971",
+        "4380287",
+        "20261352",
+        "18834078"
+      ]
+    },
+    "1319": {
+      "query": "Transplanted human glial cells can differentiate within the host animal.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16284655"
+      ],
+      "top10": [
+        "16284655",
+        "2437807",
+        "14192687",
+        "18600579",
+        "803312",
+        "36637129",
+        "9988425",
+        "13969173",
+        "28530299",
+        "9122283"
+      ]
+    },
+    "1320": {
+      "query": "Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "16284655"
+      ],
+      "top10": [
+        "16284655",
+        "2437807",
+        "14192687",
+        "36637129",
+        "9988425",
+        "5395426",
+        "16964262",
+        "13969173",
+        "28530299",
+        "803312"
+      ]
+    },
+    "1332": {
+      "query": "Tumor necrosis factor alpha (TNF-\u03b1) and interleukin-1 (IL-1) are pro-inflammatory cytokines that inhibit IL-6 and IL-10.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "5304891"
+      ],
+      "top10": [
+        "20722510",
+        "39264456",
+        "16488405",
+        "26068103",
+        "195683603",
+        "6144969",
+        "10648422",
+        "343052",
+        "36386637",
+        "24998637"
+      ]
+    },
+    "1335": {
+      "query": "UCB T cells maintain high TCR diversity after transplantation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "27910499"
+      ],
+      "top10": [
+        "27910499",
+        "27243019",
+        "20220731",
+        "43587663",
+        "24795767",
+        "33535222",
+        "13398997",
+        "17463549",
+        "12030680",
+        "23460562"
+      ]
+    },
+    "1336": {
+      "query": "UCB T cells reduce TCR diversity after transplantation.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "27910499"
+      ],
+      "top10": [
+        "27910499",
+        "27243019",
+        "43587663",
+        "20220731",
+        "17463549",
+        "24795767",
+        "33535222",
+        "11527199",
+        "19511011",
+        "17682477"
+      ]
+    },
+    "1337": {
+      "query": "Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "20231138"
+      ],
+      "top10": [
+        "20231138",
+        "1635872",
+        "14637235",
+        "7820043",
+        "12225214",
+        "23513818",
+        "6422576",
+        "17628888",
+        "4401289",
+        "4389394"
+      ]
+    },
+    "1339": {
+      "query": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "15482274"
+      ],
+      "top10": [
+        "15482274",
+        "52874170",
+        "18062308",
+        "79231308",
+        "11933721",
+        "1102268",
+        "27260630",
+        "11718220",
+        "24942840",
+        "16495649"
+      ]
+    },
+    "1344": {
+      "query": "Up-regulation of the p53 pathway and related molecular events casues cancer resistance and results in a significantly shortened lifespan marked by senescent cells and accelerated organismal aging.",
+      "ndcg@10": 0.6309,
+      "relevant": [
+        "9559146"
+      ],
+      "top10": [
+        "6896063",
+        "9559146",
+        "15521377",
+        "2466614",
+        "9483851",
+        "27949347",
+        "19343151",
+        "11903247",
+        "17717391",
+        "7468449"
+      ]
+    },
+    "1352": {
+      "query": "Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "12885341"
+      ],
+      "top10": [
+        "12885341",
+        "34287602",
+        "10559501",
+        "11016410",
+        "6144969",
+        "152245",
+        "38376189",
+        "9539248",
+        "11411060",
+        "9433958"
+      ]
+    },
+    "1359": {
+      "query": "Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "11614737"
+      ],
+      "top10": [
+        "11614737",
+        "5114940",
+        "5551138",
+        "34369306",
+        "24019260",
+        "8570690",
+        "1759213",
+        "15997009",
+        "21479231",
+        "25816994"
+      ]
+    },
+    "1362": {
+      "query": "Venules have a larger lumen diameter than arterioles.",
+      "ndcg@10": 0.0,
+      "relevant": [
+        "8290953"
+      ],
+      "top10": [
+        "79447",
+        "5254741",
+        "12549585",
+        "23513718",
+        "1122279",
+        "27550580",
+        "25175997",
+        "6070278",
+        "9440748",
+        "9310407"
+      ]
+    },
+    "1363": {
+      "query": "Venules have a thinner or absent smooth layer compared to arterioles.",
+      "ndcg@10": 0.3869,
+      "relevant": [
+        "8290953"
+      ],
+      "top10": [
+        "79447",
+        "1122279",
+        "25175997",
+        "52175065",
+        "8290953",
+        "23513718",
+        "6417632",
+        "32797183",
+        "8446259",
+        "19204979"
+      ]
+    },
+    "1368": {
+      "query": "Vitamin D deficiency effects the term of delivery.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "2425364"
+      ],
+      "top10": [
+        "2425364",
+        "33740844",
+        "3150030",
+        "21553394",
+        "30720103",
+        "9555784",
+        "23267371",
+        "12074066",
+        "16256507",
+        "3034412"
+      ]
+    },
+    "1370": {
+      "query": "Vitamin D deficiency is unrelated to birth weight.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "2425364"
+      ],
+      "top10": [
+        "2425364",
+        "30786800",
+        "22023404",
+        "17450673",
+        "21553394",
+        "49429882",
+        "3150030",
+        "30720103",
+        "8529693",
+        "16256507"
+      ]
+    },
+    "1379": {
+      "query": "Women with a higher birth weight are more likely to develop breast cancer later in life.",
+      "ndcg@10": 0.8486,
+      "relevant": [
+        "16322674",
+        "17450673",
+        "23557241",
+        "27123743"
+      ],
+      "top10": [
+        "17450673",
+        "5487448",
+        "37480103",
+        "27123743",
+        "23557241",
+        "16322674",
+        "13831842",
+        "5222182",
+        "16098747",
+        "22007333"
+      ]
+    },
+    "1382": {
+      "query": "aPKCz causes tumour enhancement by affecting glutamine metabolism.",
+      "ndcg@10": 0.3562,
+      "relevant": [
+        "17755060"
+      ],
+      "top10": [
+        "3831884",
+        "25513319",
+        "1344498",
+        "5256564",
+        "22914228",
+        "17755060",
+        "8460275",
+        "10169908",
+        "23895668",
+        "28334217"
+      ]
+    },
+    "1385": {
+      "query": "cSMAC formation enhances weak ligand signalling.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "306006"
+      ],
+      "top10": [
+        "306006",
+        "9283422",
+        "2825380",
+        "2714623",
+        "994800",
+        "12956194",
+        "4422734",
+        "15972906",
+        "4389252",
+        "41982985"
+      ]
+    },
+    "1389": {
+      "query": "mTORC2 regulates intracellular cysteine levels through xCT inhibition.",
+      "ndcg@10": 1.0,
+      "relevant": [
+        "23895668"
+      ],
+      "top10": [
+        "23895668",
+        "13002003",
+        "6690087",
+        "4658268",
+        "1344498",
+        "8460275",
+        "2266471",
+        "1227277",
+        "13172737",
+        "116792"
+      ]
+    },
+    "1395": {
+      "query": "p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).",
+      "ndcg@10": 0.3562,
+      "relevant": [
+        "17717391"
+      ],
+      "top10": [
+        "22963769",
+        "19343151",
+        "15335331",
+        "1976183",
+        "21063817",
+        "17717391",
+        "7506409",
+        "12650610",
+        "6673421",
+        "5172048"
+      ]
+    }
+  },
+  "llm_calls": {
+    "cached": 4,
+    "live": 297,
+    "refusal": 5
+  }
+}
