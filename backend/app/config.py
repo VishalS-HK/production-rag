@@ -27,8 +27,10 @@ class Settings(BaseSettings):
     # Retrieval defaults
     dense_model: str = "BAAI/bge-small-en-v1.5"
     sparse_model: str = "Qdrant/bm25"
-    rerank_model: str = "BAAI/bge-reranker-base"
-    rerank_depth: int = 50
+    # Reranking did not beat plain hybrid on SciFact (see eval/results), so it is opt-in.
+    # These defaults are the fastest of the configs evaluated.
+    rerank_model: str = "Xenova/ms-marco-MiniLM-L-6-v2"
+    rerank_depth: int = 20
     retrieve_k: int = 50
     rrf_k: int = 60
     final_k: int = 5
