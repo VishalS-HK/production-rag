@@ -48,12 +48,28 @@ class CachedLLM:
         return text
 
 
+def _chat_model(name: str, **kwargs) -> ChatAnthropic:
+    key = get_settings().anthropic_api_key
+    # Without a key here, the SDK falls back to its own credential lookup.
+    auth = {"api_key": key} if key else {}
+    return ChatAnthropic(model=name, effort="low", **auth, **kwargs)
+
+
 @lru_cache
 def transform_llm() -> CachedLLM:
     s = get_settings()
-    # Without a key here, the SDK falls back to its own credential lookup.
-    auth = {"api_key": s.anthropic_api_key} if s.anthropic_api_key else {}
-    model = ChatAnthropic(
-        model=s.transform_model, max_tokens=2048, effort="low", timeout=30, **auth
-    )
+    model = _chat_model(s.transform_model, max_tokens=2048, timeout=30)
     return CachedLLM(model, f"{s.transform_model}:low", s.data_dir / "llm_cache")
+
+
+@lru_cache
+def answer_llm() -> ChatAnthropic:
+    # Safety classifiers can decline biomedical questions; the API then retries the request
+    # on another Claude model.
+    return _chat_model(
+        get_settings().answer_model,
+        max_tokens=8000,
+        timeout=120,
+        betas=["server-side-fallback-2026-07-01"],
+        model_kwargs={"fallbacks": "default"},
+    )

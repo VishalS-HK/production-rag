@@ -1,5 +1,6 @@
 """LLM query transforms (rewrite, multi-query, HyDE) in front of the hybrid retriever."""
 
+from dataclasses import dataclass
 from enum import StrEnum
 from typing import Any
 
@@ -31,6 +32,12 @@ class Transform(StrEnum):
     HYDE = "hyde"
 
 
+@dataclass(frozen=True)
+class SearchQuery:
+    text: str
+    dense_text: str | None = None  # embedded instead of `text` when set
+
+
 def rewrite(llm: LLM, query: str) -> str:
     return llm.complete(REWRITE, query) or query
 
@@ -48,9 +55,28 @@ def hyde(llm: LLM, query: str) -> str:
     return f"{query}\n{passage}" if passage else query
 
 
+def plan_queries(llm: LLM, kind: Transform | None, query: str) -> list[SearchQuery]:
+    """The searches to run for a query. With no transform, or no LLM reply, that's the query."""
+    if kind is Transform.REWRITE:
+        return [SearchQuery(rewrite(llm, query))]
+    if kind is Transform.HYDE:
+        # BM25 keeps the original query: invented terms would add false keyword matches.
+        return [SearchQuery(query, dense_text=hyde(llm, query))]
+    if kind is Transform.MULTI_QUERY:
+        return [SearchQuery(q) for q in multi_query(llm, query)]
+    return [SearchQuery(query)]
+
+
+def search(base: QdrantRetriever, queries: list[SearchQuery]) -> list[Document]:
+    """Hybrid search per query. Several queries are fused, with one `ranks` entry for each."""
+    results = [base.hybrid_search(q.text, dense_query=q.dense_text) for q in queries]
+    if len(results) == 1:
+        return results[0]
+    return rrf_fuse({f"q{i}": r for i, r in enumerate(results)}, k=base.rrf_k)[: base.k]
+
+
 class TransformRetriever(BaseRetriever):
-    """Transforms the query, then searches. Falls back to the original query if the LLM
-    returns nothing. Multi-query results have one `ranks` entry per query variant."""
+    """Query transform + hybrid search as a single retriever, for evals."""
 
     base: QdrantRetriever
     llm: Any  # LLM; pydantic can't validate a plain Protocol
@@ -59,14 +85,7 @@ class TransformRetriever(BaseRetriever):
     def _get_relevant_documents(
         self, query: str, *, run_manager: CallbackManagerForRetrieverRun
     ) -> list[Document]:
-        if self.kind is Transform.REWRITE:
-            return self.base.hybrid_search(rewrite(self.llm, query))
-        if self.kind is Transform.HYDE:
-            # BM25 keeps the original query: invented terms would add false keyword matches.
-            return self.base.hybrid_search(query, dense_query=hyde(self.llm, query))
-        queries = multi_query(self.llm, query)
-        lists = {f"q{i}": self.base.hybrid_search(q) for i, q in enumerate(queries)}
-        return rrf_fuse(lists, k=self.base.rrf_k)[: self.base.k]
+        return search(self.base, plan_queries(self.llm, self.kind, query))
 
 
 def build_transform_retriever(kind: Transform) -> TransformRetriever:
