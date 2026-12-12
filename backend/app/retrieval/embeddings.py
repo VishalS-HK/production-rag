@@ -9,7 +9,7 @@ from langchain_qdrant import FastEmbedSparse
 from app.config import get_settings
 
 
-def _cache_dir() -> str:
+def model_cache_dir() -> str:
     path = get_settings().data_dir / "models"
     path.mkdir(parents=True, exist_ok=True)
     return str(path)
@@ -17,12 +17,12 @@ def _cache_dir() -> str:
 
 @lru_cache
 def dense_model(name: str) -> TextEmbedding:
-    return TextEmbedding(name, cache_dir=_cache_dir())
+    return TextEmbedding(name, cache_dir=model_cache_dir())
 
 
 @lru_cache
 def sparse_model(name: str) -> SparseTextEmbedding:
-    return SparseTextEmbedding(name, cache_dir=_cache_dir())
+    return SparseTextEmbedding(name, cache_dir=model_cache_dir())
 
 
 class FastEmbedDense(Embeddings):
@@ -45,4 +45,4 @@ def langchain_dense(name: str) -> FastEmbedDense:
 
 @lru_cache
 def langchain_sparse(name: str) -> FastEmbedSparse:
-    return FastEmbedSparse(model_name=name, cache_dir=_cache_dir())
+    return FastEmbedSparse(model_name=name, cache_dir=model_cache_dir())
