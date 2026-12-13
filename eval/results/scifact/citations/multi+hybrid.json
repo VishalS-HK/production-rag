@@ -1,0 +1,4094 @@
+{
+  "config": "multi+hybrid",
+  "answer_model": "claude-sonnet-5-5",
+  "judge_model": "claude-opus-5-5",
+  "n_queries": 50,
+  "n_declined": 1,
+  "n_unjudged": 0,
+  "created_at": "2026-12-13T04:48:41+00:00",
+  "metrics": {
+    "citation_precision": {
+      "rate": 1.0,
+      "hits": 172,
+      "total": 172
+    },
+    "citation_coverage": {
+      "rate": 0.7727,
+      "hits": 153,
+      "total": 198
+    },
+    "claims_fully_supported": {
+      "rate": 0.7525,
+      "hits": 149,
+      "total": 198
+    },
+    "gold_cited": {
+      "rate": 0.9524,
+      "hits": 40,
+      "total": 42
+    }
+  },
+  "per_query": {
+    "1395": {
+      "question": "p16INK4A accumulation is  linked to an abnormal wound response caused by the microinvasive step of advanced Oral Potentially Malignant Lesions (OPMLs).",
+      "answer": "The sources do not address this claim. None of them examines p16INK4A in oral potentially malignant lesions, microinvasion, or abnormal wound responses.",
+      "sources": [
+        "22963769",
+        "19343151",
+        "15335331",
+        "1976183",
+        "21063817"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This sentence only states that the sources do not address the claim, so it asserts no finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not address this claim."
+        },
+        {
+          "sentence": 2,
+          "reason": "This sentence only describes what the sources fail to cover, and it cites no source.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "None of them examines p16INK4A in oral potentially malignant lesions, microinvasion, or abnormal wound responses."
+        }
+      ]
+    },
+    "1245": {
+      "question": "The one-child policy has been successful in lowering population growth.",
+      "answer": "The sources do not show whether the one-child policy lowered population growth. The only relevant source is a study of perinatal mortality in one rural Chinese county. It reports that its results by parity and infant sex \"raise concern over the impact of the one child policy\" [1]. For example, early neonatal mortality was 69 per 1000 live births in girls versus 29 in boys [1]. That study did not measure population growth or fertility trends. The other sources do not address the policy or population growth.",
+      "sources": [
+        "7662395",
+        "40500723",
+        "8529693",
+        "30786800",
+        "74137632"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This only states what the sources do not show, so it makes no claim.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not show whether the one-child policy lowered population growth."
+        },
+        {
+          "sentence": 2,
+          "reason": "It describes the source's subject but cites nothing.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The only relevant source is a study of perinatal mortality in one rural Chinese county."
+        },
+        {
+          "sentence": 3,
+          "reason": "The quote appears verbatim in the source's conclusions.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It reports that its results by parity and infant sex \"raise concern over the impact of the one child policy\" [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "The source gives early neonatal mortality of 29 per 1000 in boys and 69 in girls.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "For example, early neonatal mortality was 69 per 1000 live births in girls versus 29 in boys [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This only says what the study did not measure, so it makes no claim.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "That study did not measure population growth or fertility trends."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only says what the other sources do not cover, so it makes no claim.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not address the policy or population growth."
+        }
+      ]
+    },
+    "1014": {
+      "question": "Rapamycin decreases the concentration of triacylglycerols in fruit flies.",
+      "answer": "The sources do not answer this question. Source [2] shows that rapamycin extends life span in Drosophila and describes how it does so, but it says nothing about triacylglycerol levels. The other sources address lipid regulation in other contexts and do not mention rapamycin and triacylglycerols together.",
+      "sources": [
+        "38025907",
+        "6277638",
+        "13794374",
+        "12805683",
+        "2423940"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This sentence only says the sources do not answer the question.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not answer this question."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 2 supports the life span extension and mechanism in Drosophila and indeed never mentions triacylglycerol; the sentence also states a finding.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source [2] shows that rapamycin extends life span in Drosophila and describes how it does so, but it says nothing about triacylglycerol levels."
+        },
+        {
+          "sentence": 3,
+          "reason": "This sentence describes what other sources do not cover and cites no source.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources address lipid regulation in other contexts and do not mention rapamycin and triacylglycerols together."
+        }
+      ]
+    },
+    "1180": {
+      "question": "The PRR MDA5 is a sensor of RNA virus infection.",
+      "answer": "Yes, the sources support this: MDA5 acts as a cytosolic sensor of RNA virus infection, though the evidence is indirect. MDA5 and RIG-I are described as key intracellular receptors that recognize virus infection to produce type I IFN [2]. Replication of encephalomyocarditis virus activates MDA5-dependent innate responses, and Lgp2-deficient mice showed a defect in type I IFN production after infection with it [2]. Coronavirus mutants lacking 2\u2032-O-methyltransferase activity induced more type I interferon, and this induction depended on the cytoplasmic RNA sensor Mda5, which links Mda5 to sensing of viral RNA [5]. One source also frames dsRNA from viral replication as a trigger for MDA5 and RIG-I, but this is stated as a belief [1].",
+      "sources": [
+        "44366096",
+        "10627801",
+        "24221369",
+        "15419873",
+        "2566674"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is an overall claim that MDA5 acts as a cytosolic sensor, and it cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this: MDA5 acts as a cytosolic sensor of RNA virus infection, though the evidence is indirect."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 2 states this almost verbatim.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "MDA5 and RIG-I are described as key intracellular receptors that recognize virus infection to produce type I IFN [2]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 2 states both the MDA5-dependent responses to EMCV and the IFN defect in Lgp2-deficient mice.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Replication of encephalomyocarditis virus activates MDA5-dependent innate responses, and Lgp2-deficient mice showed a defect in type I IFN production after infection with it [2]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 5 reports higher IFN from the mutants, Mda5 dependence, and the link to sensing of viral RNA.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Coronavirus mutants lacking 2\u2032-O-methyltransferase activity induced more type I interferon, and this induction depended on the cytoplasmic RNA sensor Mda5, which links Mda5 to sensing of viral RNA [5]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 says dsRNA is 'believed to be' the critical trigger for RIG-I and MDA5, which matches the sentence's framing.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "One source also frames dsRNA from viral replication as a trigger for MDA5 and RIG-I, but this is stated as a belief [1]."
+        }
+      ]
+    },
+    "597": {
+      "question": "Incidence rates of cervical cancer have decreased.",
+      "answer": "Yes, for the settings covered, though the sources show this mainly in screened populations. In Finland, incidence fell from 15.4 per 100,000 woman-years in the early 1960s to 2.7 in 1991, after mass screening began [2]. The decline was almost entirely in squamous cell carcinomas, while adenocarcinoma incidence stayed the same [2]. Finland and the Netherlands both showed declines, with Finland's greater; age-adjusted incidence in 2003 was 4.0 versus 4.9 per 100,000 [1]. For England and Wales, the sources report falling mortality, not incidence [3]. The sources do not give global or other national incidence trends.",
+      "sources": [
+        "25742130",
+        "36355784",
+        "12779444",
+        "5433667",
+        "23136735"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is an affirmative summary answer that cites no source, so it has no support.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, for the settings covered, though the sources show this mainly in screened populations."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 2 gives the 15.4 to 2.7 incidence figures for Finland after screening began in the mid-1960s.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In Finland, incidence fell from 15.4 per 100,000 woman-years in the early 1960s to 2.7 in 1991, after mass screening began [2]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 2 states the incidence decrease was almost exclusively in squamous cell carcinomas, while adenocarcinoma incidence remained the same.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The decline was almost entirely in squamous cell carcinomas, while adenocarcinoma incidence stayed the same [2]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 reports greater declines in Finland and gives 2003 incidence of 4.0 versus 4.9 per 100,000.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Finland and the Netherlands both showed declines, with Finland's greater; age-adjusted incidence in 2003 was 4.0 versus 4.9 per 100,000 [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 3 reports mortality falling in England and Wales and gives no incidence data.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "For England and Wales, the sources report falling mortality, not incidence [3]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only notes what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not give global or other national incidence trends."
+        }
+      ]
+    },
+    "146": {
+      "question": "Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.",
+      "answer": "The sources support this claim for living-related kidney transplants. In a randomized trial, biopsy-confirmed acute rejection at 6 months occurred in 7.5% of patients given autologous MSCs with standard-dose CNIs and 7.7% of those given MSCs with low-dose CNIs, compared with 21.6% of controls given anti-IL-2 receptor antibody plus standard-dose CNIs [1]. Glucocorticoid-resistant rejection occurred in none of the MSC patients but in 7.8% of controls [1]. The MSC groups also had a lower risk of opportunistic infection and faster renal function recovery [1]. However, this comes from a single-site, open-label trial in one transplant setting [1]. The other sources do not compare MSCs with antibody induction, so the finding is not corroborated elsewhere.",
+      "sources": [
+        "10582939",
+        "40164383",
+        "4416964",
+        "24101431",
+        "13398997"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "It asserts that the sources support a claim about living-related kidney transplants, but it cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources support this claim for living-related kidney transplants."
+        },
+        {
+          "sentence": 2,
+          "reason": "The 6-month biopsy-confirmed rejection rates of 7.5%, 7.7% and 21.6%, and the treatment arms, all match source 1.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a randomized trial, biopsy-confirmed acute rejection at 6 months occurred in 7.5% of patients given autologous MSCs with standard-dose CNIs and 7.7% of those given MSCs with low-dose CNIs, compared with 21.6% of controls given anti-IL-2 receptor antibody plus standard-dose CNIs [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 reports no glucocorticoid-resistant rejection in either MSC group versus 7.8% of controls.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Glucocorticoid-resistant rejection occurred in none of the MSC patients but in 7.8% of controls [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 reports a reduced risk of opportunistic infections and faster renal function recovery in the MSC groups.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The MSC groups also had a lower risk of opportunistic infection and faster renal function recovery [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 describes the study as single-site and open-label, and it involved living-related transplants only.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "However, this comes from a single-site, open-label trial in one transplant setting [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only remarks on what the other sources fail to cover, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not compare MSCs with antibody induction, so the finding is not corroborated elsewhere."
+        }
+      ]
+    },
+    "911": {
+      "question": "PKG-la plays an essential role in expression of pain hypersensitivity in PGK-la knockout mice.",
+      "answer": "The sources partly support this claim, with a naming caveat. The relevant study concerns PKG-I (Protein Kinase G1) knocked out specifically in nociceptors (SNS-PKG-I(-/-) mice), not a \"PKG-I\u03b1\" or \"PGK-I\u03b1\" knockout [1]. These mice showed marked defects in several models of activity-induced nociceptive hypersensitivity, and spinal LTP at nociceptor-to-PAG-projecting neuron synapses was completely abolished while basal synaptic transmission was unaffected [1]. The authors conclude that presynaptic PKG-I in nociceptor terminals plays an essential role in regulating pain sensitivity [1]. The sources do not address the \u03b1 isoform specifically, so that part of the claim cannot be confirmed. The other sources do not bear on this question.",
+      "sources": [
+        "11254556",
+        "12130690",
+        "14188138",
+        "10666475",
+        "4394525"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing statement about how well the sources support the claim, with no citation.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources partly support this claim, with a naming caveat."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 describes nociceptor-specific PKG-I knockout (SNS-PKG-I(-/-)) mice; the remark that this is not an \u03b1-isoform knockout is consistent with the source naming only PKG-I.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The relevant study concerns PKG-I (Protein Kinase G1) knocked out specifically in nociceptors (SNS-PKG-I(-/-) mice), not a \"PKG-I\u03b1\" or \"PGK-I\u03b1\" knockout [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states the behavioural defects, the abolished LTP at nociceptor\u2013PAG projection synapses, and the unaffected basal transmission.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "These mice showed marked defects in several models of activity-induced nociceptive hypersensitivity, and spinal LTP at nociceptor-to-PAG-projecting neuron synapses was completely abolished while basal synaptic transmission was unaffected [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1's conclusion states this directly.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The authors conclude that presynaptic PKG-I in nociceptor terminals plays an essential role in regulating pain sensitivity [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This only notes a gap in what the sources cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not address the \u03b1 isoform specifically, so that part of the claim cannot be confirmed."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only remarks on the irrelevance of other sources.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not bear on this question."
+        }
+      ]
+    },
+    "879": {
+      "question": "Occupancy of ribosomes by IncRNAs do not make functional peptides.",
+      "answer": "The sources support this claim in part. Source 1 reports that ribosome occupancy alone does not show that a transcript is coding: classical noncoding RNAs and 5' UTRs have the same ribosome occupancy as lincRNAs [1]. Its alternative metric is based on the release of translating ribosomes at a bona fide stop codon. This metric separates protein-coding transcripts from all known noncoding classes, including lincRNAs [1]. The authors conclude that the large majority of lincRNAs do not function through encoded proteins [1]. That is a claim about most lincRNAs, not all, so it does not exclude that some produce functional peptides. Source 1 also does not directly test whether peptides from ribosome-bound lncRNAs are functional. The other sources concern ribosome structure and biogenesis and do not address lncRNAs [2][3][4][5].",
+      "sources": [
+        "8426046",
+        "26112624",
+        "13552682",
+        "8327914",
+        "8126244"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing statement about how far the sources go, not a finding, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources support this claim in part."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states that classical ncRNAs and 5' UTRs show the same ribosome occupancy as lincRNAs, so occupancy alone is insufficient.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 reports that ribosome occupancy alone does not show that a transcript is coding: classical noncoding RNAs and 5' UTRs have the same ribosome occupancy as lincRNAs [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "The metric is described in source 1, but this sentence carries no citation.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Its alternative metric is based on the release of translating ribosomes at a bona fide stop codon."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 states the metric accurately discriminates coding transcripts from all classes of known noncoding transcripts, including lincRNAs.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "This metric separates protein-coding transcripts from all known noncoding classes, including lincRNAs [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This matches source 1's stated conclusion.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The authors conclude that the large majority of lincRNAs do not function through encoded proteins [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This is an interpretation of the scope of source 1's conclusion and carries no citation.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "That is a claim about most lincRNAs, not all, so it does not exclude that some produce functional peptides."
+        },
+        {
+          "sentence": 7,
+          "reason": "It only describes what source 1 does not test.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Source 1 also does not directly test whether peptides from ribosome-bound lncRNAs are functional."
+        },
+        {
+          "sentence": 8,
+          "reason": "It describes what the other sources do not address.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 2,
+              "supports": false
+            },
+            {
+              "source": 3,
+              "supports": false
+            },
+            {
+              "source": 4,
+              "supports": false
+            },
+            {
+              "source": 5,
+              "supports": false
+            }
+          ],
+          "fully_supported": false,
+          "text": "The other sources concern ribosome structure and biogenesis and do not address lncRNAs [2][3][4][5]."
+        }
+      ]
+    },
+    "1266": {
+      "question": "The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",
+      "answer": "The sources support the first part of this claim but not the second. In a Swedish cohort of women who delivered between 1982 and 1989, breast cancer risk rose with placental weight. The adjusted hazard ratio was 1.82 for mixed placentas of 500\u2013699 g and at least 700 g, and 2.05 for placentas of at least 700 g in both pregnancies, each compared with placentas under 500 g in both [1]. The claim that the association is strongest for premenopausal disease is not tested directly. The cohort was young, with 95% of cases diagnosed before age 50 [1], but the study reports no comparison by menopausal status. No other source examines placental weight [2][3][4][5].",
+      "sources": [
+        "37480103",
+        "13831842",
+        "16322674",
+        "22007333",
+        "25973484"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is meta-commentary on how far the sources reach, not a finding, and it cites no source.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources support the first part of this claim but not the second."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 supports this finding, but the sentence carries no citation.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "In a Swedish cohort of women who delivered between 1982 and 1989, breast cancer risk rose with placental weight."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 reports these exact hazard ratios against the same reference group.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The adjusted hazard ratio was 1.82 for mixed placentas of 500\u2013699 g and at least 700 g, and 2.05 for placentas of at least 700 g in both pregnancies, each compared with placentas under 500 g in both [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "It only says what the sources do not test, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The claim that the association is strongest for premenopausal disease is not tested directly."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 gives the 95% before age 50 and reports no analysis by menopausal status.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The cohort was young, with 95% of cases diagnosed before age 50 [1], but the study reports no comparison by menopausal status."
+        },
+        {
+          "sentence": 6,
+          "reason": "It states what the other sources do not cover, and those sources contain no placental weight data.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 2,
+              "supports": false
+            },
+            {
+              "source": 3,
+              "supports": false
+            },
+            {
+              "source": 4,
+              "supports": false
+            },
+            {
+              "source": 5,
+              "supports": false
+            }
+          ],
+          "fully_supported": false,
+          "text": "No other source examines placental weight [2][3][4][5]."
+        }
+      ]
+    },
+    "1352": {
+      "question": "Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.",
+      "answer": "Yes, the sources support this. Source 1 reports that the Aedes aegypti C-type lectin mosGCTL-1 is induced by West Nile virus. It also shows that mosGCTL-1 interacts with the virus in a calcium-dependent manner and facilitates infection both in vivo and in vitro [1]. The abstract does not give details such as the magnitude or time course of the induction, or which tissues were measured. The other sources do not address mosGCTL-1 [2][3][4][5].",
+      "sources": [
+        "12885341",
+        "34287602",
+        "10559501",
+        "11016410",
+        "6144969"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "Meta-statement about sources, no specific factual claim and no citation.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this."
+        },
+        {
+          "sentence": 2,
+          "reason": "Attribution without citation marker; source 1 does state mosGCTL-1 is induced by WNV, but no citation is given.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Source 1 reports that the Aedes aegypti C-type lectin mosGCTL-1 is induced by West Nile virus."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 explicitly states calcium-dependent interaction and facilitation of infection in vivo and in vitro.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It also shows that mosGCTL-1 interacts with the virus in a calcium-dependent manner and facilitates infection both in vivo and in vitro [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "States a limitation of the source rather than a finding; no citation given.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The abstract does not give details such as the magnitude or time course of the induction, or which tissues were measured."
+        },
+        {
+          "sentence": 5,
+          "reason": "Statement about absence of coverage; sources 2-5 indeed do not mention mosGCTL-1.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 3,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The other sources do not address mosGCTL-1 [2][3][4][5]."
+        }
+      ]
+    },
+    "142": {
+      "question": "Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+      "answer": "No, the sources point the other way. In a randomized trial of living-related kidney transplants, patients given autologous MSCs had a significantly lower risk of opportunistic infections over one year than controls given anti-IL-2 receptor antibody induction (hazard ratio 0.42; 95% CI 0.20-0.85; P=.02) [1]. This came from a combined analysis of the two MSC groups, which received standard-dose or low-dose calcineurin inhibitors, against controls on standard-dose calcineurin inhibitors [1]. The trial also found less acute rejection with MSCs [1]. The other sources do not compare MSC therapy with antibody induction for infection risk.",
+      "sources": [
+        "10582939",
+        "40164383",
+        "24101431",
+        "4416964",
+        "43587663"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a directional conclusion about the subject, but it cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "No, the sources point the other way."
+        },
+        {
+          "sentence": 2,
+          "reason": "The source reports exactly this result: a significantly lower opportunistic infection risk with MSCs over one year (hazard ratio 0.42, 95% CI 0.20-0.85, P=.02).",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a randomized trial of living-related kidney transplants, patients given autologous MSCs had a significantly lower risk of opportunistic infections over one year than controls given anti-IL-2 receptor antibody induction (hazard ratio 0.42; 95% CI 0.20-0.85; P=.02) [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "The source describes a combined analysis of the two MSC groups (standard-dose and low-dose CNI) against controls on standard-dose CNI.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "This came from a combined analysis of the two MSC groups, which received standard-dose or low-dose calcineurin inhibitors, against controls on standard-dose calcineurin inhibitors [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "The source reports lower acute rejection in both MSC groups than in controls.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The trial also found less acute rejection with MSCs [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This only notes what the other sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not compare MSC therapy with antibody induction for infection risk."
+        }
+      ]
+    },
+    "362": {
+      "question": "During the primary early antibody response activated B cells migrate toward the inner-and outer paracortical areas where oxysterol accumulation is generated by stromal cells.",
+      "answer": "The sources partly support this statement but do not fully confirm it. They show that activated B cells are guided by the receptor EBI2 (GPR183) to inter- and outer-follicular niches [1] and to extrafollicular sites, where early plasmablast responses are induced [2]. Downregulating EBI2 lets B cells reach the follicle center and form germinal centers [1][2]. However, none of the sources mentions oxysterols as the EBI2 ligand, oxysterol accumulation, or stromal cells generating them. They also do not describe the destination specifically as \"inner and outer paracortical areas\"; they refer to inter- and outer-follicular niches [1]. Activated B cells are also guided to the T zone by T-zone chemokines [1].",
+      "sources": [
+        "38587347",
+        "15488881",
+        "9705208",
+        "10354110",
+        "35256900"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about how far the sources support the claim, not a factual finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources partly support this statement but do not fully confirm it."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states that EBI2 guides activated B cells to inter and outer follicular niches, and source 2 states it is essential for movement to extrafollicular sites and early plasmablast responses.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            },
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "They show that activated B cells are guided by the receptor EBI2 (GPR183) to inter- and outer-follicular niches [1] and to extrafollicular sites, where early plasmablast responses are induced [2]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Both sources state that EBI2 downregulation is needed for germinal center organization, and source 2 adds access to the follicle center.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            },
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Downregulating EBI2 lets B cells reach the follicle center and form germinal centers [1][2]."
+        },
+        {
+          "sentence": 4,
+          "reason": "This only notes what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "However, none of the sources mentions oxysterols as the EBI2 ligand, oxysterol accumulation, or stromal cells generating them."
+        },
+        {
+          "sentence": 5,
+          "reason": "This is mainly a statement of absence, but it also asserts that source 1 refers to inter- and outer-follicular niches, which source 1 does.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "They also do not describe the destination specifically as \"inner and outer paracortical areas\"; they refer to inter- and outer-follicular niches [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 1 states that T-zone chemokines guide activated B cells to the T zone.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Activated B cells are also guided to the T zone by T-zone chemokines [1]."
+        }
+      ]
+    },
+    "508": {
+      "question": "Hematopoietic Stem Cell purification reaches purity rate of up to 50%.",
+      "answer": "The sources do not give a purity rate for hematopoietic stem cell purification, so the 50% figure can be neither confirmed nor refuted. Source 1 says CD34(low/-) c-Kit+Sca-1+Lin- cells are the \"most highly purified population\" of mouse hematopoietic stem cells in adult bone marrow, but it states no percentage [1]. Source 3 covers isolation of human central nervous system stem cells, not blood stem cells, and gives no purity figure [3]. Sources 2, 4 and 5 deal with reprogramming, T-cell recovery and VSELs, and none reports a purification yield [2][4][5].",
+      "sources": [
+        "40234452",
+        "54561384",
+        "12742164",
+        "27910499",
+        "25985964"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This sentence only states that the sources lack a purity figure, so it is not a factual claim and has no citations.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not give a purity rate for hematopoietic stem cell purification, so the 50% figure can be neither confirmed nor refuted."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 calls 34-KSL cells the most highly purified HSC population in adult mouse bone marrow and gives no percentage.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 says CD34(low/-) c-Kit+Sca-1+Lin- cells are the \"most highly purified population\" of mouse hematopoietic stem cells in adult bone marrow, but it states no percentage [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 3 describes isolating human CNS stem cells and reports no purity percentage.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 3 covers isolation of human central nervous system stem cells, not blood stem cells, and gives no purity figure [3]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Sources 2, 4 and 5 cover reprogramming, TCR recovery and VSELs respectively, and none reports a purification yield.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Sources 2, 4 and 5 deal with reprogramming, T-cell recovery and VSELs, and none reports a purification yield [2][4][5]."
+        }
+      ]
+    },
+    "960": {
+      "question": "Polymeal nutrition reduces cardiovascular mortality.",
+      "answer": "The sources don't directly test a \"Polymeal\" (a combination of foods such as wine, fish, dark chocolate, fruits, vegetables, garlic and almonds), so the claim cannot be confirmed. They offer only indirect, partial support for some components. High dietary flavonol intake from fruits, vegetables, tea and red wine was associated with 20% lower CHD mortality [5]. Vegetarians had 32% lower ischemic heart disease risk [3]. Among Chinese women, higher fruit and vegetable intake was one of five lifestyle factors linked to lower CVD mortality, though not assessed alone [4]. Wine drinking outside meals was associated with higher mortality than drinking with meals [1]. Missing are any Polymeal-specific data, fish, chocolate, garlic or almond evidence, and trials showing causation.",
+      "sources": [
+        "5939172",
+        "24273592",
+        "44624045",
+        "1456068",
+        "12102963"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This sentence only describes what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources don't directly test a \"Polymeal\" (a combination of foods such as wine, fish, dark chocolate, fruits, vegetables, garlic and almonds), so the claim cannot be confirmed."
+        },
+        {
+          "sentence": 2,
+          "reason": "It is a general characterization of the evidence and cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "They offer only indirect, partial support for some components."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 5 reports a risk ratio of 0.80 for the top versus bottom third of flavonol intake, which matches a 20% lower CHD mortality from these food sources.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "High dietary flavonol intake from fruits, vegetables, tea and red wine was associated with 20% lower CHD mortality [5]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 3 reports that vegetarians had a 32% lower IHD risk than nonvegetarians.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Vegetarians had 32% lower ischemic heart disease risk [3]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 4 lists fruit and vegetable intake as one of five factors in a combined score associated with lower CVD mortality, and it is not evaluated on its own.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Among Chinese women, higher fruit and vegetable intake was one of five lifestyle factors linked to lower CVD mortality, though not assessed alone [4]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 1 reports higher death rates among those who drank wine outside meals compared with those who drank it with meals.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Wine drinking outside meals was associated with higher mortality than drinking with meals [1]."
+        },
+        {
+          "sentence": 7,
+          "reason": "This sentence only lists evidence that is missing from the sources.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Missing are any Polymeal-specific data, fish, chocolate, garlic or almond evidence, and trials showing causation."
+        }
+      ]
+    },
+    "728": {
+      "question": "Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.",
+      "answer": "The sources do not support this claim; they point the other way. Ly6C(high) monocytes are the subset recruited to inflammatory sites. Source 1 reports that acute peritoneal inflammation preferentially recruited Ly-6C(med-high) monocytes, and that infection with Listeria or Leishmania increased immature Ly-6C(high) monocytes [1]. Source 2 describes the Gr1(+) subset as actively recruited to inflamed tissues, whereas the Gr1(-) subset is recruited to noninflamed tissues [2]. Source 3 calls CD115(+)Gr1(+) monocytes \"inflammatory\" and the Gr1(-) ones \"resident\" [3]. Source 4 shows that Ly6C(+) monocytes are precursors of Ly6C(-) cells [4]. Source 5 describes Ly6c(lo) monocytes as patrolling the vasculature, which is not an inflammatory role [5]. None of the sources directly compares the inflammatory capacity (for example, cytokine output) of the two subsets, so recruitment is the only evidence offered.",
+      "sources": [
+        "36444198",
+        "14492339",
+        "25148216",
+        "7521113",
+        "22406695"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a claim about the direction of the evidence, and it cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not support this claim; they point the other way."
+        },
+        {
+          "sentence": 2,
+          "reason": "This is a factual claim made without a citation.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Ly6C(high) monocytes are the subset recruited to inflammatory sites."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states both the preferential peritoneal recruitment of Ly-6C(med-high) monocytes and the infection-induced increase in Ly-6C(high) monocytes.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 reports that acute peritoneal inflammation preferentially recruited Ly-6C(med-high) monocytes, and that infection with Listeria or Leishmania increased immature Ly-6C(high) monocytes [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 2 describes the Gr1(+) subset as recruited to inflamed tissues and the Gr1(-) subset as recruited to noninflamed tissues.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 2 describes the Gr1(+) subset as actively recruited to inflamed tissues, whereas the Gr1(-) subset is recruited to noninflamed tissues [2]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 3 labels CD115(+)Gr1(+) monocytes inflammatory and CD115(+)Gr1(-) monocytes resident.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 3 calls CD115(+)Gr1(+) monocytes \"inflammatory\" and the Gr1(-) ones \"resident\" [3]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 4 states that Ly6C(+) monocytes are obligatory precursors of blood-resident Ly6C(-) cells.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 4 shows that Ly6C(+) monocytes are precursors of Ly6C(-) cells [4]."
+        },
+        {
+          "sentence": 7,
+          "reason": "Source 5 says Ly6c(lo) monocytes patrol the vasculature, but it never says this is not an inflammatory role, so that interpretive part is unsupported.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": false,
+          "text": "Source 5 describes Ly6c(lo) monocytes as patrolling the vasculature, which is not an inflammatory role [5]."
+        },
+        {
+          "sentence": 8,
+          "reason": "This only states what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "None of the sources directly compares the inflammatory capacity (for example, cytokine output) of the two subsets, so recruitment is the only evidence offered."
+        }
+      ]
+    },
+    "411": {
+      "question": "Febrile seizures reduce the threshold for development of epilepsy.",
+      "answer": "The sources only partly support this claim. One rat study found that hyperthermia-induced seizures in immature animals cause a selective presynaptic increase in inhibitory synaptic transmission in the hippocampus, lasting into adulthood [1]. The authors say this long-lasting change in synaptic communication argues against the prevailing view that febrile convulsions are \"benign\" [1]. However, the increase is in inhibitory transmission, and the study does not show that epilepsy develops or that the seizure threshold is lowered. It also notes that the contribution of febrile seizures to later epilepsy has remained controversial [1]. The other sources address innate immunity, genetics, astrocytes, and the ketogenic diet, not febrile seizures [2][3][4][5]. Missing is direct evidence, such as human or longitudinal data, that febrile seizures lower the threshold for epilepsy.",
+      "sources": [
+        "14924526",
+        "15889329",
+        "29723642",
+        "23670644",
+        "1410197"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about how far the sources support the claim, not a finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources only partly support this claim."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states this finding directly.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "One rat study found that hyperthermia-induced seizures in immature animals cause a selective presynaptic increase in inhibitory synaptic transmission in the hippocampus, lasting into adulthood [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 says the long-lasting alterations do not support the prevalent view that early-life febrile convulsions are benign.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The authors say this long-lasting change in synaptic communication argues against the prevailing view that febrile convulsions are \"benign\" [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "It mostly states what the study does not show, but it also asserts that the increase is inhibitory, which it leaves uncited.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "However, the increase is in inhibitory transmission, and the study does not show that epilepsy develops or that the seizure threshold is lowered."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 states that the contribution of febrile seizures to later epilepsy has remained controversial.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It also notes that the contribution of febrile seizures to later epilepsy has remained controversial [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Each of sources 2-5 covers its stated topic and none addresses febrile seizures.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 3,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The other sources address innate immunity, genetics, astrocytes, and the ketogenic diet, not febrile seizures [2][3][4][5]."
+        },
+        {
+          "sentence": 7,
+          "reason": "This only notes evidence the sources lack.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Missing is direct evidence, such as human or longitudinal data, that febrile seizures lower the threshold for epilepsy."
+        }
+      ]
+    },
+    "384": {
+      "question": "Epidemiological disease burden from noncommunicable diseases is more prevalent in low economic settings.",
+      "answer": "The sources only partly support this claim, and in places they cut against it. The strongest support comes from a 17-country cohort, which found that major cardiovascular event rates and case fatality were higher in low- and middle-income countries than in high-income countries (6.43 and 5.38 vs. 3.99 events per 1000 person-years), even though risk-factor burden was lowest in low-income countries [4]. Global Burden of Disease analyses point the other way on exposure: rising development (SDI) was linked to a growing importance of NCDs [2], and high BMI, high fasting plasma glucose and low physical activity increased with SDI [3]. Samoa's high-risk rate of 50.1% shows a heavy NCD burden in one low-resource setting, but without a comparison to richer settings [1]. The sources do not directly compare total NCD burden by income level.",
+      "sources": [
+        "51972698",
+        "581832",
+        "13770184",
+        "25451374",
+        "10071552"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is an overall framing of how the evidence bears on the claim, not a sourced fact about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources only partly support this claim, and in places they cut against it."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 4 reports exactly these event rates, the higher case fatality outside high-income countries, and the lowest risk-factor burden in low-income countries.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The strongest support comes from a 17-country cohort, which found that major cardiovascular event rates and case fatality were higher in low- and middle-income countries than in high-income countries (6.43 and 5.38 vs. 3.99 events per 1000 person-years), even though risk-factor burden was lowest in low-income countries [4]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 2 says rising SDI correlated with the increasing importance of NCDs, and source 3 says low physical activity, high BMI and high fasting plasma glucose increased with SDI.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Global Burden of Disease analyses point the other way on exposure: rising development (SDI) was linked to a growing importance of NCDs [2], and high BMI, high fasting plasma glucose and low physical activity increased with SDI [3]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 gives 50.1% of Samoan adults at high risk in a national survey and describes Samoa as a low-resource setting, with no comparison to richer settings.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Samoa's high-risk rate of 50.1% shows a heavy NCD burden in one low-resource setting, but without a comparison to richer settings [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This states a gap in what the sources cover rather than a finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not directly compare total NCD burden by income level."
+        }
+      ]
+    },
+    "1088": {
+      "question": "Silencing of Bcl2 is important for the maintenance and progression of tumors.",
+      "answer": "The sources do not support this as written. They concern the opposite: the importance of BCL-2 expression (not its silencing) for tumors. In a mouse model of c-myc-driven lymphoblastic leukemia, eliminating BCL-2 caused rapid loss of leukemic cells and prolonged survival, so BCL-2 is required for tumor maintenance [1]. In melanoma, Mitf regulates BCL2, and disrupting Mitf triggered apoptosis that BCL2 overexpression could rescue [3]. BCL-2 overexpression also confers broad chemotherapy resistance in mouse hematopoietic cells [4]. So the evidence points to BCL-2 loss being harmful to tumor cells, not silencing promoting tumors. The sources do not address whether BCL2 silencing drives tumor progression. [2] and [5] are not relevant to this claim.",
+      "sources": [
+        "37549932",
+        "33638477",
+        "14863011",
+        "11900630",
+        "3840043"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "Meta-statement about sources with no citation.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not support this as written."
+        },
+        {
+          "sentence": 2,
+          "reason": "Characterizes the sources' topic rather than asserting a finding; no citations given.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "They concern the opposite: the importance of BCL-2 expression (not its silencing) for tumors."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 describes conditional BCL-2 with constitutive c-myc leukemia model where BCL-2 elimination caused rapid leukemic cell loss and prolonged survival.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a mouse model of c-myc-driven lymphoblastic leukemia, eliminating BCL-2 caused rapid loss of leukemic cells and prolonged survival, so BCL-2 is required for tumor maintenance [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 3 states Mitf regulates BCL2 and Mitf disruption in melanoma triggered apoptosis rescued by BCL2 overexpression.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In melanoma, Mitf regulates BCL2, and disrupting Mitf triggered apoptosis that BCL2 overexpression could rescue [3]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 4 reports broad resistance to chemotherapeutic agents in vivo in bcl-2 overexpressing mouse hematopoietic cells.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "BCL-2 overexpression also confers broad chemotherapy resistance in mouse hematopoietic cells [4]."
+        },
+        {
+          "sentence": 6,
+          "reason": "States a conclusion but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "So the evidence points to BCL-2 loss being harmful to tumor cells, not silencing promoting tumors."
+        },
+        {
+          "sentence": 7,
+          "reason": "Statement of absence; sources 2 (BCL9/Wnt) and 5 (BCL2 in chimera formation) indeed do not address BCL2 silencing in tumor progression.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The sources do not address whether BCL2 silencing drives tumor progression. [2] and [5] are not relevant to this claim."
+        }
+      ]
+    },
+    "53": {
+      "question": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+      "answer": "Yes, the sources support this, based on one study. In a series of 577 breast carcinomas, ALDH1 expression detected by immunostaining correlated with poor prognosis [1]. The same work found that high ALDH activity marks normal and malignant mammary stem/progenitor cells, and in carcinomas it identifies the tumorigenic fraction that can self-renew and regenerate the parental tumor's heterogeneity [1]. The other sources do not address ALDH1, so there is no independent replication or disagreement here. Details such as effect size, subtypes, or statistical adjustment are not given in the abstract.",
+      "sources": [
+        "45638119",
+        "24349992",
+        "20886584",
+        "21181273",
+        "38623601"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing statement that cites nothing, so it cannot count as supported even though it affirms a finding.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this, based on one study."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states exactly this result for its series of 577 breast carcinomas.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a series of 577 breast carcinomas, ALDH1 expression detected by immunostaining correlated with poor prognosis [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states that high ALDH activity marks normal and malignant stem/progenitor cells and identifies the tumorigenic fraction that self-renews and recapitulates the parental tumor's heterogeneity.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The same work found that high ALDH activity marks normal and malignant mammary stem/progenitor cells, and in carcinomas it identifies the tumorigenic fraction that can self-renew and regenerate the parental tumor's heterogeneity [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "This only says what other sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not address ALDH1, so there is no independent replication or disagreement here."
+        },
+        {
+          "sentence": 5,
+          "reason": "This only notes details that the abstract does not give.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Details such as effect size, subtypes, or statistical adjustment are not given in the abstract."
+        }
+      ]
+    },
+    "641": {
+      "question": "Insomnia can be effectively treated with cognitive behavioral therapy.",
+      "answer": "Yes, the sources support this, though only from one small trial. In a randomized, double-blinded, placebo-controlled trial of 46 older adults with chronic primary insomnia, CBT outperformed zopiclone on 3 of 4 outcome measures in both the short and long term [1]. CBT participants' sleep efficiency rose from 81.4% to 90.1% at 6 months, whereas the zopiclone group's went from 82.3% to 81.9% [1]. The CBT group also spent more time in slow-wave sleep and less time awake at night [1]. For most outcomes, zopiclone did not differ from placebo [1]. Missing from the sources are larger or younger samples, and any CBT-versus-placebo comparison, since the CBT arm was compared only with the zopiclone arm and the placebo group. The other sources do not address CBT for insomnia.",
+      "sources": [
+        "5912283",
+        "24346598",
+        "22467585",
+        "7627167",
+        "24865781"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This asserts that the sources support a conclusion but cites nothing.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this, though only from one small trial."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 describes this 46-participant RCT and reports that CBT beat zopiclone on 3 of 4 measures in the short and long term.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a randomized, double-blinded, placebo-controlled trial of 46 older adults with chronic primary insomnia, CBT outperformed zopiclone on 3 of 4 outcome measures in both the short and long term [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "The sleep efficiency figures match source 1 exactly.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "CBT participants' sleep efficiency rose from 81.4% to 90.1% at 6 months, whereas the zopiclone group's went from 82.3% to 81.9% [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 states that the CBT group had more slow-wave sleep and less time awake at night.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The CBT group also spent more time in slow-wave sleep and less time awake at night [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This is stated verbatim in source 1.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "For most outcomes, zopiclone did not differ from placebo [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "The sentence mainly describes gaps in the evidence and cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Missing from the sources are larger or younger samples, and any CBT-versus-placebo comparison, since the CBT arm was compared only with the zopiclone arm and the placebo group."
+        },
+        {
+          "sentence": 7,
+          "reason": "This only notes what other sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not address CBT for insomnia."
+        }
+      ]
+    },
+    "324": {
+      "question": "Deleting Raptor reduces G-CSF levels.",
+      "answer": "The sources don't directly address whether deleting Raptor reduces G-CSF levels. Source 5 is the closest. It reports that mTOR signaling in cancer cells regulates G-CSF and that inhibiting this pathway impairs tumor progression [5]. However, it does not mention Raptor or any Raptor deletion. Raptor-specific evidence (for example, a knockout measuring G-CSF) is therefore missing. The inference that mTOR pathway disruption lowers G-CSF is plausible, but the sources don't establish it for Raptor.",
+      "sources": [
+        "13509809",
+        "24612804",
+        "15248287",
+        "5774746",
+        "2014909"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "Statement about source coverage, not a factual claim; no citation.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources don't directly address whether deleting Raptor reduces G-CSF levels."
+        },
+        {
+          "sentence": 2,
+          "reason": "Meta-commentary about source relevance, no citation.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Source 5 is the closest."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 5 states mTOR signalling in cancer cells regulates G-CSF and inhibiting the pathway impairs tumour progression.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It reports that mTOR signaling in cancer cells regulates G-CSF and that inhibiting this pathway impairs tumor progression [5]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Correctly notes absence of Raptor in source 5; no citation marker but it's a coverage statement.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "However, it does not mention Raptor or any Raptor deletion."
+        },
+        {
+          "sentence": 5,
+          "reason": "Statement about missing evidence, not a factual claim.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Raptor-specific evidence (for example, a knockout measuring G-CSF) is therefore missing."
+        },
+        {
+          "sentence": 6,
+          "reason": "Primarily a statement about limits of the sources rather than an established finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The inference that mTOR pathway disruption lowers G-CSF is plausible, but the sources don't establish it for Raptor."
+        }
+      ]
+    },
+    "1320": {
+      "question": "Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.",
+      "answer": "The sources do not support this claim, and one directly contradicts it. Human glial progenitor cells engrafted into neonatal mice produced human astrocytes that were gap-junction-coupled to host astroglia, so they did integrate with the host glial network [1]. The engrafted cells also propagated Ca2+ signals about 3-fold faster than the host cells did [1]. Recipient mice showed enhanced long-term potentiation and better learning, which suggests the human glia affected host synaptic function [1]. However, the sources do not show glia forming synapses with neurons, which is a different question. Other sources cover neural precursors or iPSC-derived neurons, not glial progenitors, and report functional integration of those grafted neurons [3][4].",
+      "sources": [
+        "16284655",
+        "2437807",
+        "14192687",
+        "36637129",
+        "9988425"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about whether the sources support an unstated claim, not a finding, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not support this claim, and one directly contradicts it."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 reports that human GPCs were engrafted into neonatal mice and that the resulting human glia were gap-junction-coupled to host astroglia.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Human glial progenitor cells engrafted into neonatal mice produced human astrocytes that were gap-junction-coupled to host astroglia, so they did integrate with the host glial network [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states the engrafted glia propagated Ca2+ signals 3-fold faster than their hosts.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The engrafted cells also propagated Ca2+ signals about 3-fold faster than the host cells did [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 reports enhanced LTP and learning and attributes the effect to human glia enhancing plasticity.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Recipient mice showed enhanced long-term potentiation and better learning, which suggests the human glia affected host synaptic function [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This notes a gap in what the sources show rather than stating a finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "However, the sources do not show glia forming synapses with neurons, which is a different question."
+        },
+        {
+          "sentence": 6,
+          "reason": "Sources 3 and 4 concern iPSC-derived neural precursors and neurons and report functional integration of grafted neurons; source 3 also notes glial differentiation, but that does not contradict the sentence.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Other sources cover neural precursors or iPSC-derived neurons, not glial progenitors, and report functional integration of those grafted neurons [3][4]."
+        }
+      ]
+    },
+    "327": {
+      "question": "Deletion of \u03b1v\u03b28 does not result in a spontaneous inflammatory phenotype.",
+      "answer": "The sources support this claim for one specific case: deletion of \u03b1v\u03b28 in Treg cells. Treg-cell-specific deletion of integrin \u03b1v\u03b28 did not cause a spontaneous inflammatory phenotype, which suggests this pathway is not important for Treg-mediated maintenance of immune homeostasis [1]. However, these Treg cells could not suppress pathogenic T cell responses during active inflammation [1]. The sources do not address \u03b1v\u03b28 deletion in other cell types or other contexts. For contrast, deleting a different gene, VISTA, did produce spontaneously activated T cells and multiorgan chronic inflammation [2].",
+      "sources": [
+        "17997584",
+        "23912923",
+        "14407673",
+        "6270720",
+        "3984231"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "Framing/meta statement about source scope, not a factual claim about the subject; no citations given.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources support this claim for one specific case: deletion of \u03b1v\u03b28 in Treg cells."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states exactly this.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Treg-cell-specific deletion of integrin \u03b1v\u03b28 did not cause a spontaneous inflammatory phenotype, which suggests this pathway is not important for Treg-mediated maintenance of immune homeostasis [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states Treg cells lacking \u03b1v\u03b28 were unable to suppress pathogenic T cell responses during active inflammation.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "However, these Treg cells could not suppress pathogenic T cell responses during active inflammation [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Statement about what sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not address \u03b1v\u03b28 deletion in other cell types or other contexts."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 2 reports gradual accumulation of spontaneously activated T cells and multiorgan chronic inflammation in VISTA-deficient mice.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "For contrast, deleting a different gene, VISTA, did produce spontaneously activated T cells and multiorgan chronic inflammation [2]."
+        }
+      ]
+    },
+    "249": {
+      "question": "Chenodeosycholic acid treatment reduces whole-body energy expenditure.",
+      "answer": "The claim is contradicted by the sources. In a study of 12 healthy female subjects, oral chenodeoxycholic acid (CDCA) for 2 days increased whole-body energy expenditure and also increased brown adipose tissue activity [1]. The proposed mechanism is activation of the TGR5 receptor and type 2 iodothyronine deiodinase, which increases mitochondrial uncoupling in brown adipocytes. This effect was absent in white adipocytes [1]. The other sources do not report CDCA effects on energy expenditure. [4] only shows that CDCA activates FXR. Evidence is limited to one small study of 2 days of treatment in healthy women [1].",
+      "sources": [
+        "1568684",
+        "38025907",
+        "11238784",
+        "36889513",
+        "12280462"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a verdict about the claim being contradicted, it asserts a conclusion but cites nothing.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The claim is contradicted by the sources."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 reports that 2 days of CDCA in 12 healthy women increased both BAT activity and whole-body energy expenditure.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a study of 12 healthy female subjects, oral chenodeoxycholic acid (CDCA) for 2 days increased whole-body energy expenditure and also increased brown adipose tissue activity [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "The mechanism is described in source 1, but this sentence cites nothing.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The proposed mechanism is activation of the TGR5 receptor and type 2 iodothyronine deiodinase, which increases mitochondrial uncoupling in brown adipocytes."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 states that the effect was absent in human primary white adipocytes.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "This effect was absent in white adipocytes [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 4 does show that CDCA activates FXR, but the sentence also states what the sources do not cover, and 'only' is an assessment of that coverage.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The other sources do not report CDCA effects on energy expenditure. [4] only shows that CDCA activates FXR."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 1 describes a single 2-day study in 12 healthy females; the 'limited' framing follows from those details.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Evidence is limited to one small study of 2 days of treatment in healthy women [1]."
+        }
+      ]
+    },
+    "208": {
+      "question": "CHEK2 is not associated with breast cancer.",
+      "answer": "The sources do not support this claim as stated. A study of common CHEK2 variants found no convincing association between any common haplotype and breast cancer risk, based on six tagSNPs in 1,577 cases and 1,513 controls [1]. That finding applies only to common variants. The same study notes that previous work established a role for CHEK2 in breast cancer aetiology, mostly through the rare 1100delC mutation [1]. In its Swedish sample, 1100delC carriers had an odds ratio of 2.26 (95% CI, 0.99\u20135.15), a borderline result that suggests elevated risk [1]. So CHEK2 is not shown to be unrelated to breast cancer. Common variants appear not to matter, while the rare mutation may. The other sources concern BRCA1 and BRCA2 and say nothing about CHEK2.",
+      "sources": [
+        "13519661",
+        "20280410",
+        "9394119",
+        "22975806",
+        "17088791"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about what the sources fail to support, not a fact about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not support this claim as stated."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 reports no convincing association between common haplotypes and breast cancer risk from six tagSNPs in 1,577 cases and 1,513 controls.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A study of common CHEK2 variants found no convincing association between any common haplotype and breast cancer risk, based on six tagSNPs in 1,577 cases and 1,513 controls [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "This is a factual scoping claim about the finding but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "That finding applies only to common variants."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 states previous work established CHEK2's role in breast cancer aetiology, largely limited to the rare 1100delC mutation.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The same study notes that previous work established a role for CHEK2 in breast cancer aetiology, mostly through the rare 1100delC mutation [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 gives OR 2.26 (95% CI 0.99\u20135.15) for 1100delC carriers in the Swedish sample; calling it borderline and suggestive of elevated risk is a fair reading of that interval.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In its Swedish sample, 1100delC carriers had an odds ratio of 2.26 (95% CI, 0.99\u20135.15), a borderline result that suggests elevated risk [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This is an inferential conclusion about CHEK2 but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "So CHEK2 is not shown to be unrelated to breast cancer."
+        },
+        {
+          "sentence": 7,
+          "reason": "This is a synthesis claim about common versus rare variants but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Common variants appear not to matter, while the rare mutation may."
+        },
+        {
+          "sentence": 8,
+          "reason": "This is a statement about what other sources do not cover, not a finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources concern BRCA1 and BRCA2 and say nothing about CHEK2."
+        }
+      ]
+    },
+    "1213": {
+      "question": "The deregulated and prolonged activation of monocytes has deleterious effects in inflammatory diseases.",
+      "answer": "The sources partly support this statement, but none directly tests \"deregulated and prolonged activation\" as a cause of harm. The strongest support comes from disease models in which blocking inflammatory monocytes reduced pathology. CCR2 antagonism sharply reduced disease severity in mouse experimental autoimmune encephalomyelitis, with less accumulation of monocytes and other cells in the CNS [1]. In a laser-induced choroidal neovascularisation model, early-recruited monocyte-derived myeloid cells expressed VEGF and Arg-1, and depleting CCR2-positive inflammatory monocytes removed the Arg-1 signal and suppressed neovascularisation [5]. In HIV, PD-1H overexpression in monocytes caused spontaneous cytokine secretion and correlated with immune activation and CD4 depletion [4]. Inflammatory Ly6C-high monocytes are also expanded in infection [2] and are actively recruited to inflamed tissues [3]. What is missing is evidence on prolonged activation specifically, or on whether that duration drives harm. The HIV findings are also correlational.",
+      "sources": [
+        "17934603",
+        "36444198",
+        "14492339",
+        "5752492",
+        "17708753"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This describes the scope and limits of the sources rather than stating a finding, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources partly support this statement, but none directly tests \"deregulated and prolonged activation\" as a cause of harm."
+        },
+        {
+          "sentence": 2,
+          "reason": "This summarizes the evidence but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The strongest support comes from disease models in which blocking inflammatory monocytes reduced pathology."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 reports that CCR2 blockade dramatically reduced EAE severity, with reduced accumulation of monocytes and other cells in the CNS.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "CCR2 antagonism sharply reduced disease severity in mouse experimental autoimmune encephalomyelitis, with less accumulation of monocytes and other cells in the CNS [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 5 describes early VEGF+ Arg-1+ monocyte-derived myeloid cells, and depletion of CCR2-positive monocytes removed the Arg-1 signal and suppressed CNV.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a laser-induced choroidal neovascularisation model, early-recruited monocyte-derived myeloid cells expressed VEGF and Arg-1, and depleting CCR2-positive inflammatory monocytes removed the Arg-1 signal and suppressed neovascularisation [5]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 4 shows PD-1H overexpression induces spontaneous cytokine secretion, and in HIV this overexpression correlates with immune activation and CD4 depletion.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In HIV, PD-1H overexpression in monocytes caused spontaneous cytokine secretion and correlated with immune activation and CD4 depletion [4]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 2 reports Ly-6C-high monocytes increase in infection, and source 3 reports the CCR2+Gr1+ inflammatory subset is actively recruited to inflamed tissues.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Inflammatory Ly6C-high monocytes are also expanded in infection [2] and are actively recruited to inflamed tissues [3]."
+        },
+        {
+          "sentence": 7,
+          "reason": "This states what evidence is missing from the sources.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "What is missing is evidence on prolonged activation specifically, or on whether that duration drives harm."
+        },
+        {
+          "sentence": 8,
+          "reason": "This characterizes the HIV evidence but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The HIV findings are also correlational."
+        }
+      ]
+    },
+    "132": {
+      "question": "Aspirin inhibits the production of PGE2.",
+      "answer": "The sources only partly support this. Source 5 says aspirin therapy inhibits prostaglandin biosynthesis, but it speaks of prostaglandins in general and never names PGE2 specifically [5]. It also notes that aspirin acetylates COX-2, which then generates other bioactive lipids such as 15-epi-lipoxins instead [5]. Source 1 shows that indomethacin, a different NSAID, augmented \u03b1-SMA expression in lung cells by inhibiting endogenous PGE2, but this does not involve aspirin [1]. Source 3 reports that PGE2 production in Candida albicans is inhibited by nonspecific cyclooxygenase inhibitors, though aspirin is not named [3]. No source directly tests aspirin's effect on PGE2 levels.",
+      "sources": [
+        "27615329",
+        "21181273",
+        "2443495",
+        "58006489",
+        "3866315"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about how far the sources support the answer, not a claim about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources only partly support this."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 5 states that aspirin therapy inhibits prostaglandin biosynthesis and does not name PGE2 specifically.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 5 says aspirin therapy inhibits prostaglandin biosynthesis, but it speaks of prostaglandins in general and never names PGE2 specifically [5]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 5 says acetylation of COX-2 by aspirin leads to 15-epi-lipoxins, matching the sentence.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It also notes that aspirin acetylates COX-2, which then generates other bioactive lipids such as 15-epi-lipoxins instead [5]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 reports that inhibiting endogenous PGE2 with indomethacin augmented \u03b1-SMA expression in lung-resident MSCs; calling indomethacin an NSAID is consistent with source 5, which groups it with NSAIDs.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 shows that indomethacin, a different NSAID, augmented \u03b1-SMA expression in lung cells by inhibiting endogenous PGE2, but this does not involve aspirin [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 3 states that PGE2 production by C. albicans is inhibited by nonspecific cyclooxygenase inhibitors and does not name aspirin.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 3 reports that PGE2 production in Candida albicans is inhibited by nonspecific cyclooxygenase inhibitors, though aspirin is not named [3]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only notes a gap in the sources' coverage rather than stating a finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "No source directly tests aspirin's effect on PGE2 levels."
+        }
+      ]
+    },
+    "521": {
+      "question": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).",
+      "answer": "The sources partly support this. A meta-analysis of the Elecsys high-sensitivity troponin T assay concluded that a single baseline measurement could rule out acute myocardial infarction at low cut-offs (3 or 5 ng/L), but that this approach \"may not be appropriate for patients who present less than three hours after symptom onset\" [1]. That matches the claim for early presenters. The abstract does not give the data or explain the reasoning behind this caution, so the supporting evidence is not shown. It also frames the problem as unsuitability of a single baseline rule-out, not as a general inability to diagnose [1]. At the 14 ng/L cut-off, sensitivity was 89.5%, so some infarctions were missed [1]. The other sources address troponin's prognostic value, not early-presentation diagnosis [2][3][4], and the pneumonia study is unrelated [5]. Also, the claim's wording \"onset... before acute myocardial injury\" is imprecise; the source refers to time from symptom onset to presentation [1].",
+      "sources": [
+        "34873974",
+        "29526125",
+        "3056682",
+        "25028913",
+        "5558754"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing statement about the degree of support and makes no factual claim about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources partly support this."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states both the rule-out conclusion at low cut-offs and the caution about presentation within three hours, quoted accurately.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A meta-analysis of the Elecsys high-sensitivity troponin T assay concluded that a single baseline measurement could rule out acute myocardial infarction at low cut-offs (3 or 5 ng/L), but that this approach \"may not be appropriate for patients who present less than three hours after symptom onset\" [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "It asserts agreement with an unstated claim and cites nothing.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "That matches the claim for early presenters."
+        },
+        {
+          "sentence": 4,
+          "reason": "This is a meta-statement that the source lacks data and reasoning for the caution.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The abstract does not give the data or explain the reasoning behind this caution, so the supporting evidence is not shown."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 frames the caution as specific to single-baseline rule-out, which is a fair reading of the source.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It also frames the problem as unsuitability of a single baseline rule-out, not as a general inability to diagnose [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 1 reports 89.5% summary sensitivity at 14 ng/L and that 2 of 21 infarctions would be missed.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "At the 14 ng/L cut-off, sensitivity was 89.5%, so some infarctions were missed [1]."
+        },
+        {
+          "sentence": 7,
+          "reason": "Sources 2-4 do address troponin's prognostic and risk-stratification value, and source 5 concerns pneumonia, but the sentence mainly describes what these sources do not cover.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 3,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The other sources address troponin's prognostic value, not early-presentation diagnosis [2][3][4], and the pneumonia study is unrelated [5]."
+        },
+        {
+          "sentence": 8,
+          "reason": "Source 1 refers to presentation less than three hours after symptom onset, which supports the point about wording.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Also, the claim's wording \"onset... before acute myocardial injury\" is imprecise; the source refers to time from symptom onset to presentation [1]."
+        }
+      ]
+    },
+    "217": {
+      "question": "CX3CR1 on the Th2 cells promotes T cell survival",
+      "answer": "Yes, the sources support this for Th2 cells in inflamed lungs. CX3CR1 signaling promoted TH2 survival in the inflamed lungs [1]. Transferring BCL-2-transduced CX3CR1-deficient TH2 cells into CX3CR1-deficient mice restored asthma, which suggests the survival defect underlies the reduced disease [1]. The effect was context-dependent: CX3CR1-induced survival was also seen for TH1 cells during airway inflammation, but not under homeostatic conditions or during peripheral inflammation [1]. The other sources do not address CX3CR1 and T cell survival. Source 5 mentions CX3CR1 only as a promoter used for fate mapping of macrophages.",
+      "sources": [
+        "21366394",
+        "6123924",
+        "5508750",
+        "8563659",
+        "7521113"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "General affirmation referencing sources' content about Th2 survival in inflamed lung, consistent with source 1.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this for Th2 cells in inflamed lungs."
+        },
+        {
+          "sentence": 2,
+          "reason": "Directly stated in source 1.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "CX3CR1 signaling promoted TH2 survival in the inflamed lungs [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states BCl-2-transduced CX3CR1-deficient TH2 cells restored asthma, supporting the inference.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Transferring BCL-2-transduced CX3CR1-deficient TH2 cells into CX3CR1-deficient mice restored asthma, which suggests the survival defect underlies the reduced disease [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Matches source 1's statement about TH1 cells in airway inflammation vs homeostasis/peripheral inflammation.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The effect was context-dependent: CX3CR1-induced survival was also seen for TH1 cells during airway inflammation, but not under homeostatic conditions or during peripheral inflammation [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Statement about absence of coverage in other sources, not a claim about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not address CX3CR1 and T cell survival."
+        },
+        {
+          "sentence": 6,
+          "reason": "Claims content of source 5, which is not provided; no citation given and unverifiable.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Source 5 mentions CX3CR1 only as a promoter used for fate mapping of macrophages."
+        }
+      ]
+    },
+    "993": {
+      "question": "Pyridostatin destabilizes the G - quadruplex in the telomeric region.",
+      "answer": "The sources do not support this claim; they indicate the opposite. Source 1 describes pyridostatin (PDS) as a \"G4-stabilizing compound,\" and reports that it increases telomere fragility in BRCA2-deficient cells, suggesting that G4 formation drives telomere instability [1]. It also reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression [1]. None of the other sources discuss pyridostatin. They cover telomestatin, TMPyP4, acridine ligands, and Pif1 helicase [2][4][5].",
+      "sources": [
+        "16472469",
+        "26118532",
+        "25842866",
+        "25787749",
+        "26607366"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing statement about the sources contradicting an unstated claim; it makes no concrete finding and cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not support this claim; they indicate the opposite."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 calls PDS a G4-stabilizing compound and reports increased telomere fragility in BRCA2-deficient cells, suggesting G4 formation drives instability.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 describes pyridostatin (PDS) as a \"G4-stabilizing compound,\" and reports that it increases telomere fragility in BRCA2-deficient cells, suggesting that G4 formation drives telomere instability [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states PDS reduces proliferation of HR-defective cells via DSB accumulation, checkpoint activation and deregulated G2/M progression.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It also reduces proliferation of HR-defective cells by inducing DSB accumulation, checkpoint activation, and deregulated G2/M progression [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "This only describes what the other sources do not cover, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "None of the other sources discuss pyridostatin."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 2 covers telomestatin and TMPyP4, source 4 covers Pif1 helicase, and source 5 covers acridine ligands, so together they back the listed topics.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "They cover telomestatin, TMPyP4, acridine ligands, and Pif1 helicase [2][4][5]."
+        }
+      ]
+    },
+    "971": {
+      "question": "Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.",
+      "answer": "The sources partly support this claim, but none directly measures \"longitudinal sensitivity\" for CIN2. The closest evidence is that HPV screening detects more CIN2+ at baseline and less at the next round, which is consistent with earlier detection.\n\nIn POBASCAM, baseline CIN2+ detection was higher with HPV testing (relative risk 1.25), but cumulative CIN2+ detection over two rounds did not differ significantly between arms (1.08, 0.94-1.24) [1]. In the Italian trial, women aged 35-60 had about twice the CIN2 detection with HPV testing at round one (relative detection 2.00). At round two the ratio fell to 0.54 and was not significant [2]. Among women aged 25-34, round-one CIN2 detection was about four times higher, suggesting possible over-diagnosis of regressive lesions [2].\n\nThe other sources address CIN3+, not CIN2 [3][4][5]. Cumulative CIN2 detection was not significantly higher, so superior longitudinal sensitivity for CIN2 is not established.",
+      "sources": [
+        "9764256",
+        "27873158",
+        "19140422",
+        "6561200",
+        "27446873"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about what the sources cover and does not cite anything.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources partly support this claim, but none directly measures \"longitudinal sensitivity\" for CIN2."
+        },
+        {
+          "sentence": 2,
+          "reason": "It summarizes a finding but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The closest evidence is that HPV screening detects more CIN2+ at baseline and less at the next round, which is consistent with earlier detection."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 reports a baseline CIN2+ RR of 1.25 and a cumulative RR of 1.08 (0.94-1.24), which was not significant.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In POBASCAM, baseline CIN2+ detection was higher with HPV testing (relative risk 1.25), but cumulative CIN2+ detection over two rounds did not differ significantly between arms (1.08, 0.94-1.24) [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "It has no citation, although source 2 does state the 2.00 figure.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "In the Italian trial, women aged 35-60 had about twice the CIN2 detection with HPV testing at round one (relative detection 2.00)."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 2 reports a round-two CIN2 relative detection of 0.54 with a CI of 0.23-1.28, which crosses 1.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "At round two the ratio fell to 0.54 and was not significant [2]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 2 reports a round-one CIN2 detection ratio of 4.09 in women aged 25-34 and notes over-diagnosis of regressive CIN2.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Among women aged 25-34, round-one CIN2 detection was about four times higher, suggesting possible over-diagnosis of regressive lesions [2]."
+        },
+        {
+          "sentence": 7,
+          "reason": "Source 3 measures CIN 3 or higher, source 4 CIN3+, and source 5 CIN III+.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The other sources address CIN3+, not CIN2 [3][4][5]."
+        },
+        {
+          "sentence": 8,
+          "reason": "It is a conclusion with no citation.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Cumulative CIN2 detection was not significantly higher, so superior longitudinal sensitivity for CIN2 is not established."
+        }
+      ]
+    },
+    "1319": {
+      "question": "Transplanted human glial cells can differentiate within the host animal.",
+      "answer": "Yes, the sources support this, with some nuance about cell type. Human glial progenitor cells engrafted into neonatal immunodeficient mice matured into large numbers of human astrocytes alongside persisting progenitors, and these astrocytes kept the size and pleomorphism of hominid astroglia [1]. Related work on human embryonic stem cell\u2013derived neural precursors, which are not strictly glial progenitors, found that after transplantation into neonatal mouse brain they differentiated into both neurons and astrocytes [2]. Mouse iPS-derived neural precursors likewise gave rise to glia and neurons in the fetal mouse brain [3]. The sources do not describe differentiation of transplanted human glial progenitors into other lineages, such as oligodendrocytes, in the host.",
+      "sources": [
+        "16284655",
+        "2437807",
+        "14192687",
+        "18600579",
+        "803312"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing sentence that cites nothing, so it cannot be supported.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this, with some nuance about cell type."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 reports large numbers of human glial progenitors and astrocytes in the recipients, with the astrocytes retaining hominid size and pleomorphism.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Human glial progenitor cells engrafted into neonatal immunodeficient mice matured into large numbers of human astrocytes alongside persisting progenitors, and these astrocytes kept the size and pleomorphism of hominid astroglia [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 2 states that human ES-derived neural precursors transplanted into neonatal mouse brain differentiated into neurons and astrocytes.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Related work on human embryonic stem cell\u2013derived neural precursors, which are not strictly glial progenitors, found that after transplantation into neonatal mouse brain they differentiated into both neurons and astrocytes [2]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 3 states that iPS cells from mouse fibroblasts gave neural precursors that differentiated into glia and neurons in the fetal mouse brain.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Mouse iPS-derived neural precursors likewise gave rise to glia and neurons in the fetal mouse brain [3]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This only notes a gap in what the sources cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not describe differentiation of transplanted human glial progenitors into other lineages, such as oligodendrocytes, in the host."
+        }
+      ]
+    },
+    "1274": {
+      "question": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+      "answer": "The sources only partly support this claim, and none of them address E. coli specifically. They describe the T6SS spike, not an \"inner tube tip,\" as the effector-bearing structure. The VgrG trimer penetrates prey cells, and PAAR-repeat proteins form a sharp conical extension on it that attaches effector domains to the spike, so that multiple effectors are delivered in one contraction event [5]. Evidence for this comes from Vibrio cholerae and Acinetobacter baylyi, not E. coli [5]. The inner tube protein Hcp is a hexameric ring, and effectors bind to its inner surface (shown in Pseudomonas aeruginosa), so Hcp carries effectors within its pore [4]. The sources do not say that the tube's tip carries effectors, and they contain no E. coli data.",
+      "sources": [
+        "27731651",
+        "7145763",
+        "7481159",
+        "12428814",
+        "4406819"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "Meta-statement about source coverage, no citations given.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources only partly support this claim, and none of them address E. coli specifically."
+        },
+        {
+          "sentence": 2,
+          "reason": "Describes what the sources do/do not describe; no citations provided.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "They describe the T6SS spike, not an \"inner tube tip,\" as the effector-bearing structure."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 5 states VgrG trimeric spike penetrates cells, PAAR forms conical extension attaching effectors, delivered simultaneously in a single contraction-driven event.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The VgrG trimer penetrates prey cells, and PAAR-repeat proteins form a sharp conical extension on it that attaches effector domains to the spike, so that multiple effectors are delivered in one contraction event [5]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 5 demonstrates PAAR requirement in Vibrio cholerae and Acinetobacter baylyi, with no E. coli mention.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Evidence for this comes from Vibrio cholerae and Acinetobacter baylyi, not E. coli [5]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 4 describes Hcp as a ring-shaped hexamer with effector bound to its inner surface in P. aeruginosa and interaction with the Hcp pore required for secretion.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The inner tube protein Hcp is a hexameric ring, and effectors bind to its inner surface (shown in Pseudomonas aeruginosa), so Hcp carries effectors within its pore [4]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Statement of absence of information in sources; no citations.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not say that the tube's tip carries effectors, and they contain no E. coli data."
+        }
+      ]
+    },
+    "3": {
+      "question": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "answer": "The sources do not address the 1000 Genomes Project, so they cannot confirm that it enables mapping of rare variants with larger penetrance than common variants. They do bear on the underlying idea. One review describes a debate over whether missing heritability lies in numerous rare variants of large effect or in common variants of very small effect, and concludes that both can be reconciled [1]. Another argues that rare variants can create \"synthetic associations\" credited to common variants [2]. A third contrasts the common-variant and rare-variant hypotheses and favors resequencing to find rare variants [4]. What is missing is any description of the 1000 Genomes Project or evidence that it supports this claim.",
+      "sources": [
+        "2739854",
+        "14717500",
+        "4632921",
+        "23389795",
+        "19058822"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This sentence only states what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not address the 1000 Genomes Project, so they cannot confirm that it enables mapping of rare variants with larger penetrance than common variants."
+        },
+        {
+          "sentence": 2,
+          "reason": "It asserts the sources are relevant to the idea but cites nothing.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "They do bear on the underlying idea."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 describes the rare-large versus common-small debate and concludes that both can be reconciled.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "One review describes a debate over whether missing heritability lies in numerous rare variants of large effect or in common variants of very small effect, and concludes that both can be reconciled [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 2 states that rare variants can create synthetic associations credited to common variants.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Another argues that rare variants can create \"synthetic associations\" credited to common variants [2]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 4 contrasts the two hypotheses and advocates a resequencing strategy to identify rare variants.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A third contrasts the common-variant and rare-variant hypotheses and favors resequencing to find rare variants [4]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This sentence only states what is missing from the sources.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "What is missing is any description of the 1000 Genomes Project or evidence that it supports this claim."
+        }
+      ]
+    },
+    "452": {
+      "question": "Gene expression does not vary appreciably across genetically identical cells.",
+      "answer": "The claim is largely not supported as a general statement; the sources show that variation among genetically identical cells exists, though its extent depends on the gene and context. In yeast, expression of some genes can vary substantially among cells, but variability for most constitutively expressed genes is unexpectedly small, apparently because transcription initiates in well-separated single events rather than bursts [1]. So the claim holds only for that subset of genes. In other settings, mesenchymal stem cells show extensive variability within clonal populations, including transcriptomic state, with transcriptional fluctuations as a proposed mechanism [2]. Cytokine niches in tissue also create non-genetic variability among otherwise identical cells [5]. Sources [3] and [4] do not address this question.",
+      "sources": [
+        "16237005",
+        "37437064",
+        "4378885",
+        "40254495",
+        "4928282"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is an uncited synthesis claiming that variation exists and depends on gene and context, so nothing backs it.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The claim is largely not supported as a general statement; the sources show that variation among genetically identical cells exists, though its extent depends on the gene and context."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states each part: some genes vary substantially, most constitutive genes vary little, and separated single initiation events rather than bursts explain the low variation.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In yeast, expression of some genes can vary substantially among cells, but variability for most constitutively expressed genes is unexpectedly small, apparently because transcription initiates in well-separated single events rather than bursts [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "This uncited interpretive claim about the subset of genes has no source backing it.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "So the claim holds only for that subset of genes."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 2 describes extensive variability within clonal MSC populations, including transcriptomic state, and lists transcriptional fluctuations as a potential mechanism.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In other settings, mesenchymal stem cells show extensive variability within clonal populations, including transcriptomic state, with transcriptional fluctuations as a proposed mechanism [2]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 5 states that cytokine niches are a source of non-genetic variability in otherwise identical cells.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Cytokine niches in tissue also create non-genetic variability among otherwise identical cells [5]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only notes what sources 3 and 4 do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Sources [3] and [4] do not address this question."
+        }
+      ]
+    },
+    "1281": {
+      "question": "The ureABIEFGH gene cluster is induced by nickel (II) ion.",
+      "answer": "The sources don't address whether the ureABIEFGH gene cluster is induced by nickel(II) ion.",
+      "sources": [
+        "29214508",
+        "37768883",
+        "38805486",
+        "36233757",
+        "25657127"
+      ],
+      "gold_cited": null,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This sentence only notes that the sources do not cover the topic, so it makes no factual claim, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources don't address whether the ureABIEFGH gene cluster is induced by nickel(II) ion."
+        }
+      ]
+    },
+    "873": {
+      "question": "Obesity is determined solely by environmental factors.",
+      "answer": "The sources do not support this claim; they indicate that genetic factors play a substantial role in obesity. In a Danish adoption study, adoptees' weight class was strongly related to the BMI of their biologic parents but not their adoptive parents, so genetic influences were important while family environment alone had no apparent effect [1]. A twin study found BMI correlations of 0.70 for men and 0.66 for women among identical twins reared apart, and childhood environment had little or no influence [2]. An Italian family analysis also concluded genetic factors are certainly present, with some evidence of a weak dominant major gene [3]. Environmental factors do matter: unique individual environment contributed about 30 percent of BMI variance [2]. Other sources link BMI to gut methane [4] and environmental factors to adolescent activity [5], but neither supports \"solely environmental.\"",
+      "sources": [
+        "29025270",
+        "27393799",
+        "3315558",
+        "29947146",
+        "13083189"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This framing sentence states a finding that genetic factors play a substantial role in obesity, but it cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not support this claim; they indicate that genetic factors play a substantial role in obesity."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states each element of this sentence: the strong relation with biologic parents, no relation with adoptive parents, and its conclusion.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a Danish adoption study, adoptees' weight class was strongly related to the BMI of their biologic parents but not their adoptive parents, so genetic influences were important while family environment alone had no apparent effect [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 2 reports the 0.70 and 0.66 correlations and concludes that childhood environment has little or no influence.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A twin study found BMI correlations of 0.70 for men and 0.66 for women among identical twins reared apart, and childhood environment had little or no influence [2]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 3 says genetic factors are certainly present and suggests a dominant major gene with weak effect.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "An Italian family analysis also concluded genetic factors are certainly present, with some evidence of a weak dominant major gene [3]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 2 states that environmental influences unique to the individual contributed about 30 percent of the variance.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Environmental factors do matter: unique individual environment contributed about 30 percent of BMI variance [2]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 4 links higher BMI to breath methane and source 5 links environmental factors to adolescent activity; the remark about the 'solely environmental' claim is interpretation that does not contradict either source.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Other sources link BMI to gut methane [4] and environmental factors to adolescent activity [5], but neither supports \"solely environmental.\""
+        }
+      ]
+    },
+    "921": {
+      "question": "Participating in six months of physical activity improves cognitive functioning.",
+      "answer": "The sources offer only limited support for this claim. In one randomized trial of adults aged 50+ with subjective memory impairment, a 24-week home-based physical activity program produced a modest cognitive improvement. The ADAS-Cog difference was -1.3 points at the end of the intervention, and the benefit persisted over 18 months of follow-up [1]. Several other measures, including immediate recall, digit symbol coding, and verbal fluency, did not change significantly [1]. That trial's population was narrow, and the effect was small.\n\nOther sources do not test the claim. A dementia trial of a 4-month exercise program measured ADL independence and balance, not cognition [3]. A trial of a 3-month program in dependent older adults also examined physical outcomes only [2]. The athlete meta-analysis and the children's fitness study are cross-sectional or associational, so they cannot show that six months of activity causes improvement [4][5].",
+      "sources": [
+        "1642727",
+        "2028532",
+        "17691617",
+        "50670403",
+        "2424794"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This only evaluates how far the sources support the claim, not a finding about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources offer only limited support for this claim."
+        },
+        {
+          "sentence": 2,
+          "reason": "This describes the trial's findings but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "In one randomized trial of adults aged 50+ with subjective memory impairment, a 24-week home-based physical activity program produced a modest cognitive improvement."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 reports the -1.3 point difference and concludes a modest improvement over the 18-month follow-up.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The ADAS-Cog difference was -1.3 points at the end of the intervention, and the benefit persisted over 18 months of follow-up [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 states that immediate recall, digit symbol coding and verbal fluency did not change significantly.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Several other measures, including immediate recall, digit symbol coding, and verbal fluency, did not change significantly [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This characterizes the trial's population and effect size but cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "That trial's population was narrow, and the effect was small."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only states that the other sources do not address the claim.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Other sources do not test the claim."
+        },
+        {
+          "sentence": 7,
+          "reason": "Source 3 reports a 4-month program in people with dementia that measured ADL independence and balance.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A dementia trial of a 4-month exercise program measured ADL independence and balance, not cognition [3]."
+        },
+        {
+          "sentence": 8,
+          "reason": "Source 2 reports a 3-month program in ADL-dependent older adults with balance, gait and strength outcomes.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A trial of a 3-month program in dependent older adults also examined physical outcomes only [2]."
+        },
+        {
+          "sentence": 9,
+          "reason": "Source 4 is a meta-analysis of athletes versus non-athletes and source 5 is an associational fitness study in children, so both support the characterization.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The athlete meta-analysis and the children's fitness study are cross-sectional or associational, so they cannot show that six months of activity causes improvement [4][5]."
+        }
+      ]
+    },
+    "628": {
+      "question": "Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.",
+      "answer": "The sources only partly support this claim. Source 1 says HTLV-I infection is endemic in Japan, the Caribbean, Africa, and Melanesia, and is also found among immigrants from these regions in Europe [1]. Africa is therefore one of several endemic regions, and the source does not say that people of African origin are the most frequently infected group. The other sources do not address HTLV-1 prevalence by ancestry. Source 3 covers HTLV-1 and RNA interference, and the rest concern HIV, SIV, or other co-infections. What is missing is any comparative prevalence data across populations.",
+      "sources": [
+        "24512064",
+        "5735492",
+        "5867846",
+        "29134911",
+        "21274496"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about how far the sources support the claim, not a finding about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources only partly support this claim."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states exactly these endemic regions and notes infection among immigrants from them in Europe.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 says HTLV-I infection is endemic in Japan, the Caribbean, Africa, and Melanesia, and is also found among immigrants from these regions in Europe [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "It cites nothing, and it mixes an inference that Africa is one of several endemic regions with a note on what the source does not say.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Africa is therefore one of several endemic regions, and the source does not say that people of African origin are the most frequently infected group."
+        },
+        {
+          "sentence": 4,
+          "reason": "This only says what the other sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not address HTLV-1 prevalence by ancestry."
+        },
+        {
+          "sentence": 5,
+          "reason": "It describes the content of other sources without citing any, and those sources are not provided here.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Source 3 covers HTLV-1 and RNA interference, and the rest concern HIV, SIV, or other co-infections."
+        },
+        {
+          "sentence": 6,
+          "reason": "This states a gap in the sources rather than a finding.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "What is missing is any comparative prevalence data across populations."
+        }
+      ]
+    },
+    "967": {
+      "question": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.",
+      "answer": "Yes, the sources support this, though the evidence is indirect for some details. In sea urchin coelomocytes, CK666 dramatically altered the actin architecture of the lamellipodial region, slowed centripetal flow, and drove a lamellipodial-to-filopodial shape change in suspended cells [1]. It also produced transverse actin arcs, and arcs also appeared in fish keratocytes and Drosophila S2 cells, which have broad lamellipodial regions [1]. Related evidence links Arp2/3 to lamellipodia more generally: WAVE2 relays Rac signals to Arp2/3 to drive lamellipodia protrusion [3]. The sources do not describe pretreatment timing specifically, and they do not report a quantitative effect on lamellipodia formation in other cell types. The inhibitor classes in [2] (CK-0944636 and CK-0993548) are described, but they are not tested on lamellipodia.",
+      "sources": [
+        "8997410",
+        "2119889",
+        "22767022",
+        "12640810",
+        "9063688"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is an affirmative framing answer that cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this, though the evidence is indirect for some details."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states each of these CK666 effects in sea urchin coelomocytes.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In sea urchin coelomocytes, CK666 dramatically altered the actin architecture of the lamellipodial region, slowed centripetal flow, and drove a lamellipodial-to-filopodial shape change in suspended cells [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 reports transverse arcs as a general CK666 feature and their production in keratocytes and S2 cells with broad LP regions.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It also produced transverse actin arcs, and arcs also appeared in fish keratocytes and Drosophila S2 cells, which have broad lamellipodial regions [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 3 states that WAVE2 relays Rac signals to Arp2/3, resulting in lamellipodia protrusion.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Related evidence links Arp2/3 to lamellipodia more generally: WAVE2 relays Rac signals to Arp2/3 to drive lamellipodia protrusion [3]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This only states what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not describe pretreatment timing specifically, and they do not report a quantitative effect on lamellipodia formation in other cell types."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 2 describes both compound classes and tests them only on Listeria comet tails and podosomes, not lamellipodia.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The inhibitor classes in [2] (CK-0944636 and CK-0993548) are described, but they are not tested on lamellipodia."
+        }
+      ]
+    },
+    "956": {
+      "question": "Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.",
+      "answer": "The sources support this statement: the GLP-1R couples to multiple effectors, and different ligands or receptor changes produce distinct signaling profiles. Class B GPCRs, including the GLP-1R, can activate multiple signalling effectors and show biased agonism in response to ligand stimulation [3]. Peptide agonists can engage different elements of the receptor extracellular face to achieve effector coupling and biased signaling [1]. SNP effects on the receptor differed by ligand and by pathway (cAMP, ERK1/2 phosphorylation, Ca\u00b2\u207a mobilization) [2]. Conserved polar residues also direct signalling specificity [3]. Structurally, the G protein-biased peptide exendin-P5 produced a different G\u03b1s\u2013\u03b15 helix engagement angle than GLP-1 [4]. The sources do not specifically describe the term \"pleiotropic coupling.\"",
+      "sources": [
+        "12956194",
+        "3127341",
+        "21754541",
+        "3610282",
+        "20829129"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is an overview statement that cites no source, so it cannot count as supported.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources support this statement: the GLP-1R couples to multiple effectors, and different ligands or receptor changes produce distinct signaling profiles."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 3 says Class B GPCRs can activate multiple effectors with the potential to exhibit biased agonism, and the sentence states it more definitively than \"potential\".",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": false,
+          "text": "Class B GPCRs, including the GLP-1R, can activate multiple signalling effectors and show biased agonism in response to ligand stimulation [3]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states this finding almost verbatim.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Peptide agonists can engage different elements of the receptor extracellular face to achieve effector coupling and biased signaling [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 2 reports ligand- and pathway-specific SNP effects across exactly these three pathways.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "SNP effects on the receptor differed by ligand and by pathway (cAMP, ERK1/2 phosphorylation, Ca\u00b2\u207a mobilization) [2]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 3 identifies conserved polar residues that are important for controlling signalling specificity.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Conserved polar residues also direct signalling specificity [3]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 4 reports a six-degree difference in the G\u03b1s\u2013\u03b15 engagement angle between the exendin-P5 and GLP-1 structures.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Structurally, the G protein-biased peptide exendin-P5 produced a different G\u03b1s\u2013\u03b15 helix engagement angle than GLP-1 [4]."
+        },
+        {
+          "sentence": 7,
+          "reason": "This only notes what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not specifically describe the term \"pleiotropic coupling.\""
+        }
+      ]
+    },
+    "1012": {
+      "question": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.",
+      "answer": "Yes, the sources support this, though only one directly tests it. In 69 patients with non-toxic multinodular goitre followed for a median of 48 months, a single 131I dose in those who stayed euthyroid cut median thyroid volume from 73 ml to 29 ml at 24 months, a 60% reduction, and half of that occurred within three months [1]. Patients who received two doses, or who developed hypothyroidism or hyperthyroidism, also had significant volume reductions [1]. Side effects were few, and hypothyroidism had a cumulative five-year risk of 22% [1]. The evidence is limited: it comes from a single uncontrolled series of selected patients [1]. The other sources address dosimetry and cancer risk [2], hyperthyroid patients [3][5], or volume measurement methods [4], not volume reduction in non-toxic goitre.",
+      "sources": [
+        "9745001",
+        "6751418",
+        "43122426",
+        "26026009",
+        "37912677"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing statement that cites no source, so nothing backs it.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Yes, the sources support this, though only one directly tests it."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 matches on 69 patients, median 48-month follow-up, volume falling from 73 to 29 ml at 24 months, 60% reduction, and half of it within three months.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In 69 patients with non-toxic multinodular goitre followed for a median of 48 months, a single 131I dose in those who stayed euthyroid cut median thyroid volume from 73 ml to 29 ml at 24 months, a 60% reduction, and half of that occurred within three months [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states this directly.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Patients who received two doses, or who developed hypothyroidism or hyperthyroidism, also had significant volume reductions [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 reports few side effects and a cumulative five-year hypothyroidism risk of 22%.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Side effects were few, and hypothyroidism had a cumulative five-year risk of 22% [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 describes consecutive selected patients with no control group, which is consistent with an uncontrolled series of selected patients.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The evidence is limited: it comes from a single uncontrolled series of selected patients [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Sources 2\u20135 match the described topics. Source 2 covers dosimetry and cancer risk, though it includes euthyroid patients. Sources 3 and 5 cover hyperthyroid patients, and source 4 covers volume measurement methods.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            },
+            {
+              "source": 3,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The other sources address dosimetry and cancer risk [2], hyperthyroid patients [3][5], or volume measurement methods [4], not volume reduction in non-toxic goitre."
+        }
+      ]
+    },
+    "185": {
+      "question": "Breast cancer development is determined exclusively by genetic factors.",
+      "answer": "No, the sources do not support that claim. Genetics clearly matters: inherited BRCA mutations predispose carriers to early-onset breast cancer, and a common BRCA2 variant (N372H) raises risk 1.31-fold in homozygotes [4]. However, intrauterine and perinatal factors are also linked to risk. Higher birthweight is associated with greater breast cancer risk (RR 1.23), possibly through growth factors and epigenetic changes such as loss of imprinting of IGF2 [5]. A broader review points to maternal hormones, growth hormones, and epigenetic events as potential mechanisms [1]. Even in BRCA carriers, loss of the wild-type allele is not required for tumorigenesis [2]. One large study found no significant gene-environment interactions among 12 polymorphisms and ten adult risk factors [3]. That finding doesn't show environment is irrelevant, only that these genetic risks didn't vary across those factors.",
+      "sources": [
+        "23557241",
+        "22975806",
+        "18340282",
+        "20280410",
+        "27123743"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This only states what the sources do not support, so it makes no factual claim.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "No, the sources do not support that claim."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 4 states that inherited BRCA2 mutations predispose to early-onset breast cancer and that N372H HH homozygotes have a 1.31-fold risk.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 4,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Genetics clearly matters: inherited BRCA mutations predispose carriers to early-onset breast cancer, and a common BRCA2 variant (N372H) raises risk 1.31-fold in homozygotes [4]."
+        },
+        {
+          "sentence": 3,
+          "reason": "This is a factual claim with no citation.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "However, intrauterine and perinatal factors are also linked to risk."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 5 reports RR 1.23 for high vs low birthweight and names growth factors and IGF2 loss of imprinting as likely mechanisms.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Higher birthweight is associated with greater breast cancer risk (RR 1.23), possibly through growth factors and epigenetic changes such as loss of imprinting of IGF2 [5]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 lists maternal sex hormones, growth hormones and epigenetic events among potential mechanisms.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A broader review points to maternal hormones, growth hormones, and epigenetic events as potential mechanisms [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 2 says the data only 'suggest' that loss is not required, and only for breast tumorigenesis; the sentence states it definitively.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": false,
+          "text": "Even in BRCA carriers, loss of the wild-type allele is not required for tumorigenesis [2]."
+        },
+        {
+          "sentence": 7,
+          "reason": "Source 3 found no significant gene-environment interaction among 12 polymorphisms and ten established risk factors.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "One large study found no significant gene-environment interactions among 12 polymorphisms and ten adult risk factors [3]."
+        },
+        {
+          "sentence": 8,
+          "reason": "This interpretive claim has no citation.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "That finding doesn't show environment is irrelevant, only that these genetic risks didn't vary across those factors."
+        }
+      ]
+    },
+    "274": {
+      "question": "Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.",
+      "answer": "The sources do not support this claim. The only head-to-head trial of varenicline plus bupropion versus varenicline alone found no significant difference at 52 weeks: prolonged abstinence was 30.9% vs 24.5% (OR 1.39; 95% CI 0.93-2.07; P = .11), and 7-day point-prevalence abstinence was 36.6% vs 29.2% (OR 1.40; P = .08) [1]. The earlier advantages at 12 and 26 weeks applied only to prolonged abstinence [1]. Combination therapy also caused more anxiety and depressive symptoms [1]. The network meta-analysis found varenicline was not more effective than combination NRT (OR 1.06; 95% CredI 0.75 to 1.48) [2]. It did not test combination NRT plus varenicline against varenicline alone. The sources do not address combining NRT with varenicline or bupropion at 52 weeks.",
+      "sources": [
+        "11614737",
+        "5114940",
+        "34369306",
+        "8570690",
+        "5551138"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about the sources' coverage and makes no factual claim.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not support this claim."
+        },
+        {
+          "sentence": 2,
+          "reason": "The 52-week figures match source 1, but nothing in the source says this was the only head-to-head trial.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": false,
+          "text": "The only head-to-head trial of varenicline plus bupropion versus varenicline alone found no significant difference at 52 weeks: prolonged abstinence was 30.9% vs 24.5% (OR 1.39; 95% CI 0.93-2.07; P = .11), and 7-day point-prevalence abstinence was 36.6% vs 29.2% (OR 1.40; P = .08) [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 reports significant differences at 12 and 26 weeks for prolonged abstinence but not for 7-day point prevalence.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The earlier advantages at 12 and 26 weeks applied only to prolonged abstinence [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 reports more anxiety and depressive symptoms in the combination group.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Combination therapy also caused more anxiety and depressive symptoms [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 2 states this exact finding with the same odds ratio and credible interval.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The network meta-analysis found varenicline was not more effective than combination NRT (OR 1.06; 95% CredI 0.75 to 1.48) [2]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This states what the meta-analysis did not test, and it cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "It did not test combination NRT plus varenicline against varenicline alone."
+        },
+        {
+          "sentence": 7,
+          "reason": "This states a gap in the sources' coverage.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not address combining NRT with varenicline or bupropion at 52 weeks."
+        }
+      ]
+    },
+    "847": {
+      "question": "New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.",
+      "answer": "The sources only partly support this. Source 1 shows that drug penetration into necrotic caseum varies by drug: rifampicin accumulates there, whereas moxifloxacin does not diffuse well in caseum [1]. Rifampicin and pyrazinamide also penetrate lung lesions efficiently [1]. Moxifloxacin's poor caseum penetration is concordant with its failure to shorten therapy in clinical trials [1]. However, rifampicin and pyrazinamide are established drugs, and moxifloxacin is not a new drug, so these findings don't establish a general pattern for new TB drugs. None of the sources report lesion penetration data for newly developed drugs. Source 2 discusses new drug discovery but gives no penetration data [2]. So the claim is unsupported as stated for new drugs.",
+      "sources": [
+        "16787954",
+        "4424888",
+        "16066726",
+        "341324",
+        "32023005"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta statement about how well the sources support the claim, not a fact about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources only partly support this."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states that rifampicin accumulates in caseum and that moxifloxacin does not diffuse well there.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 shows that drug penetration into necrotic caseum varies by drug: rifampicin accumulates there, whereas moxifloxacin does not diffuse well in caseum [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 states that rifampicin and pyrazinamide efficiently penetrate lung lesions.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Rifampicin and pyrazinamide also penetrate lung lesions efficiently [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 explicitly states that moxifloxacin's poor caseum diffusion is concordant with its failure to shorten therapy in clinical trials.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Moxifloxacin's poor caseum penetration is concordant with its failure to shorten therapy in clinical trials [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This states a fact about the drugs' status and draws an inference, and it cites no source.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "However, rifampicin and pyrazinamide are established drugs, and moxifloxacin is not a new drug, so these findings don't establish a general pattern for new TB drugs."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only notes what the sources do not cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "None of the sources report lesion penetration data for newly developed drugs."
+        },
+        {
+          "sentence": 7,
+          "reason": "Source 2 does discuss innovations in new TB drug discovery and gives no penetration data.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 2 discusses new drug discovery but gives no penetration data [2]."
+        },
+        {
+          "sentence": 8,
+          "reason": "This is a conclusion about the limits of the evidence, not a fact from the sources.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "So the claim is unsupported as stated for new drugs."
+        }
+      ]
+    },
+    "1368": {
+      "question": "Vitamin D deficiency effects the term of delivery.",
+      "answer": "The sources do not directly show that vitamin D deficiency affects the term (timing) of delivery, so the question is only partly answered. Source 1 links low maternal 25-OHD to gestational diabetes, pre-eclampsia, small-for-gestational-age infants, bacterial vaginosis and lower birth weight, but not to caesarean delivery [1]. It does not report preterm delivery or gestational age at birth as an outcome [1]. Source 2 associates vitamin and mineral supplement use around conception with fewer preterm deliveries, but this concerns supplements in general, not vitamin D specifically [2]. Sources 3-5 cover vitamin D levels, obesity and measurement, not delivery timing [3][4][5]. Evidence linking vitamin D deficiency to preterm birth is therefore missing.",
+      "sources": [
+        "2425364",
+        "33740844",
+        "3150030",
+        "21553394",
+        "30720103"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This only describes a gap in what the sources cover.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not directly show that vitamin D deficiency affects the term (timing) of delivery, so the question is only partly answered."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states exactly these associations and the absence of one with caesarean section.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 links low maternal 25-OHD to gestational diabetes, pre-eclampsia, small-for-gestational-age infants, bacterial vaginosis and lower birth weight, but not to caesarean delivery [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "This notes an outcome that source 1 does not report, which is a statement about coverage.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": false,
+          "text": "It does not report preterm delivery or gestational age at birth as an outcome [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 2 reports that periconceptional vitamin/mineral supplement use is associated with reduced preterm deliveries, and that is not specific to vitamin D.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 2,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 2 associates vitamin and mineral supplement use around conception with fewer preterm deliveries, but this concerns supplements in general, not vitamin D specifically [2]."
+        },
+        {
+          "sentence": 5,
+          "reason": "This describes what the sources cover rather than stating a finding.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 3,
+              "supports": true
+            },
+            {
+              "source": 4,
+              "supports": true
+            },
+            {
+              "source": 5,
+              "supports": true
+            }
+          ],
+          "fully_supported": false,
+          "text": "Sources 3-5 cover vitamin D levels, obesity and measurement, not delivery timing [3][4][5]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This states that evidence is absent from the sources.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "Evidence linking vitamin D deficiency to preterm birth is therefore missing."
+        }
+      ]
+    },
+    "589": {
+      "question": "In young and middle-aged adults, current or remote uses of ADHD medications do not increase the risk of serious cardiovascular events.",
+      "answer": "The sources largely support this, though the claim is slightly mis-framed: current use was compared against remote use rather than being treated as equivalent to it. In a large cohort of adults aged 25-64, current use of ADHD medications was not associated with increased risk of MI, sudden cardiac death, or stroke compared with nonuse (adjusted RR 0.83, 95% CI 0.72-0.96) or with remote use (RR 1.03, 95% CI 0.86-1.24) [1]. New use also showed no increase versus remote use (RR 1.02, 95% CI 0.82-1.28) [1]. The apparent protective effect versus nonuse likely reflects healthy-user bias [1]. A modest increase cannot be fully excluded: the upper confidence limit of 1.28 corresponds to up to 0.19 extra events per 1000 person-years at ages 25-44 and 0.77 at ages 45-64 [1]. The other sources do not address this question.",
+      "sources": [
+        "10984005",
+        "22057077",
+        "2475059",
+        "6793674",
+        "1831916"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a framing remark about how the claim relates to the sources; it states the comparison design but cites nothing.",
+          "is_claim": true,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources largely support this, though the claim is slightly mis-framed: current use was compared against remote use rather than being treated as equivalent to it."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 reports the population, the outcomes, and both rate ratios with their confidence intervals, and concludes there was no increased risk.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "In a large cohort of adults aged 25-64, current use of ADHD medications was not associated with increased risk of MI, sudden cardiac death, or stroke compared with nonuse (adjusted RR 0.83, 95% CI 0.72-0.96) or with remote use (RR 1.03, 95% CI 0.86-1.24) [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 gives the new-use versus remote-use RR of 1.02 (95% CI 0.82-1.28).",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "New use also showed no increase versus remote use (RR 1.02, 95% CI 0.82-1.28) [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 states that the apparent protective associations likely represent healthy-user bias.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "The apparent protective effect versus nonuse likely reflects healthy-user bias [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "Source 1 states that the upper limit of 1.28 corresponds to 0.19 and 0.77 additional events per 1000 person-years in the two age groups.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "A modest increase cannot be fully excluded: the upper confidence limit of 1.28 corresponds to up to 0.19 extra events per 1000 person-years at ages 25-44 and 0.77 at ages 45-64 [1]."
+        },
+        {
+          "sentence": 6,
+          "reason": "This only notes that the other sources do not cover the question.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The other sources do not address this question."
+        }
+      ]
+    },
+    "115": {
+      "question": "Anthrax spores can be disposed of easily after they are dispersed.",
+      "answer": "The model declined to answer this question.",
+      "sources": [
+        "33872649",
+        "2140513",
+        "18855191",
+        "1234098",
+        "38296571"
+      ],
+      "gold_cited": false,
+      "declined": true,
+      "sentences": null
+    },
+    "1197": {
+      "question": "The availability of safe places to study is not effective at decreasing homelessness.",
+      "answer": "The sources do not address whether safe places to study reduce homelessness.",
+      "sources": [
+        "33135135",
+        "154243324",
+        "20334484",
+        "25649714",
+        "31019903"
+      ],
+      "gold_cited": false,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This sentence only states what the sources do not cover, so it makes no claim and cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources do not address whether safe places to study reduce homelessness."
+        }
+      ]
+    },
+    "1089": {
+      "question": "Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
+      "answer": "The sources largely support this claim, though \"engagement\" is not directly addressed. Source 1 shows that Mms21's SUMO ligase activity depends on docking to an intact, active Smc5/6 complex, and that Mms21-dependent sumoylation requires ATP binding to Smc5 [1]. It reports that a conserved disruption in Smc5's coiled coil enables communication between the distant ATPase and E3 domains, pointing to conformational changes for activation [1]. Scanning force microscopy showed the Smc5-Mms21 heterodimer is physically remodeled in an ATP-dependent manner [1]. However, the source describes ATP binding, not Smc5/6 \"engagement\" (e.g., head dimerization), so that specific term is unsupported. It also frames the link between remodeling and activation as \"potential\" conformational changes rather than a demonstrated causal mechanism [1]. The other sources do not address this mechanism [2][3][4][5].",
+      "sources": [
+        "17628888",
+        "7915836",
+        "23577014",
+        "143251",
+        "4418582"
+      ],
+      "gold_cited": true,
+      "declined": false,
+      "sentences": [
+        {
+          "sentence": 1,
+          "reason": "This is a meta-statement about how well the sources support an unstated claim and makes no finding about the subject.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "The sources largely support this claim, though \"engagement\" is not directly addressed."
+        },
+        {
+          "sentence": 2,
+          "reason": "Source 1 states both points: the ligase depends on docking to an intact, active Smc5/6 complex, and Mms21-dependent sumoylation requires ATP binding to Smc5.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Source 1 shows that Mms21's SUMO ligase activity depends on docking to an intact, active Smc5/6 complex, and that Mms21-dependent sumoylation requires ATP binding to Smc5 [1]."
+        },
+        {
+          "sentence": 3,
+          "reason": "Source 1 says a conserved disruption in Smc5's coiled coil enables communication despite the physical distance between the domains, pointing to potential conformational changes.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It reports that a conserved disruption in Smc5's coiled coil enables communication between the distant ATPase and E3 domains, pointing to conformational changes for activation [1]."
+        },
+        {
+          "sentence": 4,
+          "reason": "Source 1 directly states that scanning force microscopy shows ATP-dependent physical remodeling of the Smc5-Mms21 heterodimer.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "Scanning force microscopy showed the Smc5-Mms21 heterodimer is physically remodeled in an ATP-dependent manner [1]."
+        },
+        {
+          "sentence": 5,
+          "reason": "The sentence notes what the source does not cover (Smc5/6 \"engagement\") and cites nothing.",
+          "is_claim": false,
+          "citations": [],
+          "fully_supported": false,
+          "text": "However, the source describes ATP binding, not Smc5/6 \"engagement\" (e.g., head dimerization), so that specific term is unsupported."
+        },
+        {
+          "sentence": 6,
+          "reason": "Source 1 does use the wording \"potential conformational changes,\" which matches how the sentence characterizes it.",
+          "is_claim": true,
+          "citations": [
+            {
+              "source": 1,
+              "supports": true
+            }
+          ],
+          "fully_supported": true,
+          "text": "It also frames the link between remodeling and activation as \"potential\" conformational changes rather than a demonstrated causal mechanism [1]."
+        },
+        {
+          "sentence": 7,
+          "reason": "This only says the other sources do not address the mechanism.",
+          "is_claim": false,
+          "citations": [
+            {
+              "source": 2,
+              "supports": false
+            },
+            {
+              "source": 3,
+              "supports": false
+            },
+            {
+              "source": 4,
+              "supports": false
+            },
+            {
+              "source": 5,
+              "supports": false
+            }
+          ],
+          "fully_supported": false,
+          "text": "The other sources do not address this mechanism [2][3][4][5]."
+        }
+      ]
+    }
+  }
+}

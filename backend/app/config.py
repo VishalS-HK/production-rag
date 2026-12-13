@@ -40,6 +40,7 @@ class Settings(BaseSettings):
     anthropic_api_key: SecretStr | None = None
     transform_model: str = "claude-haiku-5-5"
     answer_model: str = "claude-sonnet-5-5"
+    judge_model: str = "claude-opus-5-5"  # evals only; not the model that wrote the answers
 
     # API
     cors_origins: list[str] = ["http://localhost:5173"]
