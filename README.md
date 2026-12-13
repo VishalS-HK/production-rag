@@ -1,5 +1,7 @@
 # Production RAG
 
+[![CI](https://github.com/VishalS-HK/production-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/VishalS-HK/production-rag/actions/workflows/ci.yml)
+
 Ask a research question and get a short answer with citations you can check. Every retrieval
 step is measured, and the defaults come from those measurements.
 
