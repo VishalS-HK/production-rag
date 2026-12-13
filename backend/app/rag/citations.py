@@ -7,17 +7,30 @@ from langchain_core.documents import Document
 MARKER = re.compile(r"\s?\[(\d+(?:\s*,\s*\d+)*)\]")
 
 
+def merge_chunks(chunks: list[Document]) -> str:
+    """Join a paper's chunks in reading order, without repeating the text neighbours share."""
+    ordered = sorted(chunks, key=lambda c: c.metadata["position"])
+    text = ordered[0].page_content
+    for prev, chunk in zip(ordered, ordered[1:], strict=False):
+        new = chunk.page_content
+        if chunk.metadata["position"] != prev.metadata["position"] + 1:
+            text += f" […] {new.lstrip('. ')}"  # a chunk in between was not retrieved
+            continue
+        shared = next((n for n in range(len(new), 0, -1) if text.endswith(new[:n])), 0)
+        glue = "" if shared or new.startswith(".") else " "
+        text += glue + new[shared:]
+    return text.lstrip(". ")
+
+
 def top_sources(chunks: list[Document], k: int) -> list[Document]:
     """The `k` best papers, each ranked by its best chunk and holding all its retrieved text."""
     by_doc: dict[str, list[Document]] = {}
     for chunk in chunks:
         by_doc.setdefault(chunk.metadata["doc_id"], []).append(chunk)
-    sources = []
-    for group in list(by_doc.values())[:k]:
-        ordered = sorted(group, key=lambda c: c.metadata["position"])
-        text = "\n".join(c.page_content for c in ordered)
-        sources.append(Document(page_content=text, metadata=group[0].metadata))
-    return sources
+    return [
+        Document(page_content=merge_chunks(group), metadata=group[0].metadata)
+        for group in list(by_doc.values())[:k]
+    ]
 
 
 def format_sources(sources: list[Document]) -> str:
