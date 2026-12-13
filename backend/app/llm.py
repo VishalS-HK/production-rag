@@ -48,11 +48,11 @@ class CachedLLM:
         return text
 
 
-def _chat_model(name: str, **kwargs) -> ChatAnthropic:
+def _chat_model(name: str, effort: str = "low", **kwargs) -> ChatAnthropic:
     key = get_settings().anthropic_api_key
     # Without a key here, the SDK falls back to its own credential lookup.
     auth = {"api_key": key} if key else {}
-    return ChatAnthropic(model=name, effort="low", **auth, **kwargs)
+    return ChatAnthropic(model=name, effort=effort, **auth, **kwargs)
 
 
 @lru_cache
@@ -62,14 +62,26 @@ def transform_llm() -> CachedLLM:
     return CachedLLM(model, f"{s.transform_model}:low", s.data_dir / "llm_cache")
 
 
+# Safety classifiers can decline biomedical questions; the API then retries the request on
+# another Claude model.
+FALLBACK = {"betas": ["server-side-fallback-2026-07-01"], "model_kwargs": {"fallbacks": "default"}}
+
+
 @lru_cache
 def answer_llm() -> ChatAnthropic:
-    # Safety classifiers can decline biomedical questions; the API then retries the request
-    # on another Claude model.
     return _chat_model(
         get_settings().answer_model,
         max_tokens=8000,
         timeout=120,
-        betas=["server-side-fallback-2026-07-01"],
-        model_kwargs={"fallbacks": "default"},
+        **FALLBACK,
     )
+
+
+def judge_llm(schema: dict) -> CachedLLM:
+    """Grades answers in evals. Replies are JSON matching `schema`."""
+    s = get_settings()
+    output_config = {"format": {"type": "json_schema", "schema": schema}}
+    kwargs = {"max_tokens": 16000, "timeout": 300, "output_config": output_config, **FALLBACK}
+    model = _chat_model(s.judge_model, effort="medium", **kwargs)
+    tag = f"{s.judge_model}:medium:{json.dumps(schema, sort_keys=True)}"
+    return CachedLLM(model, tag, s.data_dir / "llm_cache")
