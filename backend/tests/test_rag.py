@@ -3,7 +3,7 @@ from langchain_core.documents import Document
 from langchain_core.messages import AIMessage
 from langchain_core.runnables import RunnableLambda
 
-from app.rag.citations import check_citations, top_sources
+from app.rag.citations import check_citations, merge_chunks, top_sources
 from app.rag.graph import DECLINED, build_graph
 from app.retrieval.transforms import Transform
 from tests.test_rerank import OverlapModel
@@ -18,7 +18,15 @@ def _chunk(doc, pos):
 
 def test_top_sources_groups_chunks_by_paper_in_reading_order():
     out = top_sources([_chunk("b", 1), _chunk("a", 0), _chunk("b", 0), _chunk("c", 0)], k=2)
-    assert [d.page_content for d in out] == ["b0\nb1", "a0"]
+    assert [d.page_content for d in out] == ["b0 b1", "a0"]
+
+
+def test_merge_chunks_removes_overlap_and_marks_gaps():
+    texts = {0: "One. Two", 1: ". Two. Three", 2: ". Four", 4: ". Six"}
+    chunks = [_chunk("a", pos) for pos in texts]
+    for chunk, text in zip(chunks, texts.values(), strict=True):
+        chunk.page_content = text
+    assert merge_chunks(chunks[::-1]) == "One. Two. Three. Four […] Six"
 
 
 @pytest.mark.parametrize(
