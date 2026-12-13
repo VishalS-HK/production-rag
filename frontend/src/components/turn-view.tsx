@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Check, ChevronDown, LoaderCircle } from 'lucide-react'
+import { Inspector } from '@/components/inspector'
 import type { Source, Step, Turn } from '@/lib/chat'
 import { cn } from '@/lib/utils'
 
@@ -128,6 +129,7 @@ export function TurnView({ turn }: { turn: Turn }) {
           </ul>
         </section>
       )}
+      {turn.sources.length > 0 && <Inspector turn={turn} />}
     </article>
   )
 }
