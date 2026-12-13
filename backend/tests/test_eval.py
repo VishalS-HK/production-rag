@@ -8,6 +8,7 @@ from app.data.beir import BeirDataset
 from app.data.beir import Document as BeirDoc
 from app.eval.metrics import doc_ranking, evaluate_rankings
 from app.eval.run import run_config, save
+from app.eval.significance import paired_p_value
 
 
 def _chunk(doc_id, i=0):
@@ -44,3 +45,10 @@ def test_run_config_reports_metrics_latency_and_per_query(tmp_path):
 
     path = save(result, tmp_path)
     assert json.loads(path.read_text())["config"] == "fake"
+
+
+def test_paired_p_value_separates_consistent_gaps_from_noise():
+    base = [0.5] * 20
+    assert paired_p_value([0.6] * 20, base) < 0.01
+    assert paired_p_value([0.6, 0.4] * 10, base) == 1.0
+    assert paired_p_value(base, base) == 1.0
